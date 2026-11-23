@@ -1,0 +1,13 @@
+analytical_qc_invitrodb_v4_3_AUG2025.xlsx | 2915329 bytes | added 2026-11-21 05:07:23 +0000 | 7d562347a459da5e03e51bb3f40b1561b9d07f96a0b695bbdc296e19c2e7cd67
+assay_annotations_invitrodb_v4_3_AUG2025.xlsx | 1088201 bytes | added 2026-11-21 04:13:25 +0000 | eecbdac47fe4b4c3db765d412d15526331c269d36c7d79dde938f59ea60461f9
+assay_target_mappings_invitrodb_v4_3_AUG2025.xlsx | 97652 bytes | added 2026-11-21 04:13:59 +0000 | bf45c47dc383c16aea9c4cf92993f7034a3141a252aa02d9f7aa7216ac84c394
+cytotox_invitrodb_v4_3_AUG2025.xlsx | 943302 bytes | added 2026-11-21 04:14:09 +0000 | 3bc444f658c80e4ac9a1189f083c0120365b504e10d0aa4e0f07feda294c08dd
+Chemical List FDAFOODSUBS-2026-11-21.csv | 847724 bytes | added 2026-11-21 05:31:58 +0000 | 2a9e430fa8d9ea827752600b6a65141ad6fab43236fae60707a69c6e7dcd34ee
+ColorAdditives.csv | 319015 bytes | added 2026-11-21 05:33:09 +0000 | 613ad16d6b390f0b9e7acc173c6e74d0eb98b9fa7d30181aacb8baa82ee9197f
+FoodSubstances.csv | 1456112 bytes | added 2026-11-21 05:33:09 +0000 | 4b3898693fcec74f9cecb5d45f32f9c4e9d653dfdd771c99ac175e20be69c202
+GRASNotices.csv | 766120 bytes | added 2026-11-21 05:33:09 +0000 | 5aa4f968934064a9d39262dfe55944191a5d0d080651243919031773e8edeaeb
+SCOGS.csv | 32264 bytes | added 2026-11-21 05:33:09 +0000 | 1e4be83120fac7a14bc8b4911799b9ce08e11188089d93dd30a0e2d404839e07
+mc5-6_winning_model_fits-flags_invitrodbv4_3_AUG2024.csv | 2550615005 bytes | added 2026-11-21 05:06:13 +0000 | f77d7528d77ccc4a4ed5525baab5f051fe2f292c24663d54ea6a4d53c4ca6e39
+CTD_chem_gene_ixns.tsv.gz | 43514023 bytes | added 2026-11-21 05:09:19 +0000 | 032f1b6fc674ca8614b91efeefe40e2cab8315639c1b1552a5df4df98d88f8c9
+CTD_chemicals.tsv.gz | 10468913 bytes | added 2026-11-21 05:11:31 +0000 | 3939d41b3fb9e39408b5f06f1060d60eb535c924de7fef259288626fc6298b4c
+3bc444f658c80e4ac9a1189f083c0120365b504e10d0aa4e0f07feda294c08dd  /Users/cl/Documents/NCISC/cytotox_invitrodb_v4_3_AUG2025.xlsx
