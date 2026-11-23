@@ -1,0 +1,4 @@
+stage,n_chemicals,note
+2a_tier1_input,2720,Tier 1 from chemicals_tiered_all_clean.csv
+2a_present_in_toxcast,831,at least one mc5-6 row (any assay)
+2a_absent_from_toxcast,1889,not measured; NOT inactive
