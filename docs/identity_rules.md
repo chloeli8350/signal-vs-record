@@ -20,26 +20,26 @@ A record is assigned Tier 1 when all of the following criteria are satisfied:
 
 SMILES, molecular formula, and DSSTox QC Level are recorded as supporting evidence but are not independent requirements for Tier 1. Missing structural information does not automatically disqualify a record.
 
-### Tier 2 — Qualified or Ambiguous Chemical Identity
+### Tier 2 — Provisionally Supported Identity
+
+*(Amended 2026-11-23; see docs/decision_log.md. Previous version defined Tier 2 by salt, hydrate or isomer qualifications.)*
 
 A record is assigned Tier 2 when all of the following criteria are satisfied:
 
 1. The FDA CAS number passes CAS checksum validation.
 2. The CAS number maps to exactly one DSSTox substance.
-3. The identity is supported by an exact name match or documented alias relationship.
-4. A specific chemical qualification or distinction remains that affects interpretation of the identity mapping but does not make the record an unresolved complex material.
+3. The record is not a mixture or complex material under Tier 3 rules 4 and 5.
+4. The identity mapping is only provisionally supported, meaning one of the following, as labelled in the `identity_status` field of `dsstox_integrated_master.csv`:
+   - `PROVISIONAL_FORMAT_MATCH`: the match holds only after formatting normalization.
+   - `FDA_ALIAS_SUPPORTED`: the identity rests on an FDA alternate name found in another FDA source record.
 
-Potential qualifications include:
+Precedence: a record with one of these two statuses is Tier 2 even if it would otherwise meet Tier 1 criterion 3 through a documented FDA alias.
 
-- Salt distinctions
-- Hydrate distinctions
-- Isomer distinctions
-
-The specific qualification and supporting evidence must be recorded in `ambiguity_note`.
+The supporting evidence must be recorded in `ambiguity_note` (column not yet implemented in the classified dataset; see decision log 2026-11-23).
 
 Tier 2 records are retained for secondary or sensitivity analyses but are distinguished from Tier 1 records in the primary chemical–gene analysis.
 
-A name disagreement without documented alias support is insufficient for Tier 2 classification.
+Salt, hydrate and isomer distinctions do not define a tier. They are recorded as qualifier flags (Section 5). Salts, hydrates and isomers keep their own DTXSIDs and are never merged with a parent compound.
 
 ### Tier 3 — Unresolved or Unsuitable Chemical Identity
 
@@ -97,7 +97,11 @@ Separate classification flags must be maintained for:
 
 Keyword patterns must be predefined, documented, and applied consistently. Broad terms such as `oil` and `resin` must not automatically trigger Tier 3 without a justified classification rule.
 
+Oils (justified rule, added 2026-11-23): a record whose FDA-listed name contains the word "oil" is assigned Tier 3 under Tier 3 rule 5, because a named oil is a natural mixture (UVCB), not a single defined chemical.
+
 Keyword flags must be retained as evidence. Their effects on tier assignment must be explicitly defined before classification.
+
+Salt, hydrate and isomer qualifier flags are evidence only and do not by themselves change a record's tier (amended 2026-11-23). An explicitly named mixture of isomers is still Tier 3 under Tier 3 rule 4.
 
 No case-by-case manual overrides are permitted.
 

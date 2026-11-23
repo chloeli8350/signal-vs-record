@@ -43,5 +43,5 @@ Completed: 2026-11-22
 - invitrodb v4 update: lower-bound estimation requires a 5% positive rate in the curated cytotoxicity assays (EPA presentation, "Update on the ToxCast Pipeline and Invitrodb").
 
 ## 6. Decision (Step 3.2 gate)
-- [x] Option 1: cytotoxicity-informed, with a pre-specified sensitivity analysis — see docs/decision_log.md (2026-11-22)
+- [x] Option 1: cytotoxicity-informed, with two pre-specified sensitivity analyses (lower-bound reclassification; unfiltered) — see docs/decision_log.md (2026-11-22)
 - Decided before viewing any CTD association results: yes.
