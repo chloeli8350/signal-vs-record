@@ -7,3 +7,21 @@ Tier 3 = no or multiple DSSTox match, complex or unresolved identity, material f
 Salts and multicomponent substances are flagged, not excluded.
 Result: 3,100 Tier 1, 221 Tier 2, 174 Tier 3.
 Made before any ToxCast-CTD association was examined.
+
+
+## 2026-11-22 — Cytotoxicity handling (Sec. 4.3): gate decision
+**Decision:** Option 1 (cytotoxicity-informed).
+**Basis:** `cytotox_invitrodb_v4_3_AUG2025.xlsx` (10,487 chemicals; key `dsstox_substance_id`, no duplicates/missing; lower bound `cytotox_lower_bound_um`, µM). See docs/cytotox_crosswalk.md.
+
+**Primary rule (applies to active results only; original activity calls kept unchanged):**
+- AC50 < `cytotox_lower_bound_um` → `not_near_burst`
+- AC50 ≥ `cytotox_lower_bound_um` → `in_or_above_burst_region`
+- Lower bound at the tcpl default (log10 = 3, 1,000 µM; burst hit rate <5%), or active with no usable AC50 → `inconclusive_cytotox`
+- Chemical not in burst file, or `ntested` = 0 → `cytotox_unavailable`
+- Only `not_near_burst` counts as strict gene-specific activity in the primary analysis.
+- The burst lower bound is a screening reference, not a hard biological boundary.
+
+**Pre-specified sensitivity analysis:** active results for chemicals tested in burst assays whose lower bound is at the default (burst hit rate <5%) are reclassified from `inconclusive_cytotox` to `no_burst_detected` and counted as gene-specific. Chemicals never tested (`ntested` = 0) stay `cytotox_unavailable` in both analyses. Rationale: the primary rule can only keep chemicals with a measured burst, which are the more cytotoxic ones; the sensitivity analysis tests whether conclusions depend on that. Primary and sensitivity results will both be reported.
+
+**Timing:** decided and committed before viewing any CTD association results.
+**Implementation:** scripts/python/03_cytotox_classify.py → data/processed/toxcast_endpoint_states_cytotox_v1.csv (counts to be added after run).
