@@ -25,3 +25,13 @@ Made before any ToxCast-CTD association was examined.
 
 **Timing:** decided and committed before viewing any CTD association results.
 **Implementation:** scripts/python/03_cytotox_classify.py → data/processed/toxcast_endpoint_states_cytotox_v1.csv (counts to be added after run).
+
+
+## 2026-11-22 — ToxCast activity-call rules (Sec. 4.2), from release note §6.3
+- **Active threshold:** `hitc` ≥ 0.90, as documented in the invitrodb v4.3 release note §6.3 (citing Nyffeler et al. 2023). Not a project-chosen threshold.
+- **Negative `hitc`** (response in unintended direction; release note: may be "not applicable" and may indicate assay interference): never coded `inactive_evaluable`. Final state (`inconclusive` vs `qc_excluded`) to be fixed in Step 2.9 before any CTD results.
+- **`modl` = "none" (unable to fit, `hitc` = 0):** coded `unavailable`, not inactive. Deviation from EPA's default labelling, per plan rule that an unusable result is never treated as inactive.
+- **`hitcall` column:** identical duplicate of `hitc`; not used.
+- **Concentration units:** only `conc_unit` = uM AC50 values are compared with the cytotoxicity burst bound (µM); CF, mg/l and blank units → `cytotox_unavailable`.
+- Field definitions: docs/toxcast_fields.md.
+- Decided before viewing any CTD association results.

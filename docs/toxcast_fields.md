@@ -1,0 +1,51 @@
+# ToxCast fields (Step 2.2)
+
+Release: ToxCast invitrodb v4.3 (release note dated 21 AUG 2025). All files from the v4.3 package; summary files carry generation dates AUG2024 (mc5-6) and AUG2025 (annotations, target mappings, cytotox).
+Completed: 2026-11-22. Column names verified by loading each file in pandas.
+
+Files (all in data/raw/toxcast/, checksums in docs/data_versions.csv):
+- **MC5** = `mc5-6_winning_model_fits-flags_invitrodbv4_3_AUG2024.csv` (3,527,285 rows; 9,800 chemicals; one row per sample × endpoint)
+- **ANN** = `assay_annotations_invitrodb_v4_3_AUG2025.xlsx`, sheet `annotations_combined` (1,647 rows; one per endpoint). Other sheets: `assay`, `assay_component`, `assay_component_endpoint`.
+- **MAP** = `assay_target_mappings_invitrodb_v4_3_AUG2025.xlsx`, sheet `Sheet 1` (2,187 rows; one per endpoint × target)
+- **CYTO** = `cytotox_invitrodb_v4_3_AUG2025.xlsx` (see docs/cytotox_crosswalk.md)
+- **RN** = `invitrodb_v4_3_release_note_21AUG2025.html`
+
+"Definition" is EPA's wording where cited; otherwise marked *(description: verify in RN/README)*.
+
+| What we need | File | Column(s) | Definition / notes |
+|---|---|---|---|
+| Chemical ID | MC5, CYTO | `dsstox_substance_id` | DTXSID. 9,383 MC5 rows have no DTXSID (dropped at Tier 1 join). Also `chid`, `casn`, `chnm`. |
+| Assay endpoint ID | MC5, ANN, MAP | `aeid` | Join key across MC5, ANN and MAP. |
+| Endpoint name | MC5 / ANN / MAP | `aenm` / `assay_component_endpoint_name` / `assay_component_endpoint_name.x` (`.y` duplicate) | |
+| Sample ID | MC5 | `spid` | One chemical can have several samples per endpoint; collapse in Step 2.8. |
+| Active call | MC5 | `hitc` | RN §6.3: continuous hit call = product of three proportional weights (median response outside cutoff band; `top` outside cutoff band; winning-model AIC < constant model). `hitcall` is an identical duplicate column (same values) — not used. |
+| **Active threshold** | RN §6.3 | — | "a `hitc` greater than or equal to 0.90 is labeled active, whereas anything less was considered inactive" (RN §6.3, citing Nyffeler et al. 2023). Project uses **hitc ≥ 0.90**. |
+| Negative hitc | RN §6.3 | `hitc` < 0 | RN §6.3: response in unintended direction; "may be interpreted as … 'not applicable' (NA) and may indicate assay interference". **Project: never coded inactive** (see decision log). |
+| Unable to fit | RN §6.3 | `modl` = "none", `hitc` = 0 | RN labels these inactive. **Project: coded `unavailable`, not inactive** (plan: unusable result ≠ inactive). |
+| Potency | MC5 | `ac50`, with `conc_unit` | `conc_unit`: uM 3,485,260 rows; CF 18,757; mg/l 3,342; blank 19,926. Only `uM` rows are comparable with the cytotox burst bound. Other potency fields: `ac5`, `ac10`, `ac20`, `acc`, `ac1sd`, `bmd`, `bmdl`, `bmdu`. |
+| Model | MC5 | `modl` (winning model), `model_type`, `fitc` (fit category) | *(fitc codes: verify in RN/README)* |
+| QC flags | MC5 | `mc6_flags` (flag text), `flag.length` (number of flags) | *(flag meanings: verify list in RN/README; record which flags are disqualifying in Step 2.9)* |
+| Assay source | ANN | `assay_source_name` (e.g. ATG, NVS, TOX21, ACEA, APR), `assay_source_long_name` | |
+| Design / technology | ANN | `assay_design_type`, `assay_design_type_sub`, `assay_format_type`, `detection_technology_type`, `detection_technology`, `content_readout_type` | Used for Category A/B/C and families (Steps 2.5–2.6). |
+| Intended target (type/family) | ANN | `intended_target_type`, `intended_target_type_sub`, `intended_target_family`, `intended_target_family_sub`, `biological_process_target` | |
+| Intended target name | MAP | `official_symbol`, `official_full_name` | No single target-name column in ANN; name comes from MAP gene rows. |
+| Gene ID (NCBI Entrez) | MAP | `target_id` where `target_type` = `entrez_gene_id` | Other `target_type` values (`aop`, `key_event`, …) are not genes — excluded from gene mapping. |
+| Target species | MAP | `ncbi_taxon_id` (per gene row) | 9606 = human. Primary analysis: human genes only; others → excluded list, reason `non_human_target` (no ortholog guessing). |
+| Test-system species | ANN | `ncbi_taxon_id`, `organism` | Species of the cells/system — NOT the target species. |
+| Measurement description | ANN | `assay_component_endpoint_desc`, `assay_component_target_desc`, `assay_component_desc` | |
+| Signal direction | ANN | `signal_direction` | Relevant to negative hitc interpretation. |
+| Viability / cytotoxicity assay | ANN | `cell_viability_assay`, `burst_assay` | Viability assays → QC-only list (Step 2.5). `burst_assay` marks endpoints used in the cytotox burst calculation. |
+| Usability | ANN | `data_usability`, `export_ready` | *(values: verify meaning in RN/README)* |
+| Cytotoxicity burst | CYTO | see docs/cytotox_crosswalk.md | Lower bound `cytotox_lower_bound_um` (µM); default log10 = 3 when burst hit rate <5%. |
+
+## Fields not present / caveats
+- No single "intended target name" column in ANN (taken from MAP).
+- MC5 `hitc` and `hitcall` are duplicates.
+- ~42,000 MC5 rows have AC50 in non-µM or blank units.
+- Concentration units in CYTO are µM only.
+
+## Rules carried into later steps (also in decision log)
+1. Active = `hitc` ≥ 0.90 (RN §6.3).
+2. `hitc` < 0 → not inactive (`inconclusive` or `qc_excluded`; final rule in Step 2.9).
+3. `modl` = "none" → `unavailable`.
+4. Cytotox comparison only for rows with `conc_unit` = uM; others → `cytotox_unavailable`.
