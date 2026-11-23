@@ -1,7 +1,7 @@
 level,n,min,median,mean,p90,max
-Category A endpoints per chemical,802,1,28.0,25.54,35.0,127
-Chemicals tested per gene,199,1,8.0,89.25,570.0,786
-Category A endpoints per family,14,1,4.0,20.93,59.800000000000004,91
-Endpoints per chemical-gene pair,17760,1,1.0,1.15,1.0,5
-Evaluable endpoints per chemical-gene pair,17760,0,1.0,0.8,1.0,5
-Families per chemical-gene pair,17760,1,1.0,1.02,1.0,2
+Category A endpoints per chemical,786,10,27.0,25.1,34.0,126
+Chemicals tested per gene,198,1,8.0,85.88,570.0,786
+Category A endpoints per family,14,1,4.0,20.86,59.800000000000004,91
+Endpoints per chemical-gene pair,17004,1,1.0,1.16,1.0,5
+Evaluable endpoints per chemical-gene pair,17004,0,1.0,0.79,1.0,5
+Families per chemical-gene pair,17004,1,1.0,1.02,1.0,2

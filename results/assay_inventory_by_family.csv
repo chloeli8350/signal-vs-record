@@ -4,7 +4,7 @@ ERF | enzyme reporter,61,59,3,65,32
 NVS | binding reporter,57,54,297,887,204
 ERF | binding reporter,44,44,2,44,36
 ATG | inducible reporter,17,17,570,9690,310
-TOX21 | inducible reporter,8,8,802,4698,1114
+TOX21 | inducible reporter,7,7,786,3942,1109
 TOX21 | biochemical reporter,4,1,786,3144,66
 CCTE_GLTED | enzyme reporter,4,4,32,74,62
 CCTE_GLTED | binding reporter,2,2,40,59,57
