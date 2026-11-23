@@ -1,0 +1,8 @@
+stage,n,note
+2b_tier1_with_toxcast_categoryA_endpoint,802,of 2720 Tier 1 chemicals
+2b_tier1_with_evaluable_categoryA_result,802,at least one active or inactive_evaluable Category A result
+2b_chemical_gene_pairs_tested,17760,Category A
+2b_chemical_gene_pairs_evaluable_ge1,11883,Decision 2: enters primary analysis
+2b_chemical_gene_pairs_evaluable_ge2,935,Decision 2: can be called 'no activity observed under adequate opportunity'
+2b_genes_in_evaluable_pairs,188,
+2b_chemicals_in_evaluable_pairs,802,

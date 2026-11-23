@@ -1,0 +1,15 @@
+family,n_endpoints,n_genes,n_chemicals,n_results,n_active
+NVS | enzyme reporter,91,91,224,948,186
+ERF | enzyme reporter,61,59,3,65,32
+NVS | binding reporter,57,54,297,887,204
+ERF | binding reporter,44,44,2,44,36
+ATG | inducible reporter,17,17,570,9690,310
+TOX21 | inducible reporter,8,8,802,4698,1114
+TOX21 | biochemical reporter,4,1,786,3144,66
+CCTE_GLTED | enzyme reporter,4,4,32,74,62
+CCTE_GLTED | binding reporter,2,2,40,59,57
+CCTE_DEISENROTH | ratiometric,1,1,23,23,13
+CPHEA_STOKER | functional reporter,1,1,35,35,3
+ERF | inducible reporter,1,1,4,4,0
+HCAN | enzyme reporter,1,1,26,26,13
+TOX21 | functional reporter,1,1,786,786,35

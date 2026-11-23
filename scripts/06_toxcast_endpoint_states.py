@@ -64,18 +64,41 @@ def main():
     ac = pd.to_numeric(d["ac50"].where(~d["ac50"].isin(NA)), errors="coerce")
     d["ac50_um_active"] = ac.where((d["s_strict"] == "active") & (d["conc_unit"].str.strip() == "uM"))
 
-    g = d.groupby(["dsstox_substance_id", "aeid"], sort=False)
-    out = g.agg(n_samples=("spid", "nunique"),
-                n_active=("s_strict", lambda s: int((s == "active").sum())),
-                n_inactive=("s_strict", lambda s: int((s == "inactive_evaluable").sum())),
-                n_inconclusive=("s_strict", lambda s: int((s == "inconclusive").sum())),
-                n_unavailable=("s_strict", lambda s: int((s == "unavailable").sum())),
-                activity_state=("s_strict", lambda s: collapse(s.to_numpy())),
-                activity_state_epa_binary=("s_binary", lambda s: collapse(s.to_numpy())),
-                hitc_values=("hitc_num", lambda s: "|".join(f"{v:.3f}" for v in s)),
-                ac50_um_median_active=("ac50_um_active", "median"),
-                conc_unit=("conc_unit", lambda s: "|".join(sorted(set(s.fillna(""))))),
-                aenm=("aenm", "first")).reset_index()
+    key = ["dsstox_substance_id", "aeid"]
+    d["dsstox_substance_id"] = d["dsstox_substance_id"].astype(str)
+    d["aeid"] = d["aeid"].astype(str)
+
+    def counts(col, prefix):
+        c = pd.crosstab([d["dsstox_substance_id"], d["aeid"]], d[col])
+        for st in ["active", "inactive_evaluable", "inconclusive", "unavailable"]:
+            if st not in c.columns:
+                c[st] = 0
+        return c[["active", "inactive_evaluable", "inconclusive", "unavailable"]].add_prefix(prefix)
+
+    def collapse_vec(c, p):
+        a, i, inc = c[p + "active"], c[p + "inactive_evaluable"], c[p + "inconclusive"]
+        ev = a + i
+        return np.select([(ev > 0) & (a >= ev / 2), (ev > 0) & (a == 0), ev > 0, inc > 0],
+                         ["active", "inactive_evaluable", "inconclusive", "inconclusive"], "unavailable")
+
+    cs, cb = counts("s_strict", "s_"), counts("s_binary", "b_")
+    out = cs.join(cb)
+    out["activity_state"] = collapse_vec(out, "s_")
+    out["activity_state_epa_binary"] = collapse_vec(out, "b_")
+    out = out.rename(columns={"s_active": "n_active", "s_inactive_evaluable": "n_inactive",
+                              "s_inconclusive": "n_inconclusive", "s_unavailable": "n_unavailable"})
+    out = out.drop(columns=[c for c in out.columns if c.startswith("b_")])
+
+    g = d.groupby(key, sort=False)
+    d["hitc_txt"] = pd.Series(h, index=d.index).map(lambda v: "NA" if np.isnan(v) else f"{v:.3f}")
+    extra = pd.DataFrame({
+        "n_samples": g["spid"].nunique(),
+        "hitc_values": g["hitc_txt"].agg("|".join),
+        "ac50_um_median_active": g["ac50_um_active"].median(),
+        "conc_unit": g["conc_unit"].agg(lambda s: "|".join(sorted(set(s.astype(str))))),
+        "aenm": g["aenm"].first(),
+    })
+    out = out.join(extra).reset_index()
 
     keep = ["aeid", "category", "family", "ncbi_gene_id", "intended_target_name", "design_type",
             "assay_source", "signal_direction", "compat_candidate_provisional"]
