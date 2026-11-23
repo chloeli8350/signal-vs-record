@@ -44,3 +44,13 @@ Made before any ToxCast-CTD association was examined.
 - **Frozen table:** data/processed/assay_eligibility_v1.csv, tag `assay_elig_v1`. Final counts (tested on Tier 1): Category A 293 endpoints (199 genes, 14 families); B 455; C 441; excluded 132.
 - Supersedes the 2026-11-23 "assay review method" entry, which named a student reviewer; the reviewers were as stated here.
 - No CTD results were viewed before this freeze.
+
+
+## 2026-11-23 — Correction to assay eligibility (v1.1) and endpoint states (Steps 2.8–2.10)
+- **Correction (before any CTD data were examined):** TOX21_ELG1_LUC_Agonist (aeid 781, ATAD5) changed from Category A to **Category C**. The assay measures luciferase-tagged ATAD5 protein abundance, but ATAD5 levels rise as a general DNA-damage / replication-stress response; under the pre-specified rule that general stress readouts are Category C, it is classified as a stress marker. (Reviewers: C, B; initial adjudication A, revised by the student.) Re-frozen as `assay_elig_v1.1`.
+- **Endpoint states:** rules in docs/endpoint_state_rules.md (v1); samples classified by hitc ≥ 0.90 (active), hitc < 0, fitc 36 or ≥ 3 flags on actives, and 0.10–0.90 → inconclusive; collapsed to one row per chemical × endpoint (active if ≥ half of evaluable samples active). EPA-binary reading kept as a sensitivity analysis.
+- **Decision 2 (minimum assay opportunity), fixed from the inventory:** a chemical–gene pair enters the primary analysis with ≥ 1 evaluable Category A endpoint; it can be described as "no activity observed under adequate assay opportunity" only with ≥ 2 evaluable endpoints.
+- **Decision 3:** no sample-level qc_excluded in v1 (analytical QC file not applied; stated limitation).
+- **Pre-specified (gap 1):** a fully unfiltered cytotoxicity sensitivity analysis, in addition to the burst-informed primary and the no_burst_detected variant.
+- Counts: see results/endpoint_state_counts.csv, results/funnel_stage2b.csv and results/assay_inventory.csv.
+- No CTD results were viewed before these decisions.
