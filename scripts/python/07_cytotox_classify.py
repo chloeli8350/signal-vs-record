@@ -22,6 +22,7 @@ EP = dict(            # endpoint-level results file (one row per chemical x assa
     aeid="aeid",
     hit="hitc",                   # activity call / hit probability
     ac50="ac50",                  # potency
+    unit="conc_unit",             # only "uM" rows are comparable with the burst bound (uM)
 )
 BU = dict(            # cytotox_invitrodb_v4_3_AUG2025.xlsx (verified 2026-11-22)
     chem="dsstox_substance_id",
@@ -40,6 +41,8 @@ AC50_IS_LOG10 = False  # set True if your AC50 values are log10(uM) (range rough
 def classify(row):
     if not row["_active"]:
         return "not_active"
+    if row["_non_um"]:
+        return "cytotox_unavailable"          # AC50 not in uM: cannot compare with burst bound
     if pd.isna(row["_lower_um"]) or pd.isna(row["_ntst"]) or row["_ntst"] == 0:
         return "cytotox_unavailable"          # chemical not in burst file / not tested
     if row["_at_default"]:
@@ -70,6 +73,11 @@ def main(a):
 
     ac50 = pd.to_numeric(out[EP["ac50"]], errors="coerce")
     out["_ac50_um"] = 10 ** ac50 if AC50_IS_LOG10 else ac50
+    if EP["unit"] in out.columns:
+        out.loc[out[EP["unit"]].astype(str).str.strip() != "uM", "_ac50_um"] = np.nan
+        out["_non_um"] = out[EP["unit"]].astype(str).str.strip() != "uM"
+    else:
+        out["_non_um"] = False
     out["_lower_um"] = pd.to_numeric(out["burst_lower_bnd_um"], errors="coerce")
     out["_ntst"] = pd.to_numeric(out["burst_ntst"], errors="coerce")
     out["_nhit"] = pd.to_numeric(out["burst_nhit"], errors="coerce")
