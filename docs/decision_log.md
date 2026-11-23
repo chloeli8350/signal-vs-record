@@ -39,8 +39,8 @@ Made before any ToxCast-CTD association was examined.
 
 ## 2026-11-23 — Assay eligibility: review outcome, amendment, and FREEZE (Steps 2.5–2.7)
 - **Review:** random sample of 65 of 103 flagged Category A endpoints (seed 20261123). Reviewer 1: Claude (Anthropic), an AI model used as a disclosed reviewer. Reviewer 2: Chloe. Agreement 43/65 (66.2%), Cohen's kappa 0.49. Disagreements (22) adjudicated by the student. Result: 44/65 (68%) sampled endpoints moved out of Category A.
-- **Amendment (made before any CTD data were examined):** because most sampled flagged endpoints failed Category A criteria, the 38 flagged endpoints that were not in the sample were reassigned to Category B ("unverified cell-based reporter"), recorded as review_status = not_sampled_moved_to_B. Category A therefore contains only endpoints that did not require review or that passed review.
+- **Amendment (made before any CTD data were examined):** because most sampled flagged endpoints failed Category A criteria, the 38 flagged endpoints tested on Tier 1 chemicals that were not in the sample (98 across all endpoints, including 60 not tested on any Tier 1 chemical) were reassigned to Category B ("unverified cell-based reporter"), recorded as review_status = not_sampled_moved_to_B. Category A therefore contains only endpoints that did not require review or that passed review.
 - **Families:** assay_source | design_type (docs/assay_families.md).
-- **Frozen table:** data/processed/assay_eligibility_v1.csv, tag `assay_elig_v1`. Final counts (tested on Tier 1): to be copied from the finalize script output.
+- **Frozen table:** data/processed/assay_eligibility_v1.csv, tag `assay_elig_v1`. Final counts (tested on Tier 1): Category A 293 endpoints (199 genes, 14 families); B 455; C 441; excluded 132.
 - Supersedes the 2026-11-23 "assay review method" entry, which named a student reviewer; the reviewers were as stated here.
 - No CTD results were viewed before this freeze.
