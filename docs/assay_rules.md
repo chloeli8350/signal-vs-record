@@ -1,29 +1,4 @@
-# ToxCast Assay Classification Rules
-
-## Category A — Gene-specific
-
-A single molecular target with a verified human NCBI Gene ID.
-
-## Category B — Pathway or target-family
-
-Pathway or target-family readouts without a specific gene.
-
-## Category C — Nonspecific or ambiguous
-
-Viability or cytotoxicity assays, background controls, unresolved 
-targets, and non-human targets without verified orthology.
-
-## Measurement-Type Tags
-
-Each assay will receive one measurement-type tag:
-
-- Binding
-- Enzyme activity
-- Receptor activation
-- Reporter or transcription
-- Expression
-- Other# ToxCast 
-Assay Classification Rules
+#ToxCast Assay Classification Rules
 
 ## Category A — Gene-specific assays
 
