@@ -66,6 +66,15 @@ def main(x):
     d["review_status"] = "not_required"
     d.loc[d["review_needed"] == "True", "review_status"] = "not_sampled"
     d.loc[reviewed, "review_status"] = "reviewed"
+    # Amendment (option 2): unsampled flagged Category A endpoints -> Category B (conservative)
+    if x.unsampled_to_b:
+        mv = (d["review_status"] == "not_sampled") & (d["category"] == "A")
+        d.loc[mv, "category_reason"] = "AMENDMENT: flagged for review, not sampled; 68% of sampled flagged " \
+            "endpoints failed Category A, so reassigned to B as unverified cell-based reporter (rule: " + \
+            d.loc[mv, "category_reason"] + ")"
+        d.loc[mv, "category"] = "B"
+        d.loc[mv, "review_status"] = "not_sampled_moved_to_B"
+        print(f"Amendment: {int(mv.sum())} unsampled flagged Category A endpoints reassigned to B")
     d["reviewed_by"] = ""
     d.loc[reviewed, "reviewed_by"] = x.reviewed_by
     d = d.drop(columns=["final_call", "final_reason"])
@@ -109,4 +118,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--review", default="results/assay_review_final.csv")
     p.add_argument("--reviewed-by", default="")
+    p.add_argument("--unsampled-to-b", action="store_true",
+                   help="reassign flagged-but-unsampled Category A endpoints to Category B")
     main(p.parse_args())

@@ -1,0 +1,27 @@
+family,A,B
+APR | enzyme reporter,0,3
+ATG | inducible reporter,17,120
+BSK | binding reporter,0,126
+BSK | cytokine quantitation reporter,0,5
+CCTE_DEISENROTH | functional reporter,0,4
+CCTE_DEISENROTH | inducible reporter,0,12
+CCTE_DEISENROTH | ratiometric,1,0
+CCTE_GLTED | binding reporter,3,0
+CCTE_GLTED | enzyme reporter,5,0
+CEETOX | inducible reporter,0,22
+CLD | inducible reporter,0,48
+CPHEA_STOKER | functional reporter,1,0
+ERF | binding reporter,111,1
+ERF | enzyme reporter,78,0
+ERF | inducible reporter,2,0
+HCAN | enzyme reporter,1,0
+LTEA | inducible reporter,0,98
+NVS | binding reporter,58,0
+NVS | enzyme reporter,130,0
+OT | binding reporter,0,14
+OT | inducible reporter,0,3
+TOX21 | biochemical reporter,4,2
+TOX21 | functional reporter,1,0
+TOX21 | inducible reporter,10,79
+UPITT | binding reporter,0,4
+UTOR | binding reporter,1,0
