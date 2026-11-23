@@ -1,6 +1,0 @@
-tier,tier_reason,n_cas
-Tier 1,single_name_exact_cas_unique_dtxsid,3100
-Tier 2,provisional_or_alias_supported,221
-Tier 3,unresolved_or_complex_identity,68
-Tier 3,no_or_multiple_dsstox_match,54
-Tier 3,material_flag,52
