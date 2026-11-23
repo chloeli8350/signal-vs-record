@@ -1,8 +1,7 @@
-# Assay eligibility rules (Step 2.5) — DRAFT v0, for review
+# Assay eligibility rules (Step 2.5) — v1
 
-Status: DRAFT v0 written 2026-11-23 from the actual annotation values of the 1,321 endpoints tested on ≥1 Tier 1 chemical.
-To be reviewed and edited by the project team BEFORE coding and BEFORE any CTD results are viewed.
-Reviewed by: ______ Date approved: ______
+Status: v1. Draft v0 written 2026-11-23 from the actual annotation values of the 1,321 endpoints tested on ≥1 Tier 1 chemical; decisions below settled and reviewed with the mentor 2026-11-23, BEFORE coding and BEFORE any CTD results were viewed.
+Reviewed by: Chloe and Vivek  Date approved: 11/23/26
 
 Inputs: data/processed/assay_endpoints_all.csv (one row per endpoint) and data/processed/assay_annotation.csv (endpoint × human gene).
 Columns used (all from EPA annotation files, never from activity outcomes): `mapping_status`, `multi_gene`, `intended_target_type`, `design_type`, `design_type_sub`, `assay_format_type`, `cell_viability_assay`, `burst_assay`, `assay_endpoint_name`, `signal_direction`.
@@ -19,7 +18,7 @@ Used only for quality control, never as evidence of gene-specific activity (Sec.
 | Q1 | `cell_viability_assay` = 1 | EPA flags it as a viability assay |
 | Q2 | `burst_assay` = 1 | Used in EPA's cytotoxicity burst calculation |
 | Q3 | `design_type` = viability reporter | Measures cell health, not a target |
-| Q4 | `design_type` = background reporter (`design_type_sub` = artifact detection) | Detects assay interference (e.g. autofluorescence, reporter inhibition) — **DECISION 2** |
+| Q4 | `design_type` = background reporter (`design_type_sub` = artifact detection) | Detects assay interference (e.g. autofluorescence, reporter inhibition) — Decision 2 |
 
 ## Step 1b. Exclusion (not categorized)
 | Rule | Condition | Outcome |
@@ -41,9 +40,9 @@ Used only for quality control, never as evidence of gene-specific activity (Sec.
 |---|---|---|
 | B1 | `multi_gene` = TRUE | Endpoint maps to >1 gene (plan: multi-gene → B or C) |
 | B2 | `intended_target_type` ∈ {pathway, rna, extracellular, molecular messenger, hormone, chemical, dna} | Readout is a pathway, expression level or downstream product, not one target's activity |
-| B3 | `design_type_sub` ∈ {immunoassay: elisa, cytokine-specific antibody bead-based method, hormone induction, metabolite detection, cAMP measurement, intracellular calcium} | Quantifies a downstream product or second messenger — **DECISION 3** |
+| B3 | `design_type_sub` ∈ {immunoassay: elisa, cytokine-specific antibody bead-based method, hormone induction, metabolite detection, cAMP measurement, intracellular calcium} | Quantifies a downstream product or second messenger — Decision 3 |
 | B4 | `design_type` = cytokine quantitation reporter | Downstream secreted product |
-| B5 | `assay_endpoint_name` contains `_CIS` (Attagene cis-factorial) | Response-element reporter: any factor binding that element can drive it — **DECISION 1** |
+| B5 | `assay_endpoint_name` contains `_CIS` (Attagene cis-factorial) | Response-element reporter: any factor binding that element can drive it — Decision 1 |
 
 ## Step 4. Category A — gene-specific
 An endpoint is Category A only if ALL hold:
@@ -78,9 +77,9 @@ Typical A: radioligand binding to one receptor (e.g. NVS), enzyme activity on on
 For each endpoint: `category` (A/B/C/excluded), `category_reason` (rule ID + one line), `qc_only`, `review_needed`, `compat_candidate`, `reviewed_by`.
 Report in the paper: number of endpoints assigned by each rule (table), so readers can see which rules drove the classification.
 
-## DECISIONS for the team (edit before approval)
-1. **Attagene `_CIS` reporters → B** (response element), while `_TRANS` single-receptor reporters → A. Agree?
-2. **Background reporters (artifact detection) → QC-only** rather than plain C. Agree?
-3. **cAMP and intracellular calcium → B** (second messengers downstream of the receptor), even when the assay was built around one receptor. Alternative: A with review_needed. Choose one.
-4. **Review scope** for `review_needed` endpoints: all of them (preferred if the number is manageable), or a random sample of ___ with the result reported as an estimated error rate?
-5. **Pre-specified sensitivity analysis (recommended):** primary analysis uses Category A only; a sensitivity analysis repeats it with Category A + B. Shows whether conclusions depend on the strictness of the gene-specific definition. Agree?
+## Decisions (settled 2026-11-23)
+1. **Attagene `_CIS` → Category B; `_TRANS` → Category A** (with `review_needed`, as cell-based reporters). A cis reporter responds to any factor binding its DNA response element; a trans reporter reads one receptor.
+2. **Background reporters (artifact detection) → QC-only.** They detect assay interference, not target biology.
+3. **cAMP and intracellular calcium → Category B.** Second messengers are downstream of the named target, matching the plan's definition of B.
+4. **Review scope:** if `review_needed` endpoints ≤ 100, both reviewers review all of them. If > 100, both review a random sample of 60 (fixed random seed, recorded) **plus every functional reporter and ratiometric endpoint**; agreement and the down-classification rate in the sample are reported as estimates for the whole set.
+5. **Sensitivity analysis:** primary analysis uses Category A only; a pre-specified sensitivity analysis repeats it with Category A + B.
