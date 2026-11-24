@@ -7,3 +7,4 @@ data/interim/
 .venv/
 data/raw/
 data/interim/
+data/processed/ctd_human_ixns_v1.parquet

@@ -1,0 +1,12 @@
+stage,n,note
+ctd_file_rows,3190383,all organisms
+removed_non_human,1855179,OrganismID != 9606
+human_rows,1335204,
+dropped_missing_or_bad_id,0,see results/ctd_dropped.csv
+human_rows_kept,1335204,unique interactions
+rows_after_action_explode,2055735,one row per interaction x action
+rows_with_action_but_no_type,0,cannot be matched to a relationship category
+unique_chemicals_human,11129,CTD ChemicalID
+unique_chemicals_with_cas,5799,CasRN present (needed for the CAS link)
+unique_genes_human,28613,
+unique_chemical_gene_pairs,832709,

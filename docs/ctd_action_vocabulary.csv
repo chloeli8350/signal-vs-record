@@ -1,0 +1,136 @@
+ctd_type,ctd_action,n_rows
+ADP-ribosylation,decreases,91
+ADP-ribosylation,increases,313
+N-linked glycosylation,affects,1
+N-linked glycosylation,decreases,3
+N-linked glycosylation,increases,9
+O-linked glycosylation,decreases,3
+O-linked glycosylation,increases,3305
+abundance,affects,788
+abundance,decreases,1301
+abundance,increases,97035
+acetylation,affects,213
+acetylation,decreases,220
+acetylation,increases,970
+activity,affects,1760
+activity,decreases,21888
+activity,increases,37757
+acylation,increases,16
+alkylation,affects,2
+alkylation,decreases,36
+alkylation,increases,48
+amination,decreases,38
+amination,increases,7
+binding,affects,68666
+carbamoylation,decreases,2
+carbamoylation,increases,10
+carboxylation,affects,1
+carboxylation,decreases,4
+carboxylation,increases,8
+chemical synthesis,affects,165
+chemical synthesis,decreases,264
+chemical synthesis,increases,3213
+cleavage,affects,219
+cleavage,decreases,401
+cleavage,increases,11100
+cotreatment,affects,308523
+degradation,affects,17
+degradation,decreases,381
+degradation,increases,2384
+ethylation,decreases,32
+export,affects,167
+export,decreases,162
+export,increases,599
+expression,affects,72652
+expression,decreases,436034
+expression,increases,526006
+farnesylation,affects,2
+farnesylation,decreases,11
+farnesylation,increases,3
+folding,affects,616
+folding,decreases,14
+folding,increases,10
+geranoylation,decreases,20
+glucuronidation,affects,53
+glucuronidation,decreases,28
+glucuronidation,increases,1090
+glutathionylation,affects,1
+glutathionylation,decreases,11
+glutathionylation,increases,226
+glycation,decreases,2
+glycation,increases,24
+glycosylation,affects,2
+glycosylation,decreases,14
+glycosylation,increases,31
+hydrolysis,affects,25
+hydrolysis,decreases,7
+hydrolysis,increases,604
+hydroxylation,affects,24
+hydroxylation,decreases,90
+hydroxylation,increases,831
+import,affects,29
+import,decreases,67
+import,increases,731
+lipidation,affects,26
+lipidation,decreases,33
+lipidation,increases,540
+localization,affects,10494
+localization,decreases,238
+localization,increases,1284
+metabolic processing,affects,1362
+metabolic processing,decreases,431
+metabolic processing,increases,4885
+methylation,affects,17962
+methylation,decreases,25634
+methylation,increases,35516
+mutagenesis,affects,22
+mutagenesis,decreases,2
+mutagenesis,increases,878
+myristoylation,decreases,1
+nitrosation,decreases,35
+nitrosation,increases,43
+oxidation,affects,235
+oxidation,decreases,32
+oxidation,increases,15045
+palmitoylation,decreases,1
+palmitoylation,increases,1590
+phosphorylation,affects,4082
+phosphorylation,decreases,11199
+phosphorylation,increases,28484
+polymerization,affects,2
+prenylation,decreases,38
+prenylation,increases,15
+reaction,affects,20276
+reaction,decreases,153198
+reaction,increases,63381
+reduction,affects,39
+reduction,decreases,35
+reduction,increases,964
+response to substance,affects,13609
+response to substance,decreases,6196
+response to substance,increases,6690
+ribosylation,increases,4
+secretion,affects,583
+secretion,decreases,2084
+secretion,increases,15542
+splicing,affects,618
+splicing,decreases,11
+splicing,increases,172
+stability,affects,9
+stability,decreases,227
+stability,increases,680
+sulfation,affects,21
+sulfation,decreases,35
+sulfation,increases,247
+sumoylation,affects,57
+sumoylation,decreases,495
+sumoylation,increases,1187
+transport,affects,536
+transport,decreases,148
+transport,increases,2301
+ubiquitination,affects,27
+ubiquitination,decreases,169
+ubiquitination,increases,456
+uptake,affects,139
+uptake,decreases,391
+uptake,increases,3719
