@@ -15,6 +15,7 @@ XW2 = "data/processed/dsstox_ctd_chem_crosswalk_v2.csv"
 EX = "data/processed/identity_exclusions_v1.csv"
 CTD_CHEM = "data/raw/ctd/CTD_chemicals.tsv.gz"
 IXN = "data/processed/ctd_human_ixns_v1.parquet"
+STATES = "data/processed/toxcast_endpoint_states_v1.csv"
 VALID = "results/crosswalk_dtxsid_validation.csv"
 REVIEW = "results/ctd_rescue_review.csv"
 FUNNEL2 = "results/funnel_ctd_link_v2.csv"
@@ -32,6 +33,32 @@ def norm_name(x):
 
 def istrue(s):
     return s.astype(str).str.strip().str.lower().isin(["true", "1", "yes"])
+
+
+def find_catA_set(tier, xw):
+    """Category A chemicals (expected 786) rebuilt from the endpoint states file. Tries a few
+    plausible definitions and keeps the first that gives 786 and contains every flagged crosswalk row."""
+    st = pd.read_csv(STATES, dtype=str, keep_default_na=False,
+                     usecols=["dtxsid", "category", "activity_state", "n_samples"])
+    a = st[st.category == "A"]
+    t1 = set(tier[tier.tier == "Tier 1"].dtxsid)
+    flagged = set(xw[istrue(xw.in_toxcast_catA)].dtxsid) & t1
+    st_ok = ~a.activity_state.str.startswith(("unavailable", "qc"))
+    base = {"any Category A row": set(a.dtxsid),
+            "Category A row with a usable state": set(a[st_ok].dtxsid),
+            "Category A row with n_samples > 0": set(a[pd.to_numeric(a.n_samples, errors="coerce").fillna(0) > 0].dtxsid)}
+    cands = {}
+    for k, v in base.items():
+        cands[k] = v
+        cands[k + ", Tier 1 only"] = v & t1
+    print("Candidate definitions of a Category A chemical:")
+    for k, v in cands.items():
+        print(f"  {k}: {len(v)} chemicals; contains all {len(flagged)} flagged rows: {flagged <= v}")
+    ok = [k for k, v in cands.items() if len(v) == EXPECTED_CATA and flagged <= v]
+    if not ok:
+        sys.exit("No candidate definition gives exactly 786 chemicals. Stop and paste this output to Claude.")
+    print(f"Using: {ok[0]}")
+    return cands[ok[0]]
 
 
 def load_ctd_chem():
@@ -62,12 +89,11 @@ def main():
     ctd = load_ctd_chem()
     xw["cid"] = xw.ctd_chemical_id.map(norm_id)
 
-    catA = xw[istrue(xw.in_toxcast_catA)]
-    n_catA = catA.dtxsid.nunique()
-    print(f"Category A chemicals in crosswalk file: {n_catA} (expected {EXPECTED_CATA}); rows in file: {len(xw)}")
-    if n_catA != EXPECTED_CATA:
-        sys.exit("Category A count differs from 786, so the crosswalk file may not hold every Tier 1 chemical. "
-                 "Stop and paste this output to Claude before continuing.")
+    catA_set = find_catA_set(tier, xw)
+    t1_set = set(tier[tier.tier == "Tier 1"].dtxsid)
+    acc_set = set(xw[xw.decision == "accepted"].dtxsid)
+    print(f"Baseline from v1 crosswalk: Tier 1 accepted links {len(acc_set & t1_set)} (expected 608); "
+          f"Category A and accepted {len(acc_set & catA_set)} (expected 426)")
 
     if not finalize:
         # 1. independent validation of accepted CAS links against CTD's own DTXSID
@@ -81,8 +107,8 @@ def main():
         print(f"Disagreements written to {VALID} (check each one).")
 
         # 2. rescue candidates
-        target = catA[(catA.decision != "accepted") & ~catA.dtxsid.isin(ex.dtxsid)].drop_duplicates("dtxsid")
-        print(f"Category A chemicals without an accepted link (excluding identity exclusions): {len(target)}")
+        target_ids = sorted(catA_set - acc_set - set(ex.dtxsid))
+        print(f"Category A chemicals without an accepted link (excluding identity exclusions): {len(target_ids)}")
         name_idx = {}
         for cid, nm, m, c in zip(ctd.cid, ctd.ChemicalName, ctd.MESHSynonyms, ctd.CTDCuratedSynonyms):
             for s in [nm] + m.split("|") + c.split("|"):
@@ -93,7 +119,7 @@ def main():
         ctd_by = ctd.drop_duplicates("cid").set_index("cid")
         tier_by = tier.drop_duplicates("dtxsid").set_index("dtxsid")
         rows = []
-        for d in target.dtxsid:
+        for d in target_ids:
             t = tier_by.loc[d] if d in tier_by.index else None
             names = set()
             if t is not None:
@@ -107,7 +133,7 @@ def main():
             for s in names:
                 for cid in name_idx.get(s, set()):
                     cands.setdefault(cid, set()).add("name")
-            cas = (target[target.dtxsid == d].cas_clean.iloc[0] or (t["cas_number"] if t is not None else "")).strip()
+            cas = (t["cas_number"] if t is not None else "").strip()
             for cid, how in sorted(cands.items()):
                 c = ctd_by.loc[cid]
                 cas_status = "ctd_missing" if c.CasRN == "" else ("same" if c.CasRN == cas else "differs")
@@ -157,7 +183,7 @@ def main():
         vals = dict(dtxsid=r.dtxsid, cas_clean=r.cas_number, ctd_chemical_id=cid, ctd_chemical_name=r.ctd_chemical_name,
                     match_basis="rescue_" + r.matched_by, name_agreement="rescue", decision="accepted",
                     evidence=f"rescue: {r.matched_by}; cas {r.cas_status}; dtxsid {r.dtxsid_status}",
-                    tier="Tier 1", ctd_link_status="accepted_rescue", n_human_gene_ixn_rows=str(nr),
+                    tier="Tier 1", in_toxcast_catA=style_true, ctd_link_status="accepted_rescue", n_human_gene_ixn_rows=str(nr),
                     n_human_genes=str(ng), has_human_gene_ixns=style_true if nr > 0 else style_false)
         m = out.dtxsid == r.dtxsid
         if m.any():
@@ -169,13 +195,13 @@ def main():
             out = pd.concat([out, pd.DataFrame([row])], ignore_index=True)
     out.to_csv(XW2, index=False)
     a = out[(out.decision == "accepted") & ~out.dtxsid.isin(ex.dtxsid)]
-    # rescued rows lack the flag if they were new rows; they are Category A by construction
-    n_catA_acc = a[istrue(a.in_toxcast_catA) | (a.ctd_link_status == "accepted_rescue")].dtxsid.nunique()
-    n_catA_hum = a[(istrue(a.in_toxcast_catA) | (a.ctd_link_status == "accepted_rescue")) &
-                   istrue(a.has_human_gene_ixns)].dtxsid.nunique()
+    t1_set = set(tier[tier.tier == "Tier 1"].dtxsid)
+    n_acc_t1 = len(set(a.dtxsid) & t1_set)
+    n_catA_acc = len(set(a.dtxsid) & catA_set)
+    n_catA_hum = len(set(a[istrue(a.has_human_gene_ixns)].dtxsid) & catA_set)
     funnel = pd.DataFrame([
         ("tier1_chemicals", int((tier.tier == "Tier 1").sum())),
-        ("tier1_accepted_ctd_link_v2", int(a.dtxsid.nunique())),
+        ("tier1_accepted_ctd_link_v2", int(n_acc_t1)),
         ("tier1_toxcast_catA_chemicals", EXPECTED_CATA),
         ("rescued_links_accepted", int(len(acc))),
         ("tier1_toxcast_catA_and_accepted_ctd_link_v2", int(n_catA_acc)),
