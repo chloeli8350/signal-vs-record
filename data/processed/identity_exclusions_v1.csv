@@ -1,0 +1,5 @@
+dtxsid,reason,substance_type_dashboard,checked_date,checked_by
+DTXSID9022360,FDA entry is the ethoxylate polymer; DSSTox record is the 4-tert-octylphenol monomer (identity mismatch),single structure,2026-11-24,student
+DTXSID0041721,D&C Yellow No. 10 (CAS 8004-92-0) is a UVCB/mixture with a generic drawing,UVCB / mixture,2026-11-24,student
+DTXSID8034085,Octylphenol ethoxylate polymer (CAS 9002-93-1) with a generic drawing,Polymer,2026-11-24,student
+DTXSID8047501,FDA entry is methylpolysilicone (CAS 9004-73-3) but the dashboard structure is a monomer fragment,not shown,2026-11-24,student

@@ -74,3 +74,18 @@ Made before any ToxCast-CTD association was examined.
 - Chemicals with no accepted CTD link (360 Category A chemicals) are outside the population. They are described as "not linked to CTD", never as "no evidence".
 - Sensitivity analysis S1 (pre-specified): repeat the analysis only on chemicals with at least one human gene interaction (n = 227).
 - Reporting: both analyses are reported whatevere favors well-studied chemicals, so conclusions apply to curated food-use chemicals.
+
+## 2026-11-24 - DSSTox-CTD chemical crosswalk (Step 4.4)
+- Method: CAS exact match (check-digit validated) of Tier 1 chemicals to CTD_chemicals. 128 CAS matches with differing names were reviewed.
+- Review: AI desk screen of all 128 rows (file text only). Student verified all 9 flagged rows and a random 10 of the other 119 (seed 20261124) on the CTD site; 10 of 10 random rows matched. The remaining 109 rows are AI-screened only and are described that way in Methods.
+- Outcome: 126 accepted, 1 excluded (DTXSID9022360), 1 ambiguous (DTXSID8034085, CTD record is a class term).
+- Funnel: 2,720 Tier 1; 716 CAS-matched to CTD; 608 accepted links; 426 Category A with accepted link; 227 of those with human gene records.
+- Scope: no change. Section 11 descriptive fallback retained. No ToxCast-vs-CTD association has been viewed.
+- Open: DTXSID7042061 (pichtosin; CTD record is a mixture) is accepted by the student; flagged as a limitation.
+
+## 2026-11-24 - Residual identity check (CompTox Dashboard) and exclusions v1
+- Rule: keep only a defined single compound whose DSSTox record is the same substance as the FDA-listed entry.
+- Checked 5 chemicals. Excluded 4: DTXSID9022360 (FDA entry is the ethoxylate; record is the monomer), DTXSID0041721 (UVCB/mixture), DTXSID8034085 (polymer), DTXSID8047501 (methylpolysilicone polymer; dashboard shows a monomer fragment).
+- Kept 1: DTXSID7024906 (D&C Yellow No. 11): single structure; substance type not shown; CAS 8003-22-3 is a commercial-dye CAS. Weaker keep, flagged as a limitation.
+- Exclusions are in data/processed/identity_exclusions_v1.csv and are applied when the analysis population is built. The identity file and the crosswalk are unchanged.
+- No ToxCast-vs-CTD association has been viewed.
