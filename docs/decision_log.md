@@ -54,3 +54,16 @@ Made before any ToxCast-CTD association was examined.
 - **Pre-specified (gap 1):** a fully unfiltered cytotoxicity sensitivity analysis, in addition to the burst-informed primary and the no_burst_detected variant.
 - Counts: see results/endpoint_state_counts.csv, results/funnel_stage2b.csv and results/assay_inventory.csv.
 - No CTD results were viewed before these decisions.
+
+## 2026-11-24 - Provenance clarifications (no analysis changes; no CTD results viewed)
+- Identity file: the tiered CAS-level file was finalized 2026-11-22, before ToxCast data were joined. Tag tier1_v1 was applied retrospectively on 2026-11-24 to commit <hash>; it was not backdated. The Part 1 cleanup scripts (clean.py, detect.py) were committed later, in e8fba36. The cleanup did not use ToxCast information: [CONFIRM yes/no].
+- ATAD5 (aeid 781) was moved to Category C in eligibility v1.1 because [REASON]. Activity results for this endpoint [had / had not] been seen at that point. No CTD data had been opened.
+- Assay review: the student first made independent calls (commit fd9eea1). The final review file instead merges independent calls by Claude (AI, disclosed) and Chloe (6e8b270). The student's file was removed from the working tree because [REASON] and is kept as results/assay_review_student_original.csv. The student adjudicated all 22 disagreements (cf055c4). Agreement 43/65 (66.2%and kept. The audit covered flagged endpoints only, so it does not validate the unreviewed Category A endpoints.
+
+## 2026-11-24 - Identity file first committed
+- The cleaned tiered file (data/processed/chemicals_tiered_all_clean.csv) was not committed until 2026-11-24. Its modification date was [DATE] and its SHA-256 is [HASH]. It was used as the identity file for Parts 2 and 3 from 2026-11-22. Tag tier1_v1 marks its first commit; it is not a freeze made before ToxCast was joined.
+- The identity cleanup did not use ToxCast information: [CONFIRM yes/no].
+
+## 2026-11-24 - Superseded pre-cleanup files
+- data/processed/chemicals_tier1.csv (3,100 rows) is the Tier 1 list before the 2026-11-22 cleanup moved 380 complex materials to Tier 3. Renamed superseded_chemicals_tier1_pre_cleanup.csv. scripts/02_tier_chemicals.R, which reads it, is superseded. All ToxCast steps (03_load_toxcast.py, 07a_assay_inventory.py) use chemicals_tiered_all_clean.csv (Tier 1 = 2,720).
+- results/tier1_audit_sample_50.csv was drawn from the pre-cleanup list. It is not used as the identity-accuracy estimate for the final Tier 1; a new sample will be drawn from the analysis population.
