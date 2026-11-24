@@ -49,3 +49,62 @@ Files (all in data/raw/toxcast/, checksums in docs/data_versions.csv):
 2. `hitc` < 0 → not inactive (`inconclusive` or `qc_excluded`; final rule in Step 2.9).
 3. `modl` = "none" → `unavailable`.
 4. Cytotox comparison only for rows with `conc_unit` = uM; others → `cytotox_unavailable`.
+
+## Cross-check against the EPA release README (added 2026-11-23)
+Source: `DB_release_README_SUMMARY.pdf` ("US EPA ToxCast Data Release August 2025 Summary Files", 14 pp.; sha256 in docs/data_versions.csv). Page numbers are the PDF's printed numbers.
+- Active threshold agrees with RN §6.3: "hitc or hitcall - Continuous activity hit call value. For research applications, hitc >= 0.9 is considered active whereas hitc < 0.9 is inactive." (README p. 9).
+- Negative hitc: the README's endpoint-performance section defines `hitc_na` as "Count of continuous hit calls less than 0. Indicative of responses in unintended direction." (p. 11).
+- AUG2024 vs AUG2025 filenames: the README for the August 2025 release lists every summary file with `AUG2024` in its name, including the mc5-6 CSV (pp. 1, 9). The date in a filename is EPA's file naming and does not indicate a different release.
+- Units: `ac50`, `bmd`, `acc` in uM (p. 10); `conc_max` / `conc_min` "tested log concentration, uM" (p. 9).
+- `mc6_flags` = "Concatenated list of flag names"; `flag.length` = flag count (p. 10). The README does not list flag meanings or `fitc` codes; those still need the RN or tcpl vignette.
+- `chid` = invitrodb chemical index, "DSSTox GSID 1:1 with CASRN" (p. 9).
+- MAP `target_type`: the README lists `entrez_gene_id`, `aop` or `ke` (pp. 3-4); the v4.3 file itself uses `key_event` instead of `ke`. For gene rows `target_id` is the NCBI Gene ID and `ncbi_taxon_id` is the gene's taxon (p. 4).
+- `burst_assay`, `cell_viability_assay`, `data_usability` ("Ignore; indicator if processed endpoint data is usable (1) or unusable (0)"), `export_ready` ("Ignore") defined on p. 3.
+- CYTO defaults: `cytotox_median_um` set to 1000 uM "if the burst percent was less than 5% or 2 hits" (p. 13).
+
+## Source and provenance (from main)
+- Primary file: mc5-6_winning_model_fits-flags_invitrodbv4_3_AUG2024.csv
+- Supporting documentation: invitrodb v4.3 release note, 21 August 2025.
+- Provenance note: The primary filename says AUG2024 while the supporting release documentation identifies v4.3 as released in summer 2025. Exact file-release correspondence remains to be reconciled.
+
+## Concentration and response fields
+- ac50: Concentration associated with 50% of modeled activity.
+- bmd: Benchmark dose estimate.
+- coff: Cutoff or threshold for a positive response.
+- max_med: Maximum median effect for the single concentration screened.
+- bmad: Baseline median absolute deviation.
+
+## Official v4.3 cautionary flag definitions
+- 5: Model directionality questionable.
+- 6: Active with only highest concentration above baseline (3 x BMAD).
+- 7: Active with one non-highest concentration above baseline (3 x BMAD).
+- 8: Inactive with multiple concentrations above baseline (3 x BMAD).
+- 9: BMD greater than AC50; indication of high baseline variability.
+- 10: Noisy data.
+- 11: Borderline.
+- 13: Average replicates per concentration below 2.
+- 14: Fewer than 4 concentrations tested.
+- 15: Gain AC50 below lowest concentration and loss AC50 below mean concentration.
+- 17: Efficacy below 50%.
+- 18: AC50 below lowest concentration tested.
+- 19: Cell-viability assay fit with GNLS winning model.
+- 20: No median responses above baseline (3 x BMAD).
+
+Flags are cautionary indicators, not automatic exclusion criteria. The release note states that 1-3 flags do not necessarily indicate poor fits.
+
+## Missing-data audit
+Counts from the inspected 3,527,285-row primary file:
+- hitc and hitcall: 0 missing.
+- ac50: 12,304 missing.
+- bmd: 1,585,631 missing.
+- coff: 0 missing.
+- max_med: 0 missing.
+- bmad: 0 missing.
+- mc6_flags: 235,544 missing.
+
+## Interpretation limitations
+- Missing measurements are not evidence of inactivity.
+- AC50 and BMD estimates do not independently establish human health risk.
+- Cautionary flags must be interpreted in context; they are not automatic exclusion rules.
+- ToxCast measures in-vitro bioactivity, not human clinical outcomes.
+- Assay eligibility and human gene-target compatibility are determined separately using the assay classification rules.
