@@ -1,0 +1,9 @@
+stage,n_chemicals
+tier1_chemicals,2720
+tier1_valid_cas,2720
+tier1_cas_matched_to_ctd,716
+tier1_accepted_ctd_link,608
+tier1_accepted_with_human_gene_ixns,292
+tier1_toxcast_catA_chemicals,786
+tier1_toxcast_catA_and_accepted_ctd_link,426
+tier1_toxcast_catA_accepted_with_human_gene_ixns,227
