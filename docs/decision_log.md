@@ -89,3 +89,14 @@ Made before any ToxCast-CTD association was examined.
 - Kept 1: DTXSID7024906 (D&C Yellow No. 11): single structure; substance type not shown; CAS 8003-22-3 is a commercial-dye CAS. Weaker keep, flagged as a limitation.
 - Exclusions are in data/processed/identity_exclusions_v1.csv and are applied when the analysis population is built. The identity file and the crosswalk are unchanged.
 - No ToxCast-vs-CTD association has been viewed.
+
+## 2026-11-24 - Analysis-plan freeze, part 1 (before any ToxCast-vs-CTD association is viewed)
+- Agreement metric: for each compatibility level, report the 2x2 counts (ToxCast active vs CTD curated), raw agreement and Cohen's kappa, with chemical-clustered bootstrap 95% CIs. Prevalence is reported next to every kappa because the base rates are very unbalanced.
+- Null model: permutation null that shuffles CTD labels across genes within each chemical, which holds each chemical's number of curated genes fixed. 10,000 permutations, seed 20261124.
+- Multiple testing: Benjamini-Hochberg at 5% FDR across the pre-specified assay families (assay_source | design_type) and the three compatibility levels. Unadjusted and adjusted results are both reported.
+- Literature-volume measure: log(1 + number of CTD PubMed IDs per chemical), from ctd_pubmed_counts_v1.parquet. It is used as a covariate in the models and as a stratifier in a sensitivity analysis.
+- Minimum assay-opportunity rule: rule fixed before viewing the distribution was N = 2 unless fewer than 100 of the 198 genes remained, in which case N = 1. Observed (association-blind): 292 Category A assays, 198 genes; genes kept at N=1: 198, N=2: 83, N=3: 8. N = 2 leaves fewer than 100 genes, so the primary analysis uses N = 1.
+- Sensitivity: N = 2 (83 genes). N = 3 (8 genes) is reported as a count only because it is too small to analyze (changed from the originally planned N = 1 and 3, logged before any results).
+- Limitation: 115 of 198 genes (58%) are measured by a single assay, so activity for those genes cannot be separated from assay-specific artifact.
+- Tag note: chem_link_v1 was first created on commit c58fa1c and then moved to a30924b, before this entry was committed; it is re-created once more on the commit that contains this entry.
+- No ToxCast-vs-CTD association has been viewed at the time of this entry.
