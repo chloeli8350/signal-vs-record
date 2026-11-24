@@ -1,3 +1,7 @@
+# SUPERSEDED (2026-11-24). Reads data/processed/chemicals_tier1.csv, which was renamed to
+# superseded_chemicals_tier1_pre_cleanup.csv, so this script no longer runs. Kept for provenance.
+# Tier 1 for all analyses comes from data/processed/chemicals_tiered_all_clean.csv (Tier 1 = 2,720).
+
 library(readr); library(dplyr); library(stringr)
 getwd()    # should end in signal-vs-record
 

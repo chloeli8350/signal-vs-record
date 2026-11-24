@@ -332,7 +332,7 @@ pop$in_ctd_catalog <- pop$cas %in% ctd_chem_full$CasRN | pop$dtxsid %in% ctd_che
 c(universe = nrow(pop), with_dtxsid = sum(!is.na(pop$dtxsid)), in_toxcast = sum(pop$in_toxcast), in_ctd_catalog = sum(pop$in_ctd_catalog), both = sum(pop$in_toxcast & pop$in_ctd_catalog), dup_dtxsid = sum(duplicated(na.omit(pop$dtxsid))))
 
 write.csv(as.data.frame(table(fs$status)), "results/exclusion_log.csv", row.names = FALSE)
-write.csv(pop, "results/study_population_v0.csv", row.names = FALSE)
+write.csv(pop, "results/superseded_study_population_v0.csv", row.names = FALSE)
 
 library(readr)
 qc_data <- read_csv("~/Documents/NCISC/Chemical List FDAFOODSUBS-2026-11-21.csv", show_col_types = FALSE)

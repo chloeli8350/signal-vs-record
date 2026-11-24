@@ -131,3 +131,17 @@ Made before any ToxCast-CTD association was examined.
 **Reproducibility note:** the script that applied the keyword patterns in the 2026-11-22 cleanup is not in the repository. The applied match was the whole word "oil", case-insensitive, on the FDA name. The exact regular expression and field should be added before tier1_v1.
 **Who:** student (drafted by Claude for review).
 **Timing:** made before any ToxCast–CTD association was examined.
+
+## 2026-11-24 - Repository tidy for review (no analysis changes; no CTD results viewed)
+- No file was deleted. Files superseded by a later version were renamed with a `superseded_` prefix, following the convention set in the 2026-11-24 "Superseded pre-cleanup files" entry:
+  - `results/funnel_stage1.csv` -> `results/superseded_funnel_stage1_pre_cleanup.csv` (reports the pre-cleanup Tier 1 = 3,100; `results/funnel.csv` is authoritative).
+  - `results/study_population_v0.csv` -> `results/superseded_study_population_v0.csv` (first-pass population of 3,276 records; the frozen population is n = 426).
+  - `scripts/02_tier_chemicals.R` -> `scripts/superseded_02_tier_chemicals.R` (reads the renamed pre-cleanup list, so it no longer runs; a header note records this).
+  - `scripts/python/07_cytotox_classify.py` (earlier draft) -> `scripts/python/superseded_07_cytotox_classify_agent_draft.py`; `scripts/07_cytotox_classify.py` is the live classifier.
+- `results/assay_review_student_original.csv` restored from commit `fd9eea1`. The 2026-11-24 provenance entry states that the student's original reviewer-1 calls are kept, but the file had been removed from the working tree in `6e8b270` and was only reachable in history.
+- `01_inspect_source_columns.R` moved from the repository root to `scripts/01_inspect_source_columns.R`. Its one output path was updated to the renamed `superseded_study_population_v0.csv`. No analysis code was changed.
+- `data/processed/.DS_Store` untracked (macOS directory metadata, already in `.gitignore`).
+- Added `docs/FILE_MANIFEST.md`, which names the authoritative file for each step, lists the frozen tags, and records that `data/processed/assay_eligibility_v1.csv` currently holds the v1.1 table (ATAD5 as Category C); the v1 table is reachable at tag `assay_elig_v1`.
+- Rewrote `README.md`, which had been a placeholder line.
+- Still open and not addressed here: `docs/ncisc_rules.md` is absent; `results/assay_review_agreement.csv` (45 endpoints moved out of Category A) disagrees with this log (44 of 65); the placeholders `[REASON]`, `[DATE]`, `[HASH]`, `<hash>` and `[CONFIRM yes/no]` above; two corrupted sentences in the 2026-11-24 provenance and population entries; `docs/data_dictionary.csv` has never been committed.
+- No ToxCast-vs-CTD association has been viewed.
