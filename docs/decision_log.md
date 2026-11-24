@@ -67,3 +67,10 @@ Made before any ToxCast-CTD association was examined.
 ## 2026-11-24 - Superseded pre-cleanup files
 - data/processed/chemicals_tier1.csv (3,100 rows) is the Tier 1 list before the 2026-11-22 cleanup moved 380 complex materials to Tier 3. Renamed superseded_chemicals_tier1_pre_cleanup.csv. scripts/02_tier_chemicals.R, which reads it, is superseded. All ToxCast steps (03_load_toxcast.py, 07a_assay_inventory.py) use chemicals_tiered_all_clean.csv (Tier 1 = 2,720).
 - results/tier1_audit_sample_50.csv was drawn from the pre-cleanup list. It is not used as the identity-accuracy estimate for the final Tier 1; a new sample will be drawn from the analysis population.
+
+## 2026-11-24 - Population and zero-gene-record rule (frozen before any ToxCast-vs-CTD association is viewed)
+- Primary population: Tier 1 chemicals with at least one usable ToxCast Category A result AND an accepted CTD chemical link (n = 426 per results/funnel_ctd_link.csv).
+- Coding: for a chemical-gene pair, CTD evidence = 1 if CTD has at least one curated human interaction for that chemical and gene (at the compatibility level being analyzed), otherwise 0, read as "no curated human evidence", not as proof of no effect. A linked chemical with no human gene interactions at all (199 of 426) stays in the primary population, with all its pairs coded 0.
+- Chemicals with no accepted CTD link (360 Category A chemicals) are outside the population. They are described as "not linked to CTD", never as "no evidence".
+- Sensitivity analysis S1 (pre-specified): repeat the analysis only on chemicals with at least one human gene interaction (n = 227).
+- Reporting: both analyses are reported whatevere favors well-studied chemicals, so conclusions apply to curated food-use chemicals.
