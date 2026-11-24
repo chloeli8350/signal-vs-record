@@ -115,3 +115,12 @@ Made before any ToxCast-CTD association was examined.
 - Every rescue hit is verified by the student on the CTD page before it counts. A rescued link may not share a CTD ID with any other accepted chemical.
 - Output: data/processed/dsstox_ctd_chem_crosswalk_v2.csv and results/funnel_ctd_link_v2.csv. The v1 crosswalk is kept unchanged.
 - No ToxCast-vs-CTD association has been viewed at the time of this entry.
+
+## 2026-11-24 - Amendment E: pre-set triage of the 133 rescue candidates (before any candidate is hand-verified)
+- Candidates from scripts/10_ctd_rescue.py: 133 chemicals (2 matched by DTXSID and name, 131 by name only). Validation of v1 links: 472 of 472 accepted CAS links with a CTD DTXSID agree with ours (210 CTD records have no DTXSID).
+- Rule 1, automatic exclusion (26 rows): CTD lists a CAS that differs from ours and CTD's DTXSID is not ours, or CTD lists a DTXSID that differs from ours. Conflicting identifiers mean the name match is not trusted.
+- Rule 2 (2 rows): matched on DTXSID. The student verifies each on the CTD page.
+- Rule 3 (105 rows): matched on exact normalized name only, with no CAS or DTXSID in the CTD record. An AI desk screen reads the names only (class terms, mixtures, salts, generic MeSH terms) and is disclosed as such. The student verifies every flagged row plus a random 10 of the rest (seed 20261124). The unflagged remainder is AI-screened only and is described that way in Methods. Accepted only if the name match is exact and no identifier conflicts.
+- Primary analysis population: v1 links plus every verified rescue link. Pre-specified sensitivity analysis S2: the same analysis using only identifier-confirmed links (v1 plus DTXSID-matched rescues), leaving out name-only rescues.
+- Counts at each step are reported whatever they are.
+- No ToxCast-vs-CTD association has been viewed at the time of this entry.
