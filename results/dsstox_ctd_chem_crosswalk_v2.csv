@@ -1,0 +1,929 @@
+dtxsid,cas_clean,ctd_chemical_id,ctd_chemical_name,match_basis,name_agreement,decision,evidence,tier,ctd_link_status,n_human_gene_ixn_rows,n_human_genes,has_human_gene_ixns,in_toxcast_catA
+DTXSID2044347,100-06-1,C046029,4-acetylanisole,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.88); manual: CTD/MeSH C046029 4-acetylanisole: CAS 100-06-1, entry term 4-methoxyacetophenone.",Tier 1,matched_cas,2,2,True,True
+DTXSID4059205,100-09-4,C004520,4-anisic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID5021837,100-37-8,C007369,2-diethylaminoethanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.97); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5020152,100-51-6,D019905,Benzyl Alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,8,True,True
+DTXSID8039241,100-52-7,C032175,benzaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,20,5,True,True
+DTXSID8059217,100-68-5,C093850,methylphenylsulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1047601,100-86-7,C007476,"1,1-dimethylphenylethanol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1047520,10022-28-3,C000628552,octanal dimethyl acetal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8021066,10024-97-2,D009609,Nitrous Oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,15,5,True,False
+DTXSID5029710,10025-87-3,C013196,phosphoryl chloride,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.87); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID0021098,10028-15-6,D010126,Ozone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,22615,4947,True,False
+DTXSID3061390,1003-10-7,C083047,gamma-thiobutyrolactone,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.47); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2040317,10043-01-3,C041524,aluminum sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,52,23,True,False
+DTXSID9035672,10045-86-0,C035885,ferric phosphate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID5023958,10049-04-4,C025109,chlorine dioxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6047600,10058-44-3,C049051,ferric pyrophosphate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,4,2,True,False
+DTXSID1044352,101-41-7,C024906,methyl phenylacetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9021847,101-84-8,C031538,phenyl ether,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.92); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID2049393,101-85-9,C037029,2-pentylcinnamic alcohol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.70); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID4026684,101-86-0,C080043,hexyl cinnamic aldehyde,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.84); manual: CTD/MeSH C080043 hexyl cinnamic aldehyde: CAS 101-86-0, entry terms hexyl cinnamal / 2-hexyl-3-phenyl-2-propenal.",Tier 1,matched_cas,63,45,True,True
+DTXSID6044197,10102-17-7,C017717,sodium thiosulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID1031042,10124-43-3,C026305,cobalt sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,34,32,True,False
+DTXSID1047522,10124-56-8,C009285,sodium polymetaphosphate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.83); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID9021849,102-69-2,C048939,tripropylammonium,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.77); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID9021392,102-71-6,C009546,triethanolamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,4,True,True
+DTXSID3026691,102-76-1,D014215,Triacetin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11,6,True,True
+DTXSID8047056,102-87-4,C044321,tri-n-dodecylamine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.97); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5032361,10222-01-2,C007320,"2,2-dibromo-3-nitrilopropionamide",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6042151,103-26-4,C025385,methyl cinnamate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9022520,103-36-6,C451418,ethyl cinnamate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,2,True,True
+DTXSID7044506,103-45-7,C054590,2-phenylethyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5025819,103-50-4,C076624,dibenzyl ether,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6047608,103-59-3,C022299,cinnamyl isobutyrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2021656,103-82-2,C025136,phenylacetic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,25,4,True,True
+DTXSID2044769,103-95-7,C007180,cyclamen aldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,3,True,True
+DTXSID4040713,1034-01-1,C016627,octyl gallate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,6,True,True
+DTXSID0042325,104-45-0,C038610,4-propylanisole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0047610,104-53-0,C421487,3-phenylpropanal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9041491,104-54-1,C020722,cinnamyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,54,46,True,True
+DTXSID5020605,104-76-7,C034017,2-ethylhexanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.96); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID7021861,104-90-5,C019196,2-methyl-5-ethylpyridine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.86); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9026710,104-93-8,C008412,4-methyl anisole,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.93); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID10883144,10450-60-9,D010504,Periodic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1040110,105-37-3,C069373,ethyl propionate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID20861716,105-43-1,C042993,3-methylvaleric acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.74); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7021863,105-53-3,C498810,diethyl malonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6040111,105-54-4,C045572,ethyl butyrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4020240,105-60-2,D002209,Caprolactam,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1044772,105-85-1,C062414,citronellyl formate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0020654,105-87-3,C432872,geranyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,True
+DTXSID4065107,10521-91-2,C017930,5-phenylpentan-1-ol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6044359,106-02-5,C011249,exaltolide,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.52); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5044360,106-21-8,C063573,"3,7-dimethyloctan-1-ol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID3026726,106-22-9,C007078,citronellol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,18,8,True,True
+DTXSID3041790,106-23-0,C108217,citronellal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,52,9,True,True
+DTXSID1040112,106-30-9,C032206,ethyl oenanthate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.73); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID4047044,106-33-2,C007677,ethyl laurate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2047438,106-35-4,C023355,ethyl-n-butyl ketone,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.44); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7021869,106-44-5,C032538,4-cresol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.86); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,94,25,True,True
+DTXSID5025152,106-65-0,C056451,dimethyl succinate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID3041954,106-68-3,C017582,3-octanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7024665,106-97-8,C046888,butane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,False
+DTXSID1024415,1064-48-8,D000580,Amido Black,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.60); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5035618,1066-33-7,C027043,ammonium bicarbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID5020023,107-02-8,D000171,Acrolein,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11749,2166,True,True
+DTXSID5026750,107-03-9,C030762,propanethiol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,7,2,True,False
+DTXSID6020438,107-06-2,C024565,ethylene dichloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,70,19,True,True
+DTXSID6020307,107-30-2,C073317,chloromethyl methyl ether,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,True
+DTXSID3021304,107-35-7,D013654,Taurine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,120,79,True,True
+DTXSID8022666,107-43-7,D001622,Betaine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,20,8,True,True
+DTXSID6042232,107-75-5,C020755,hydroxycitronellal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11,11,True,True
+DTXSID7059355,107-85-7,C025371,isoamylamine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.77); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID0021888,107-87-9,C076402,2-pentanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8026773,107-88-0,C028491,"1,3-butylene glycol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8021515,107-92-6,D020148,Butyric Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,506,229,True,True
+DTXSID0030823,107-95-9,D015091,beta-Alanine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8026775,107-96-0,D015097,3-Mercaptopropionic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,2,True,True
+DTXSID0047084,1072-83-9,C051267,2-acetylpyrrole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2020505,108-01-0,D003642,Deanol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.46); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,2,1,True,True
+DTXSID3021431,108-05-4,C011566,vinyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5021889,108-10-1,C005458,methyl isobutyl ketone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2025478,108-21-4,C069372,isopropyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0024395,108-24-7,C031800,acetic anhydride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,5,True,True
+DTXSID0047618,108-29-2,C037556,gamma-valerolactone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID7021287,108-30-5,C031801,succinic anhydride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6024200,108-39-4,C042041,3-cresol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.86); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID2021238,108-46-3,C031389,resorcinol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,237,220,True,True
+DTXSID2051556,108-47-4,C078448,"2,4-dimethylpyridine",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7051557,108-48-5,C013093,"2,6-lutidine",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.57); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID4025080,108-83-8,C054815,diisobutyl ketone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7021360,108-88-3,D014050,Toluene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,452,252,True,True
+DTXSID6020359,108-94-1,C036468,cyclohexanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,True
+DTXSID5021124,108-95-2,D019800,Phenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,153,113,True,True
+DTXSID7026811,108-98-5,C042983,thiophenol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.45); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID2061480,1080-12-2,C052933,methyl-3-methoxy-4-hydroxystyryl ketone,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.39); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID90861728,109-05-7,C046482,2-methylpiperidine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7041702,109-21-7,C022793,n-butyl n-butyrate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.93); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID80861732,109-30-8,C007375,diethylene glycol distearate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1041847,109-43-3,C055481,dibutyl sebacate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7021655,109-52-4,C038780,n-pentanoic acid,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.96); manual: CTD/MeSH C038780 n-pentanoic acid: CAS 109-52-4, entry term valeric acid.",Tier 1,matched_cas,0,0,False,True
+DTXSID6021901,109-60-4,C026498,propyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1021904,109-73-9,C032462,n-butylamine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.95); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID6026824,109-79-5,C025540,n-butyl mercaptan,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.37); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,3,1,True,True
+DTXSID9046574,109-95-5,C032712,ethyl nitrite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6023602,110-15-6,D019802,Succinic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,37,13,True,False
+DTXSID3021518,110-17-8,C032005,fumaric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,9,7,True,True
+DTXSID5026837,110-19-0,C038989,isobutyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0026838,110-27-0,C008205,isopropyl myristate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0044363,110-38-3,C091960,ethyl decanoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0021915,110-40-7,C029410,ethyl sebacate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.93); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5021916,110-43-0,C011917,2-heptanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11,4,True,True
+DTXSID3021277,110-44-1,D013011,Sorbic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID0021917,110-54-3,C026385,n-hexane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,43,29,True,True
+DTXSID0021919,110-58-7,C005264,n-amylamine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.76); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7021653,110-62-3,C046012,pentanal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1597,1586,True,True
+DTXSID7024087,110-80-5,C021296,2-ethoxyethanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1021164,110-85-0,D000077489,Piperazine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11,11,True,True
+DTXSID9021924,110-86-1,C023666,pyridine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,16,5,True,True
+DTXSID6021165,110-89-4,C032727,piperidine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,6,True,True
+DTXSID2025688,110-91-8,C037574,morpholine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5021629,110-93-0,C029750,methylheptenone,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.91); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID1051567,11031-45-1,C043206,santalol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID20883251,1107-26-2,C004984,apocarotenal,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,82,82,True,False
+DTXSID2026864,111-11-5,C039151,methyl octanoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9047093,111-12-6,C023027,methyl heptine carbonate,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.58); manual: CTD/MeSH C023027 methyl heptine carbonate: CAS 111-12-6, entry term methyl 2-octynoate.",Tier 1,matched_cas,0,0,False,True
+DTXSID4021927,111-13-7,C037075,2-octanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8044200,111-17-1,C013298,thiodipropionic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,4,2,True,False
+DTXSID3021930,111-26-2,C007940,hexylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8021931,111-27-3,C036260,1-hexanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8047632,111-28-4,C065785,sorbyl alcohol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.23); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6025355,111-30-8,D005976,Glutaral,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.73); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,19,13,True,True
+DTXSID2025050,111-40-0,C005391,diethylenetriamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID5059406,111-61-5,C026345,ethyl stearate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3047633,111-62-6,C033180,ethyl oleate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6025804,111-66-0,C037690,1-octene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8021937,111-70-6,D019850,Heptanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID0021597,111-71-7,C046204,heptanal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,63,62,True,True
+DTXSID1024097,111-76-2,C017096,n-butoxyethanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.93); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID3047639,111-80-8,C055802,2-nonynoic acid methyl ester,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.50); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,8,8,True,True
+DTXSID5026889,111-82-0,C089549,lauric acid methyl ester,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.47); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,12,5,True,True
+DTXSID7021940,111-87-5,D020003,1-Octanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,3,True,True
+DTXSID40149588,1113-60-6,C012375,hydroxypyruvic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID5047160,1118-27-0,C475600,"3,7-dimethyl-1,6-octadien-3-yl isovalerate",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.62); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID7061510,1119-44-4,C027251,3-hepten-2-one,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3021641,112-05-0,C008776,pelargonic acid,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.62); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,9,5,True,True
+DTXSID8044202,112-14-1,C059676,octyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7021946,112-30-1,C029383,n-decyl alcohol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.57); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID4021553,112-31-2,C021170,decanaldehyde,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.70); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,8,4,True,True
+DTXSID8021690,112-37-8,C016173,undecanoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,True
+DTXSID5026918,112-53-8,D007851,Dodecanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.95); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,4,4,True,True
+DTXSID6025220,112-55-0,C013976,dodecylmercaptan,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.97); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID7047641,112-66-3,C044215,lauryl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9026926,112-72-1,C020940,myristyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8026935,112-92-5,C009316,stearyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8037756,1123-85-9,C017622,2-phenylpropanol-1,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID6047070,1124-11-4,C017953,tetramethylpyrazine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,188,39,True,True
+DTXSID9021685,1125-21-9,C476259,ketoisophorone,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.31); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5061538,1125-88-8,C083118,"alpha,alpha-dimethoxytoluene",CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.46); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,2,1,True,False
+DTXSID3047471,115-18-4,C027250,3-hydroxy-3-methylbutene,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.59); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9041811,115-25-3,C007785,octafluorocyclobutane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7026946,115-95-7,C074463,linalyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,76,36,True,True
+DTXSID2047642,115-99-1,C475597,"3,7-dimethyl-1,6-octadien-3-yl formate",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.55); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9041815,116-02-9,C037269,"3,3,5-trimethylcyclohexanol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8051590,116-09-6,C004433,acetol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.50); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7049398,116-26-7,C087963,safranal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,1,True,True
+DTXSID0048189,1166-52-5,C008259,lauryl gallate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,6,True,True
+DTXSID6021957,118-55-8,C026041,phenyl salicylate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,2,True,True
+DTXSID1024598,118-58-1,C039672,benzyl salicylate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,7,True,True
+DTXSID1021958,118-61-6,C041835,ethyl salicylate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,4,True,True
+DTXSID0025523,118-71-8,C008316,maltol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8049678,1184-78-7,C005855,trimethyloxamine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.80); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,65,20,True,False
+DTXSID9040477,1185-57-5,C013531,ferric ammonium citrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,252,59,True,False
+DTXSID5025659,119-36-8,C033069,methyl salicylate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,47,37,True,True
+DTXSID1020144,119-53-9,D001573,Benzoin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0021961,119-61-9,C047723,benzophenone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,7,True,True
+DTXSID2047644,119-65-3,C039109,isoquinoline,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2020474,119-84-6,C026308,"3,4-dihydrocoumarin",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,1,True,True
+DTXSID0051601,1192-62-7,C039669,2-acetylfuran,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID70152409,1193-79-9,C057528,5-methyl-2-furylmethylketone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0051605,120-11-6,C062158,isoeugenol benzyl ether,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.95); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5025491,120-40-1,C052237,lauric acid diethanolamide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.80); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6047074,120-50-3,C087766,isobutyl benzoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8029153,120-51-4,C006723,benzyl benzoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,8,True,True
+DTXSID7025924,120-57-0,C005454,piperonal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID3029154,120-92-3,C007201,cyclopentanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,19,3,True,True
+DTXSID1052743,12001-79-5,D014812,Vitamin K,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,6,True,False
+DTXSID5021968,121-32-4,C045941,ethyl vanillin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,1,True,True
+DTXSID0021969,121-33-5,C100058,vanillin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,62,47,True,True
+DTXSID6059522,121-34-6,D014641,Vanillic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,132,37,True,False
+DTXSID8025886,121-39-1,C043180,ethyl 3-phenylglycidate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID3024366,121-44-8,C016162,triethylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5021201,121-79-9,D011435,Propyl Gallate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,26,11,True,False
+DTXSID3036731,1211-29-6,C072239,methyl jasmonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0020078,12125-02-9,D000643,Ammonium Chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,162,41,True,False
+DTXSID60893218,12135-76-1,C027711,ammonium sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6050469,12174-11-7,C026325,attapulgite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID9021974,122-03-2,C007165,cuminaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8029157,122-40-7,C037028,2-pentylcinnamaldehyde,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.77); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID8047420,122-48-5,C013738,zingerone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,38,12,True,True
+DTXSID4025662,122-57-6,C025383,benzylideneacetone,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.51); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID3021483,122-78-1,C013192,phenylacetaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,3,True,True
+DTXSID6041638,122-97-4,C016655,3-phenylpropanol-1,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9021976,122-99-6,C005398,phenoxyethanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.97); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID4021977,123-07-9,C042291,4-ethylphenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,6,True,True
+DTXSID8059552,123-08-0,C011483,4-hydroxybenzaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2026997,123-11-5,C024896,4-anisaldehyde,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.61); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID6047650,123-19-3,C038029,4-heptanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2038732,123-25-1,C052819,diethyl succinate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2026999,123-28-4,C064208,"propanoic acid 3,3'-thiobis(didodecyl) ester",CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.33); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID6047652,123-32-0,C075524,"2,5-dimethylpyrazine",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6025692,123-35-3,C008574,beta-myrcene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID2021658,123-38-6,C005556,propionaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2067,2036,True,True
+DTXSID3025469,123-51-3,C029683,isopentyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9023419,123-63-7,D010242,Paraldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID3021980,123-66-0,C079237,ethyl hexanoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1047653,123-68-2,C016972,allyl caproate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.74); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID8021513,123-72-8,C018475,butyraldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3812,3801,True,True
+DTXSID3059559,123-75-1,C032519,pyrrolidine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,2,True,False
+DTXSID8021648,123-76-2,C032246,levulinic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2021606,123-79-5,C426841,dioctyl hexanedioate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3021982,123-86-4,C006848,butyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9025453,123-92-2,C020377,isoamyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5027013,123-95-5,C043349,butyl stearate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0027014,123-96-6,C067943,2-octanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID7021605,124-04-9,C029900,adipic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,5,1,True,False
+DTXSID6047654,124-06-1,C032396,ethyl myristate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,14,7,True,True
+DTXSID3021645,124-07-2,C031492,octanoic acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.67); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,21,12,True,False
+DTXSID3021643,124-13-0,C031639,caprylic aldehyde,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.35); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,74,67,True,True
+DTXSID9021639,124-19-6,C008664,nonanal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,57,55,True,True
+DTXSID1021665,124-25-4,C019102,tetradecanal,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.23); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID1025801,124-30-1,C009317,stearylamine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.69); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID4027028,124-38-9,D002245,Carbon Dioxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,29,6,True,False
+DTXSID5024057,124-40-3,C034516,dimethylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,2,True,True
+DTXSID7042061,125-12-2,C011331,pichtosin,CAS exact (cleaned),no,accepted,"CAS exact; names differ (similarity 0.24); manual: CTD pichtosin (C011331): related CAS 125-12-2, entry term isobornyl acetate. MeSH note says it 'contains mainly isobornyl acetate'.",Tier 1,matched_cas,0,0,False,True
+DTXSID3027035,126-13-6,C002885,sucrose acetate isobutyrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3042423,126-14-7,C026879,sucrose octaacetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2047191,126-64-7,C475594,"3,7-dimethyl-1,6-octadien-3-yl benzoate",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.57); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID1026033,126-92-1,C005815,tergemist,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.15); manual: CTD tergemist (C005815): RN 126-92-1 = sodium 2-ethylhexyl sulfate (Na salt). Tergemist is a trade name for the FDA substance.,Tier 1,matched_cas,0,0,False,True
+DTXSID7027043,127-08-2,D019347,Potassium Acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2021650,127-17-3,D019289,Pyruvic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,54,13,True,True
+DTXSID8046749,127-40-2,D014975,Lutein,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.12); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,14,8,True,False
+DTXSID6021240,127-47-9,C009166,retinol acetate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.69); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,1,1,True,False
+DTXSID7027047,127-51-5,C494862,alpha-isomethylionone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,14,6,True,True
+DTXSID7027049,127-91-3,C010789,beta-pinene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,2,True,True
+DTXSID9044376,128-80-3,C036239,cyanine green G base,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.44); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6030782,1302-78-9,D001546,Bentonite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,6,2,True,False
+DTXSID7034410,1305-62-0,D002126,Calcium Hydroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,4,4,True,False
+DTXSID5029631,1305-78-8,C016538,lime,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.50); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID4050489,1305-79-9,C403632,calcium peroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4043721,1308-38-9,C023600,chromic oxide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.79); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,134,73,True,False
+DTXSID4049662,1309-42-8,D008276,Magnesium Hydroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,34,5,True,False
+DTXSID9049665,1309-48-4,D008277,Magnesium Oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,77,16,True,False
+DTXSID3074498,131-79-3,C034742,yellow OB,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.61); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID5029633,1310-58-3,C029943,potassium hydroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,9,4,True,False
+DTXSID0029634,1310-73-2,D012972,Sodium Hydroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,12,11,True,False
+DTXSID0029636,1313-82-2,C033479,sodium sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,3,True,False
+DTXSID7035016,1314-13-2,D015034,Zinc Oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,192,67,True,False
+DTXSID1042520,1314-23-4,C028541,zirconium oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,9,9,True,False
+DTXSID9044536,13171-00-1,C033118,acetyl tert-butyl dimethylindan,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.92); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,4,2,True,True
+DTXSID7047489,1318-00-9,C003760,vermiculite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3074783,13184-86-6,C000723234,vanillyl ethyl ether,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID90889366,1320-06-5,C011049,oil red O,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.50); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1027396,1338-41-6,C009298,sorbitan monostearate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6025567,134-20-3,C038892,methyl anthranilate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6047658,1343-88-0,C005013,Florisil,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.32); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID4042381,1343-98-2,D012824,Silicic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7026021,1344-00-9,C021744,sasil,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.37); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID20890546,1344-01-0,C087965,"sodium calcium aluminosilicate, hydrated",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID9029647,1344-09-8,C005691,sodium silicate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID2041593,1344-28-1,D000537,Aluminum Oxide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.60); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,96,61,True,False
+DTXSID4029648,1344-95-2,C031293,calcium silicate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,26,12,True,False
+DTXSID3021352,13463-67-7,C009495,titanium dioxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,941,573,True,False
+DTXSID4047462,13466-78-9,C030218,3-carene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5065564,13623-11-5,C424603,"2,4,5-trimethylthiazole",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3044382,137-00-8,C012572,"2-(4-methyl-1,3-thiazol-5-yl)ethanol",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.84); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID7042196,138-22-7,C114966,n-butyl lactate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.96); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID70274135,13877-91-3,C443996,beta-ocimene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8051702,139-45-7,C031627,tripropionin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID60892423,13943-58-3,C031835,potassium ferrocyanide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0020151,140-11-4,C046412,benzyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,3,True,True
+DTXSID9022360,140-66-9,C105260,4-tert-octylphenol,CAS exact (cleaned),review,excluded,"CAS exact; names differ (similarity 0.60); manual: CTD C105260 is monomeric 4-tert-octylphenol, CAS 140-66-9. The FDA name is the poly(oxyethylene) ethoxylate (CAS 9002-93-1 type), so the CAS looks mis-assigned and CTD data for the monomer should not transfer.",Tier 1,matched_cas,207,72,True,True
+DTXSID0020575,140-67-0,C007633,estragole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,5,True,True
+DTXSID9047756,14038-43-8,C000170,ferric ferrocyanide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.82); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1026295,1406-16-2,D014807,Vitamin D,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,258,80,True,False
+DTXSID7093662,1406-65-1,D002734,Chlorophyll,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID7047148,141-01-5,C031621,ferrous fumarate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID6022000,141-43-5,D019856,Ethanolamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,True
+DTXSID1022001,141-78-6,C007650,ethyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,4,True,True
+DTXSID1029170,141-79-7,C008374,mesityl oxide,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.40); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,4,2,True,True
+DTXSID2027092,141-97-9,C024840,ethyl acetoacetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9020906,142-47-2,D012970,Sodium Glutamate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.88); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,38,9,True,False
+DTXSID7021607,142-62-1,C037652,hexanoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,1,True,True
+DTXSID9027104,142-91-6,C005060,isopropyl palmitate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5021590,143-07-7,C030358,lauric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,30,11,True,True
+DTXSID1047574,144-39-8,C475603,"3,7-dimethyl-1,6-octadien-3-yl propionate",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.88); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9021269,144-55-8,D017693,Sodium Bicarbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,1,1,True,False
+DTXSID401020087,14486-03-4,C098230,methionylglycine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID8023559,146-17-8,D005486,Flavin Mononucleotide,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.45); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,1,1,True,False
+DTXSID50862670,1460-34-0,C016211,alpha-keto-beta-methylvaleric acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.65); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID8027117,147-14-8,C015445,copper phthalocyanine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.65); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5044021,147-85-3,D011392,Proline,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.93); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,8,4,True,False
+DTXSID3032040,14808-60-7,D011791,Quartz,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.75); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,277,89,True,False
+DTXSID9025451,14901-07-6,C008157,beta-ionone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,50,16,True,True
+DTXSID2044397,1493-13-6,C012077,trifluoromethanesulfonic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID50904706,14987-04-3,C001671,magnesium trisilicate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6024466,150-13-0,D010129,4-Aminobenzoic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,14,5,True,True
+DTXSID6059738,150-60-7,C478857,bis(phenylmethyl) disulfide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.72); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID9020580,150-69-6,C004352,dulcin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0022014,150-78-7,C031200,"1,4-dimethoxybenzene",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.91); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5051739,150-84-5,C040879,citronellyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1040586,150-86-7,D010836,Phytol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2025551,1504-74-1,C017910,2-methoxycinnamaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2047060,151-10-0,C031201,"1,3-dimethoxybenzene",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1026031,151-21-3,D012967,Sodium Dodecyl Sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,582,509,True,True
+DTXSID7044219,15139-76-1,C098605,orange B,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3022326,153-18-4,D012431,Rutin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,302,49,True,True
+DTXSID3073264,1534-08-3,C026500,methyl thioacetate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID00864588,15356-74-8,C001430,"2-hydroxy-2,6,6-trimethylcyclohexylideneacetic acid gamma-lactone",CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.86); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1042281,156-06-9,C031606,phenylpyruvic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,2,True,True
+DTXSID8051754,1569-60-4,C009344,sulcatol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.24); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID0061799,1577-19-1,C062734,3-octenoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2051764,1609-47-8,D004047,Diethyl Pyrocarbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,True
+DTXSID0061822,1618-26-4,C474468,bis(methylthio)methane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID5025318,1629-58-9,C057461,1-pentene-3-one,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.96); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID1041970,1632-73-1,C027328,fenchol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID00861678,16409-46-4,C012093,Validol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.24); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7021233,16423-68-0,D004923,Erythrosine,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.20); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,63,33,True,False
+DTXSID40864683,16493-80-4,C481384,4-ethyloctanoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1041714,1658-56-6,C005215,Fast Red S,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.42); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1021293,16731-55-8,C005199,potassium metabisulfite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID7021441,1694-09-3,C006394,Acid Violet 6B,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.61); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID80893977,16940-66-2,C025364,sodium borohydride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7025972,17369-59-4,C000723239,3-propylidenephthalide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0025234,17372-87-1,D004801,Eosine Yellowish-(YS),CAS exact (cleaned),no,accepted,"CAS exact; names differ (similarity 0.45); manual: CTD Eosine Yellowish-(YS) (D004801) is the disodium salt, CAS 17372-87-1; D&C Red 22 = eosin Y disodium (ChEBI). Same salt, not the parent acid (15086-94-9).",Tier 1,matched_cas,2,1,True,True
+DTXSID6051805,1786-08-9,C412910,nerol oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID40170771,17912-87-7,C008577,myricitrin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,32,16,True,False
+DTXSID501019774,18114-49-3,C010054,"2,3-butanedione trimer",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8042474,18282-10-5,C045358,stannic oxide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.70); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1031090,18472-87-2,D010697,Eosine I Bluish,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.18); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,53,12,True,False
+DTXSID5025653,18640-74-9,C059127,"2-isobutyl-1,3-thiazole",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID601016535,18679-18-0,C002408,cis-4-hydroxydodec-6-enoic acid lactone,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.91); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID301019978,18836-52-7,C008778,pellitorine,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.10); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID9047417,19322-27-1,C113254,4-hydroxy-5-methyl-3(2H)-furanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1021455,1934-21-0,D013645,Tartrazine,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.09); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,327,156,True,False
+DTXSID6021082,1936-15-8,C008710,Orange G,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.67); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID6020220,1948-33-0,C018855,2-tert-butylhydroquinone,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.98); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,491,108,True,True
+DTXSID9045972,2050-87-5,C042577,diallyl trisulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,910,507,True,False
+DTXSID3025706,20702-77-6,C013613,neohesperidin dihydrochalcone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,2,True,True
+DTXSID20174974,2086-86-4,C031364,4-hydroxybenzyl isothiocyanate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID30862830,2092-49-1,C050236,dehydrodivanillin,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.74); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6051855,2111-75-3,C033342,perillaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,23,9,True,False
+DTXSID20894862,21593-77-1,C065299,S-allylcysteine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,66,18,True,False
+DTXSID2036405,21645-51-2,D000536,Aluminum Hydroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,260,37,True,False
+DTXSID80885170,21653-20-3,C101371,3-thujol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.60); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID9035206,2179-57-9,C028009,diallyl disulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,318,156,True,True
+DTXSID60176199,2179-58-0,C054528,allyl methyl disulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,1,True,False
+DTXSID8024448,2179-59-1,C006469,allyl propyl disulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5021120,2257-09-2,C058305,phenethyl isothiocyanate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,445,279,True,True
+DTXSID0020107,22839-47-0,D001218,Aspartame,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,68,37,True,True
+DTXSID3062318,2306-88-9,C084308,octyl octanoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID40177780,2320-38-9,C036299,"2',4',5',7'-tetrachlorofluorescein",CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.23); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID6062333,2345-28-0,C012474,pentadecan-2-one,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.93); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID3020673,2353-45-9,C007704,Fast Green FCF,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.52); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,6,2,True,False
+DTXSID0062349,2363-89-5,C057348,2-octenal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,5,3,True,False
+DTXSID6041397,23696-85-7,C075388,beta-damascenone,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.29); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID8021226,2425-85-6,C037318,toluidine red,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.48); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5047669,2432-51-1,C037623,methyl thiolbutyrate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1034769,2444-46-4,C005871,vanillyl-N-nonylamide,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.84); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID3047219,2463-53-8,C013166,2-nonenal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,4,True,False
+DTXSID4062436,2463-63-0,C064600,2-heptenal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,False
+DTXSID9051907,24683-00-9,C034376,2-isobutyl-3-methoxypyrazine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2047567,24817-51-4,C000628561,phenylethyl 2-methylbutyrate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.96); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID3027875,25496-72-4,C005953,monoolein,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.52); manual: CTD monoolein (C005953) lists glyceryl monooleate as entry term and CAS 25496-72-4. Commercial GMO is a mono/di-ester mix but CAS and name match.,Tier 1,matched_cas,2,1,True,True
+DTXSID5025992,2580-78-1,C024758,Remazol Brilliant Blue R,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.46); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1029332,25869-00-5,C056252,ammonium iron (III) hexacyanoferrate,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.49); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID4024436,25956-17-6,C005915,Allura Red AC Dye,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.25); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,23,12,True,False
+DTXSID7073301,2628-17-3,C030626,4-vinylphenol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.92); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID90904361,26446-38-8,C041567,sucrose monopalmitate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6025808,2646-17-5,C007064,C.I. Solvent Orange 2,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.53); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID5051945,2696-92-6,C087991,nitrosyl chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID90181574,27113-22-0,C421614,6-paradol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0047038,2785-89-9,C084991,4-ethylguaiacol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID6023028,2809-21-4,D012968,Etidronic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,2,True,True
+DTXSID7044637,2814-77-9,C048075,D.C. Red No. 36,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4039233,2835-39-4,C047023,allyl isovalerate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4047674,28664-35-9,C054511,"4,5-dimethyl-3-hydroxy-2(5H)-furanone",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.89); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID0021177,298-14-6,C026329,potassium bicarbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID2029618,299-28-5,D002125,Calcium Gluconate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID60184037,29926-41-8,C455104,2-acetyl-2-thiazoline,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6020773,301-04-2,C008261,lead acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2132,1037,True,False
+DTXSID3020702,302-01-2,C029424,hydrazine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,12,7,True,False
+DTXSID5040706,3118-97-6,C033003,sudan red,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.40); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID00863112,3142-66-3,C004395,acetylethylcarbinol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.27); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7027968,31566-31-1,C048159,glyceryl monostearate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,3,True,False
+DTXSID2025925,326-61-4,C026426,piperonyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9027528,3268-49-3,C008390,methional,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.64); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,3,1,True,True
+DTXSID9021554,334-48-5,C031071,decanoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,5,True,True
+DTXSID3035214,3391-86-4,C038844,1-octen-3-ol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID30187717,34135-85-8,C028526,methylallyl trisulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6029258,3468-63-1,C045949,"1-((2,4-dinitrophenyl)azo)-2-naphthalenol",CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.32); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5049817,3486-35-9,C036650,zinc carbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID6046713,3493-12-7,C081145,methionylmethylsulfonium chloride,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.90); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7044421,350-03-8,C010835,3-acetylpyridine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5027146,352-93-2,C051751,diethyl sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID20865759,35274-05-6,C060884,cetyl lactate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.71); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID7021231,3564-09-8,C020478,ponceau 3R,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.19); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID1044562,3567-66-6,C044608,D.C. Red No. 33,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0041517,3658-77-3,C058427,furaneol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.32); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9063118,3658-80-8,C054170,dimethyl trisulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4027991,36653-82-4,C005031,cetyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0041484,3681-71-8,C425828,3-hexenylacetate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID7027544,3724-65-0,C569473,crotonic acid,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.64); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9044663,3734-67-6,C037541,red 2G,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.40); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID2047066,3848-24-6,C043231,"2,3-hexanedione",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,21,4,True,True
+DTXSID20192658,39537-23-0,C054122,alanylglutamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,False
+DTXSID90865983,40018-26-6,C064095,"2,5-dihydroxy-1,4-dithiane",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID9020241,404-86-4,D002211,Capsaicin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1134,240,True,True
+DTXSID901021880,4070-80-8,C075700,"fumaric acid, monooctadecyl ester, sodium salt",CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.48); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1063300,4104-45-4,C055136,3-methylthiopropylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID80195382,4265-97-8,C068799,heptyl octanoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0052097,43052-87-5,C057540,"1-(2,6,6-trimethyl-2-cyclohexen-1-yl)-2-butenone",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6021583,431-03-8,D003931,Diacetyl,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,125,58,True,False
+DTXSID5047162,4312-99-6,C113805,1-octen-3-one,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2052102,4395-92-0,C022872,4-isopropyl phenylacetaldehyde,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2024903,4403-90-1,C446400,D & C green 5,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.89); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6041717,4430-18-6,C456969,Acid Violet 43,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.92); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID80196117,4430-36-8,C073539,erucin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,27,7,True,False
+DTXSID2052108,4525-33-1,C061815,dimethyl pyrocarbonate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.85); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID8031077,458-37-7,D003474,Curcumin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3599,666,True,True
+DTXSID0047115,459-80-3,C043081,decaprenoic acid,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.69); manual: CTD decaprenoic acid (C043081) lists geranic acid as entry term and CAS 459-80-3 (no isomer designation). Same substance.,Tier 1,matched_cas,0,0,False,True
+DTXSID3032389,4602-84-0,D005204,Farnesol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,206,96,True,True
+DTXSID2063553,4675-87-0,C029025,2-methyl-2-buten-1-ol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.94); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID3020671,4680-78-8,C009885,guinea green B,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.43); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID3047396,470-67-7,C058951,"1,4-cineole",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4020616,470-82-6,D000077591,Eucalyptol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,101,55,True,True
+DTXSID3036238,471-34-1,D002119,Calcium Carbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,7,6,True,False
+DTXSID00893777,472-61-7,C005948,astaxanthine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,72,21,True,False
+DTXSID2042511,473-67-6,C009951,verbenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3063594,4747-07-3,C056646,methyl hexyl ether,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2047436,475-31-0,D006000,Glycocholic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,2215,378,True,False
+DTXSID4047092,488-10-8,C086299,jasmone,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.82); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,7,1,True,True
+DTXSID7045996,489-84-9,C004451,guaiazulene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,2,True,True
+DTXSID10883402,491-09-8,C044956,piperitenone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7047067,491-35-0,C057608,4-methylquinoline,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.42); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,2,1,True,True
+DTXSID9025534,494-90-6,C054487,menthofuran,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5041516,4940-11-8,C052408,ethyl maltol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,53,32,True,True
+DTXSID1029621,497-19-8,C005686,sodium carbonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID7075422,497-23-4,C004511,butenolide,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.42); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,1,1,True,False
+DTXSID20198074,498-00-0,C024078,vanillyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID9060102,499-12-7,D000156,Aconitic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,450,17,True,False
+DTXSID6042074,499-75-2,C073316,carvacrol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,49,16,True,True
+DTXSID7020637,50-00-0,D005557,Formaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4241,3722,True,False
+DTXSID6043917,50-69-1,D012266,Ribose,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.92); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1,1,True,True
+DTXSID5023588,50-70-4,D013012,Sorbitol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.94); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,47,22,True,False
+DTXSID5044946,50-71-5,D000496,Alloxan,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,4,True,False
+DTXSID5020106,50-81-7,D001205,Ascorbic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,4268,529,True,False
+DTXSID2047064,501-52-0,C035253,3-phenylpropionic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,7,True,True
+DTXSID4047202,502-61-4,C062672,alpha-farnesene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5029182,503-74-2,C008216,isovaleric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,4,True,True
+DTXSID3024077,505-29-3,C060568,"1,4-dithiane",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7021609,505-57-7,C051750,2-hexenal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,8,True,False
+DTXSID5060142,507-09-5,C005732,thioacetic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1063693,5077-67-8,C487002,1-hydroxy-2-butanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID10883225,51-35-4,D006909,Hydroxyproline,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2043874,51-67-2,D014439,Tyramine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,62,9,True,True
+DTXSID0024399,513-86-0,D000093,Acetoin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,31,3,True,True
+DTXSID0022727,514-78-3,D016644,Canthaxanthin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID8020672,5141-20-8,C016537,Light green SF,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.43); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID0047111,515-03-7,C070760,sclareol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,26,19,True,True
+DTXSID5045964,515-69-5,C004497,bisabolol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8022876,52-90-4,D003545,Cysteine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.94); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,83,25,True,False
+DTXSID9044328,520-26-3,D006569,Hesperidin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,239,33,True,False
+DTXSID4022319,520-33-2,C013015,hesperetin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,131,58,True,False
+DTXSID6020014,520-45-6,C027493,dehydroacetic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8027169,526-95-4,C030691,gluconic acid,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.96); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,18,7,True,True
+DTXSID9063746,5263-87-6,C015986,6-methoxyquinoline,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID90200678,5271-38-5,C003859,methylthioethanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0044076,528-43-8,C005498,magnolol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,41,18,True,False
+DTXSID7063762,5292-21-7,C018883,cyclohexaneacetic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6049646,533-96-0,C029065,Magadi soda,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.26); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID7027178,534-15-6,C059033,"1,1-dimethoxyethane",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9025611,534-22-5,C029060,2-methylfuran,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4052180,536-59-4,C032208,perillyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,30,10,True,False
+DTXSID6060212,536-78-7,C039675,3-ethylpyridine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6024836,5392-40-5,C007076,citral,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,73,27,True,True
+DTXSID4041604,540-18-1,C046390,n-amyl butyrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9052187,540-63-6,C031854,"1,2-ethanedithiol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8060248,541-35-5,C006866,butyramide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2047145,541-47-9,C011546,senecioic acid,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.56); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID2060258,542-85-8,C039155,ethyl isothiocyanate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID20863533,5422-34-4,C012362,N-(2-hydroxyethyl)lactamide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.50); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6022058,544-40-1,C034081,dibutyl sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6021666,544-63-8,D019814,Myristic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,16,5,True,True
+DTXSID8063917,5461-08-5,C026427,piperonyl isobutyrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID5044495,5471-51-2,C035522,raspberry ketone,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.36); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,7,3,True,True
+DTXSID10861583,55-10-7,D014642,Vanilmandelic Acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.92); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID9060281,551-08-6,C026105,butylidenephthalide,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,67,60,True,False
+DTXSID4052213,551-93-9,C055495,2-aminoacetophenone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID50203827,553-79-7,C013157,P 4000,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0047161,55418-52-5,C026425,piperonyl acetone,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.38); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID8047503,555-43-1,C022618,tristearin,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.55); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2027204,556-61-6,C005227,methyl isothiocyanate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2027206,556-82-1,C009034,prenol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.36); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID8047684,55719-85-2,C000628565,phenethyl tiglate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8047551,5579-78-2,C052208,epsilon-decalactone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6035106,56-12-2,D005680,gamma-Aminobutyric Acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.84); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,1161,25,True,False
+DTXSID9020667,56-40-6,D005998,Glycine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,53,14,True,True
+DTXSID20873899,56-41-7,D000409,Alanine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.93); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,2,1,True,False
+DTXSID60883230,56-45-1,D012694,Serine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.92); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,37,31,True,False
+DTXSID7022621,56-84-8,D001224,Aspartic Acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,3,1,True,False
+DTXSID1023100,56-85-9,D005973,Glutamine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.95); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,7,3,True,False
+DTXSID5020659,56-86-0,D018698,Glutamic Acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,50,17,True,False
+DTXSID6023232,56-87-1,D008239,Lysine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.92); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,6,2,True,False
+DTXSID2046418,56-89-3,D003553,Cystine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.93); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,30,5,True,True
+DTXSID4044824,562-74-3,C034019,terpinenol-4,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.46); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,20,8,True,True
+DTXSID8052227,564-94-3,C061545,myrtenal,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.24); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,1,1,True,False
+DTXSID2021602,57-10-3,D019308,Palmitic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3517,950,True,True
+DTXSID4021426,57-13-6,D014508,Urea,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,20,15,True,False
+DTXSID0021206,57-55-6,D019946,Propylene Glycol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,65,25,True,False
+DTXSID10863608,5724-81-2,C025565,delta(1)-pyrroline,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.80); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID40110036,5743-27-1,C069207,calcium ascorbate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID80892167,57455-37-5,C009620,ultramarine (pigment),CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.73); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID9024063,576-26-1,C036531,"2,6-xylenol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,5,True,True
+DTXSID9060368,578-58-5,C428434,2-methylanisole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3060372,579-07-7,C100349,"1-phenyl-1,2-propanedione",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,6,True,False
+DTXSID3060376,579-75-9,C081914,2-methoxybenzoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID00889377,5793-94-2,C031568,stearoyl-2-lactylic acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.70); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID0020232,58-08-2,D002110,Caffeine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,3920,3438,True,False
+DTXSID7022679,58-85-5,D001710,Biotin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,80,17,True,False
+DTXSID50207027,583-92-6,C014632,2-keto-4-methylthiobutyric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,3,True,False
+DTXSID8047898,58543-16-1,C025474,rebaudioside A,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,21,21,True,True
+DTXSID2060410,586-38-9,C056267,3-methoxybenzoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0027222,586-62-9,C027009,terpinolene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,2,True,True
+DTXSID5025574,589-18-4,C076463,4-methylbenzyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0022519,59-30-3,D005492,Folic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2236,1225,True,True
+DTXSID2023648,59-43-8,D013831,Thiamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,18,2,True,False
+DTXSID5027223,590-01-2,C414503,n-butylpropionate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.97); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID1021619,590-86-3,C032251,isovalerylaldehyde,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.58); manual: CTD/MeSH C032251 isovalerylaldehyde: CAS 590-86-3, entry term 3-methylbutanal.",Tier 1,matched_cas,0,0,False,True
+DTXSID501018671,5905-52-2,C101012,ferrous lactate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID0044448,591-80-0,C009785,4-pentenoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7060467,592-82-5,C039156,butyl isothiocyanate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6060470,592-88-1,C038491,allyl sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,212,90,True,False
+DTXSID601315646,59259-38-0,C000628572,l-menthyl lactate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4022070,593-08-8,C009541,2-tridecanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4052267,60-01-5,C005830,tributyrin,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.55); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,16,7,True,True
+DTXSID5020491,60-11-7,D004124,p-Dimethylaminoazobenzene,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.25); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9026342,60-12-8,D010626,Phenylethyl Alcohol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID4026343,60-24-2,D008623,Mercaptoethanol,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,40,11,True,False
+DTXSID7020005,60-35-5,C030686,acetamide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6022393,60-82-2,D010693,Phloretin,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.23); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,96,43,True,True
+DTXSID6051435,600-14-6,C013186,"2,3-pentanedione",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,34,30,True,False
+DTXSID9060524,600-18-0,C005087,alpha-ketobutyric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,False
+DTXSID0064098,6054-99-5,C442471,2-hydroxy-5-((4-sulfophenyl)azo)benzoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID50863687,6066-49-5,C027125,3-n-butylphthalide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0023296,61-73-4,D008751,Methylene Blue,CAS exact (cleaned),no,accepted,"CAS exact; names differ (similarity 0.48); manual: CTD Methylene Blue (D008751) page lists CAS 61-73-4 and Basic Blue 9, matching DSSTox. FDA label 'Ext. D&C Blue No. 1' not independently found in 21 CFR 74; CAS-level match only.",Tier 1,matched_cas,14,8,True,True
+DTXSID9023203,61-90-5,D007930,Leucine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.93); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,2,2,True,False
+DTXSID8042501,6100-05-6,D019357,Potassium Citrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID70862293,616-25-1,C068720,1-penten-3-ol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2060674,617-35-6,C046522,ethyl pyruvate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,155,16,True,False
+DTXSID9021348,62-56-6,D013890,Thiourea,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,35,9,True,True
+DTXSID1060714,620-02-0,C048065,5-methyl-2-furfural,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID0020155,622-78-6,C031403,benzyl isothiocyanate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,56,16,True,True
+DTXSID8073920,623-05-2,C018966,4-hydroxybenzyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,False
+DTXSID2025345,623-15-4,C054491,monofurfurylideneacetone,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.72); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID5047083,623-42-7,C043811,methyl butyrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID80211455,624-45-3,C119867,methyl levulinate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4025117,624-92-0,C021181,dimethyl disulfide,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID40211552,625-84-3,C067286,"2,5-dimethylpyrrole",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7022093,625-86-5,C037555,"2,5-dimethylfuran",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8060824,626-82-4,C046398,butyl caprylate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.64); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID40862321,626-98-2,C005476,pent-2-enoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8025096,627-93-0,C067354,dimethyladipate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8044252,628-46-6,C481311,5-methylhexanoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2047511,628-97-7,C007680,ethyl palmitate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID40863737,6283-92-7,C037438,Eutanol G,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.27); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2022096,629-19-6,C041288,n-propyl disulfide,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.97); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,3,3,True,True
+DTXSID5040548,63-68-3,D008715,Methionine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.95); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,161,46,True,False
+DTXSID4040763,63-91-2,D010649,Phenylalanine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.96); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,3,1,True,False
+DTXSID5023873,631-61-8,C018824,ammonium acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6024838,6358-53-8,C007081,citrus red No. 2,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID5058773,64-04-0,C029261,phenethylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,34,11,True,False
+DTXSID9020584,64-17-5,D000431,Ethanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4525,1192,True,True
+DTXSID5024394,64-19-7,D019342,Acetic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,15,11,True,False
+DTXSID4064347,6417-83-0,C547854,D&C Red No. 34,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID9047702,644-35-9,C080638,2-propylphenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9022100,645-56-7,C099327,4-propylphenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,5,4,True,True
+DTXSID4025296,645-62-5,C048431,2-ethylhex-2-en-1-al,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.90); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID8060951,646-07-1,C034527,isocaproic acid,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.47); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID00883214,65-82-7,C006379,N-acetylmethionine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID10215729,65423-25-8,C054728,11-dodecenoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2021604,66-25-1,C010463,n-hexanal,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.93); manual: CTD/MeSH C010463 n-hexanal: CAS 66-25-1, entry term hexanal.",Tier 1,matched_cas,76,72,True,True
+DTXSID30216470,6627-88-9,C112468,"4-allyl-2,6-dimethoxyphenol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2021731,67-56-1,D000432,Methanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,36,20,True,True
+DTXSID7020762,67-63-0,D019840,2-Propanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.80); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,70,54,True,True
+DTXSID8021482,67-64-1,D000096,Acetone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,16,11,True,True
+DTXSID1020306,67-66-3,D002725,Chloroform,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,16,12,True,True
+DTXSID2021735,67-68-5,D004121,Dimethyl Sulfoxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1513,1100,True,True
+DTXSID1060970,673-22-3,C118297,2-hydroxy-4-methoxybenzaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID70944265,6750-03-4,C412886,"2,4-nonadienal",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,3,True,False
+DTXSID7029669,6834-92-0,C025349,sodium metasilicate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,5,5,True,False
+DTXSID1023235,69-65-8,D008353,Mannitol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,49,18,True,False
+DTXSID1023233,69-79-4,D008320,Maltose,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,2,True,False
+DTXSID5027300,693-95-8,C410590,4-methylthiazole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5027641,6938-94-9,C048852,diisopropyl adipate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4022109,706-14-9,C109757,decan-4-olide,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.55); manual: CTD/MeSH C109757 decan-4-olide: CAS 706-14-9, entry terms gamma-decalactone / gamma-decanolactone.",Tier 1,matched_cas,1,1,True,True
+DTXSID9023126,71-00-1,D006639,Histidine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.95); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,5,2,True,False
+DTXSID2021739,71-23-8,D000433,1-Propanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,16,5,True,True
+DTXSID1021740,71-36-3,D020001,1-Butanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2164,688,True,True
+DTXSID6021741,71-41-0,C024999,n-pentanol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.89); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,8,2,True,True
+DTXSID3039242,71-43-2,D001554,Benzene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,897,694,True,True
+DTXSID90864012,7143-69-3,C475602,"3,7-dimethyl-1,6-octadien-3-yl phenylacetate",CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.64); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6052829,72-17-3,D019354,Sodium Lactate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11,2,True,False
+DTXSID2046412,72-19-5,D013912,Threonine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.95); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,24,2,True,True
+DTXSID5045960,72-48-0,C010078,alizarin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,29,18,True,True
+DTXSID3022247,7212-44-4,C037055,nerolidol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,5,True,True
+DTXSID0064595,7217-59-6,C033509,thioguaiacol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.31); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5021419,73-22-3,D014364,Tryptophan,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.95); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,51,10,True,True
+DTXSID1047441,73-32-5,D007532,Isoleucine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.95); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,6,2,True,False
+DTXSID9052476,73-40-5,D006147,Guanine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,20,8,True,False
+DTXSID3036446,7320-34-5,C035389,tetrapotassium pyrophosphate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.90); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID40864047,7370-44-7,C013016,n-hexadecalactone,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.83); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID70864050,7384-98-7,C057267,"1,2-dicaprylin",CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.28); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6041056,74-79-3,D001120,Arginine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,25,10,True,True
+DTXSID5026382,74-93-1,C005231,methylmercaptan,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,False
+DTXSID5026386,74-98-6,D011407,Propane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3040273,7429-90-5,D000535,Aluminum,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,201,59,True,False
+DTXSID4024305,7440-22-4,D012834,Silver,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1160,873,True,False
+DTXSID3064697,7440-57-5,D006046,Gold,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,651,413,True,False
+DTXSID6029672,7446-09-5,D013458,Sulfur Dioxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,175,54,True,False
+DTXSID5021178,7447-40-7,D011189,Potassium Chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,201,89,True,False
+DTXSID3064722,7493-74-5,C032791,allyl phenoxyacetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID8025678,75-04-7,C041564,ethylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID5039224,75-07-0,D000079,Acetaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,518,145,True,True
+DTXSID9026394,75-08-1,C007638,ethanethiol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0020868,75-09-2,D008752,Methylene Chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,81,57,True,True
+DTXSID9026398,75-18-3,C004784,dimethyl sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0020600,75-21-8,D005027,Ethylene Oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,4,True,False
+DTXSID2025682,75-31-0,C035263,2-propylamine,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.85); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2026238,75-50-3,C023336,trimethylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,3,True,True
+DTXSID5021207,75-56-9,C009068,propylene oxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6020436,75-71-8,C007782,dichlorodifluoromethane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7048081,7554-12-3,C058705,diethyl malate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,68,68,True,False
+DTXSID1020358,7585-39-9,C031215,betadex,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.61); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,26,8,True,True
+DTXSID20868381,75853-49-5,C095952,12-methyltridecanal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6061078,759-05-7,C001505,alpha-ketoisovalerate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.67); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6021377,76-13-1,C007786,"1,1,2-trichloro-1,2,2-trifluoroethane",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID3026435,76-15-3,C007015,chloropentafluoroethane,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID7041675,76-49-3,C071528,bornyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5061087,762-29-8,C014549,farnesylacetone,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.24); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID1029677,7631-86-9,D012822,Silicon Dioxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,6400,4693,True,False
+DTXSID8034902,7631-90-5,C009279,sodium bisulfite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID6020937,7631-99-4,C031618,sodium nitrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0020941,7632-00-0,D012977,Sodium Nitrite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,19,12,True,True
+DTXSID7050402,7632-50-0,C481046,ammonium citrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID9061091,764-39-6,C064599,2-pentenal,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,False
+DTXSID1029679,7646-78-8,C041694,stannic chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID9040180,7646-79-9,C018021,cobaltous chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,5339,3283,True,False
+DTXSID2035013,7646-85-7,C016837,zinc chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,493,233,True,False
+DTXSID2020711,7647-01-0,D006851,Hydrochloric Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,47,38,True,False
+DTXSID3047716,765-70-8,C471838,"3-methyl-1,2-cyclopentanedione",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID5024263,7664-38-2,C030242,phosphoric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID5029683,7664-93-9,C033158,sulfuric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID7034836,7681-11-0,D011193,Potassium Iodide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,46,9,True,False
+DTXSID2020630,7681-49-4,D012969,Sodium Fluoride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,492,121,True,False
+DTXSID8021276,7681-52-9,D012973,Sodium Hypochlorite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,36,27,True,False
+DTXSID30873901,7681-53-0,C009287,sodium hypophosphite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID0029684,7681-57-4,C005200,sodium metabisulfite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,9,7,True,False
+DTXSID5041803,7681-65-4,C073870,cuprous iodide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID6021163,7681-93-8,D010866,Natamycin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1041269,77-53-2,C078669,cedrol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,2,True,True
+DTXSID8020591,77-83-8,C018062,ethyl methylphenylglycidate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2026446,77-90-7,C014953,2-acetyltributylcitrate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.98); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,41,15,True,True
+DTXSID3020332,77-92-9,D019343,Citric Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,81,40,True,False
+DTXSID0040701,77-93-0,C023001,ethyl citrate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.89); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID2034839,7722-64-7,D011196,Potassium Permanganate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID2020715,7722-84-1,D006861,Hydrogen Peroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,8966,3173,True,False
+DTXSID9042465,7722-88-5,C003319,sodium pyrophosphate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID4029690,7727-21-1,C009007,potassium persulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,22,22,True,True
+DTXSID4036304,7727-37-9,D009584,Nitrogen,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,69,17,True,False
+DTXSID0050471,7727-43-7,D001466,Barium Sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,False
+DTXSID9029691,7727-54-0,C031276,ammonium peroxydisulfate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.96); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID4029692,7757-79-1,C023844,potassium nitrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,11,11,True,True
+DTXSID6020195,7758-01-2,C019536,potassium bromate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,125,103,True,False
+DTXSID5025946,7758-02-3,C039004,potassium bromide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID5058480,7758-05-6,C039693,potassium iodate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,25,10,True,False
+DTXSID5042320,7758-09-0,C041349,potassium nitrite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2044262,7758-23-8,C494370,"calcium phosphate, monobasic",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID1049803,7758-87-4,C018392,tricalcium phosphate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3032042,7761-88-8,D012835,Silver Nitrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,150,92,True,False
+DTXSID8021351,7772-99-8,C023599,stannous chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,7,2,True,False
+DTXSID9040681,7773-01-5,C025340,manganese chloride,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.94); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,9223,2864,True,False
+DTXSID9029699,7778-18-9,D002133,Calcium Sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID6029701,7778-80-5,C031512,potassium sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID3052519,7779-23-9,C475598,"3,7-dimethyl-1,6-octadien-3-yl hexanoate",CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.94); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID8047717,7779-78-4,C039407,4-methyl-1-phenylpentan-2-ol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2049634,7782-42-5,D006108,Graphite,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,57,36,True,False
+DTXSID1020273,7782-50-5,D002713,Chlorine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,75,24,True,False
+DTXSID4024149,7783-06-4,D006862,Hydrogen Sulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,98,19,True,False
+DTXSID1029704,7783-20-2,D000645,Ammonium Sulfate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,1,1,True,False
+DTXSID9044160,7785-87-7,C039798,manganese sulfate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.94); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5034690,7786-30-3,D015636,Magnesium Chloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,26,10,True,False
+DTXSID7052529,7786-61-0,C014245,4-vinylguaiacol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.47); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID2020181,7787-59-9,C044685,bismuth oxychloride,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID20861635,78-36-4,C475595,"3,7-dimethyl-1,6-octadien-3-yl butyrate",CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.57); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID4047410,78-37-5,C475596,"3,7-dimethyl-1,6-octadien-3-yl cinnamtae",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.54); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID8020759,78-59-1,C005940,isophorone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,5,3,True,True
+DTXSID7025502,78-70-6,C018584,linalool,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,206,111,True,True
+DTXSID9025459,78-81-9,C053521,isobutylamine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID0021759,78-83-1,C040507,isobutyl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1313,436,True,True
+DTXSID9021635,78-84-2,C017439,isobutyraldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID5052541,78-89-7,C053204,2-chloro-1-propanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID9021762,78-92-2,C043958,2-butanol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,9,3,True,True
+DTXSID3021516,78-93-3,C005222,methylethyl ketone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,4,True,True
+DTXSID9021764,78-96-6,C008544,monoisopropanolamine,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.63); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID0021628,78-98-8,D011765,Pyruvaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,282,46,True,True
+DTXSID0021383,79-01-6,D014241,Trichloroethylene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,260,130,True,True
+DTXSID8025961,79-09-4,C029658,propionic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,29,24,True,False
+DTXSID4020901,79-11-8,C006972,chloroacetic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4021767,79-20-9,C046923,methyl acetate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1025853,79-21-0,D010463,Peracetic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4021636,79-31-2,C020380,isobutyric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID80861636,79-42-5,C023884,thiolactic acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.50); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID4047042,79-69-6,C008168,alpha-irone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1021241,79-81-2,C014794,retinol palmitate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.73); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,14,5,True,False
+DTXSID8026488,79-92-5,C019286,camphene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4026501,80-56-8,C005451,alpha-pinene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,9805,1882,True,True
+DTXSID2048115,80-57-9,C052875,verbenone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,False
+DTXSID7024906,8003-22-3,C027012,"2-((2'-quinolinyl)-1,3-indandione)",CAS exact (cleaned),no,accepted,"CAS exact; names differ (similarity 0.17); manual: CTD 2-((2'-quinolinyl)-1,3-indandione) (C027012): RN 8003-22-3, entry term D&C yellow 11 dye. Same dye. 8003-22-3 is the commercial-dye CAS (pure compound is 83-08-9), so keep on the complex-material list if your rule applies.",Tier 1,matched_cas,16,5,True,True
+DTXSID601009788,8030-97-5,C080339,wood vinegar,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.37); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID8049628,8031-18-3,C001262,Fuller's Earth,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,0,0,False,False
+DTXSID7029297,8061-52-7,C000353,calcium lignosulfonate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID4051249,8062-15-5,C001545,lignosulfuric acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.88); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID301057376,8063-16-9,D011620,Psyllium,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.70); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID701362438,8067-32-1,C009032,precirol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.20); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5021251,81-07-2,D012439,Saccharin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,3,True,True
+DTXSID6025690,81-14-1,C031448,musk ketone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID00883259,81-24-3,D013656,Taurocholic Acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,477,47,True,False
+DTXSID80862421,814-67-5,C071142,"1,2-dimercaptopropane",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6061157,816-66-0,C013082,alpha-ketoisocaproic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,False
+DTXSID9058864,82-18-8,C043992,"N,N'-1,5-anthraquinonylenebisbenzamide",CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.62); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2022125,821-55-6,C026636,2-nonanone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID8021775,83-34-1,D012862,Skatole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,71,14,True,True
+DTXSID0042662,83-44-3,D003840,Deoxycholic Acid,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.97); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,2430,427,True,False
+DTXSID7025689,83-66-9,C020422,musk ambrette (artificial),CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.71); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9026132,83-67-0,D013805,Theobromine,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,13,2,True,True
+DTXSID8021777,83-88-5,D012256,Riboflavin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,33,20,True,False
+DTXSID4021135,842-07-9,C024336,1-phenylazo-2-naphthol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.16); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,42,13,True,True
+DTXSID0058932,85-84-7,C043571,1-phenylazo-2-naphthylamine,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.21); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID3041742,85-86-9,C033006,sudan III,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.24); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,20,6,True,False
+DTXSID1020190,860-22-0,D007203,Indigo Carmine,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.26); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,6,3,True,False
+DTXSID9041655,87-20-7,C010203,isoamyl salicylate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,False
+DTXSID3020330,87-29-6,C007068,cinnamyl anthranilate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,2,True,True
+DTXSID0052594,87-41-2,C082022,phthalide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6025983,87-66-1,D011748,Pyrogallol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,30,9,True,True
+DTXSID5052597,87-91-2,C064501,diethyl tartrate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID7042514,87-99-0,D014993,Xylitol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,61,54,True,True
+DTXSID7020211,88-26-6,C010915,"2,6-di-tert-butyl-4-hydroxymethylphenol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,4,1,True,True
+DTXSID2044391,88-69-7,C091238,2-isopropylphenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID5052599,88-84-6,C019408,guaiene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6022131,882-33-7,C053871,diphenyl disulfide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,6,2,True,True
+DTXSID2044478,89-80-5,C019466,menthone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,9,3,True,False
+DTXSID6034972,89-83-8,D013943,Thymol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,56,38,True,True
+DTXSID0025074,89-86-1,C017704,beta-resorcylic acid,CAS exact (cleaned),no,accepted,"CAS exact; names differ (similarity 0.45); manual: CTD page C017704: CAS 89-86-1, 2,4-dihydroxybenzoic acid listed as equivalent term.",Tier 1,matched_cas,0,0,False,True
+DTXSID1021792,90-02-8,C013243,salicylaldehyde,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID0023113,90-05-1,D006139,Guaiacol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,5,4,True,True
+DTXSID9020877,90-12-0,C025968,1-methylnaphthalene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,4,True,True
+DTXSID8025670,90-33-5,D006923,Hymecromone,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.40); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,209,15,True,True
+DTXSID2021151,90-43-7,C004369,2-phenylphenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,51,22,True,True
+DTXSID0026549,90-80-2,C010730,"beta-glucono-1,5-lactone",CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.82); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID3020255,9000-07-1,D002351,Carrageenan,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 2,matched_cas,25,5,True,False
+DTXSID9020037,9002-18-0,D000362,Agar,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.42); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID8034085,9002-93-1,D017830,Octoxynol,CAS exact (cleaned),no,ambiguous,"CAS exact; names differ (similarity 0.32); manual: CAS 9002-93-1 matches CTD Octoxynol (D017830), and the FDA name is the CAS name of that polymer. But the CTD record is a class descriptor (Triton X-100, X-45, X-305, Octoxynol-9 under it), so annotations are not specific to one ethoxylation degree.",Tier 1,matched_cas,14,13,True,True
+DTXSID2036451,9003-27-4,C008967,polyisobutylene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID20891750,9004-53-9,C013862,caloreen,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.28); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID8020385,9004-54-0,D003911,Dextrans,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.46); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID7044186,9005-37-2,C038550,propylene glycol alginate ester,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.90); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,0,0,False,False
+DTXSID301011205,9038-95-3,C078661,UCON 50-HB-5100,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.10); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID2052607,91-10-1,C010120,"pyrogallol 1,3-dimethyl ether",CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.43); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,4406,959,True,True
+DTXSID7047065,91-16-7,C005299,veratrole,CAS exact (cleaned),no,accepted,"CAS exact; names differ (similarity 0.30); manual: CTD/MeSH C005299 veratrole: CAS 91-16-7, entry term 1,2-dimethoxybenzene.",Tier 1,matched_cas,0,0,False,True
+DTXSID1021798,91-22-5,C037219,quinoline,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,85,61,True,True
+DTXSID9025035,91-44-1,C002166,4-methyl-7-diethylaminocoumarin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,10,8,True,True
+DTXSID9020582,91-53-2,D005015,Ethoxyquin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,12,4,True,True
+DTXSID1059028,91-60-1,C401958,2-naphthalenethiol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,False
+DTXSID3020887,91-62-3,C081445,6-methylquinoline,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID7020348,91-64-5,C030123,coumarin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1863,1785,True,True
+DTXSID2021232,915-67-3,D000548,Amaranth Dye,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.20); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,1,1,True,False
+DTXSID9025588,92-48-8,C018096,6-methylcoumarin,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6022137,928-96-1,C051918,3-hexen-1-ol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.95); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID7044392,93-04-9,C082155,2-methoxynaphthalene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID5025607,93-15-2,C005223,methyleugenol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.52); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,1300,1223,True,True
+DTXSID0052621,93-16-3,C031050,isomethyleugenol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.59); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,3,3,True,True
+DTXSID5052624,93-28-7,C081939,acetyleugenol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.44); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,11,2,True,False
+DTXSID0052625,93-29-8,C400781,2-methoxy-4-prop-1-enylphenyl acetate,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.54); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID6047105,93-51-6,C025390,creosol,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.29); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,4,4,True,True
+DTXSID0052629,93-53-8,C013026,hydratropic aldehyde,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.94); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,11,3,True,True
+DTXSID2044474,93-54-9,C007656,alpha-ethylbenzyl alcohol,CAS exact (cleaned),no,ambiguous,CAS exact; names differ (similarity 0.46); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID5025572,93-58-3,C044605,methyl benzoate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6041636,93-92-5,C010237,methylphenylcarbinyl acetate,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.67); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID1024881,930-68-7,C028215,2-cyclohexen-1-one,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID4022527,94-13-3,C006068,propylparaben,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.63); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,189,133,True,False
+DTXSID3020209,94-26-8,C038091,butylparaben,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,194,107,True,True
+DTXSID6024591,94-36-0,D001585,Benzoyl Peroxide,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,22,9,True,True
+DTXSID0021254,94-59-7,D012451,Safrole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,18,13,True,True
+DTXSID7024586,95-16-9,C005465,benzothiazole,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,True
+DTXSID8021808,95-48-7,C034047,2-cresol,CAS exact (cleaned),review,accepted,"CAS exact; names differ (similarity 0.86); manual: CTD/MeSH C034047 2-cresol: CAS 95-48-7 (parent compound), entry term o-cresol.",Tier 1,matched_cas,4,2,True,True
+DTXSID4024062,95-65-8,C063628,"3,4-dimethylphenol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,True
+DTXSID6025145,95-87-4,C048893,"2,5-xylenol",CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,True
+DTXSID0025072,96-26-4,D004098,Dihydroxyacetone,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.82); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,54,51,True,False
+DTXSID6020224,96-48-0,D015107,4-Butyrolactone,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.81); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID9020617,97-53-0,D005054,Eugenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,342,189,True,True
+DTXSID7022413,97-54-1,C036643,isoeugenol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,79,53,True,True
+DTXSID9021633,97-61-0,C033617,2-methylvaleric acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID6029127,97-64-3,C015866,ethyl lactate,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID1029128,97-99-4,C018675,tetrahydrofurfuryl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,True
+DTXSID2025347,98-00-0,C012986,furfuryl alcohol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,1,1,True,True
+DTXSID1020647,98-01-1,D005662,Furaldehyde,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.53); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,4720,1015,True,True
+DTXSID1020221,98-54-4,C006862,butylphen,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.45); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,64,20,True,True
+DTXSID5026625,98-55-5,C016775,alpha-terpineol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,17,7,True,True
+DTXSID1020859,98-85-1,C002017,methylphenyl carbinol,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.59); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,0,0,False,True
+DTXSID6021828,98-86-2,C038699,acetophenone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,8,5,True,True
+DTXSID8059180,98-89-5,C044895,cyclohexanecarboxylic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,0,0,False,False
+DTXSID6021610,99-06-9,C032948,3-hydroxybenzoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,2,True,True
+DTXSID3024736,99-48-9,C075856,carveol,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,3,1,True,True
+DTXSID4021212,99-50-3,C009091,protocatechuic acid,CAS exact (cleaned),no,accepted,CAS exact; names differ (similarity 0.45); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,11,6,True,True
+DTXSID6052665,99-72-9,C014098,4-methylhydratropaldehyde,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.61); not reviewed (outside ToxCast Category A population),Tier 1,matched_cas,0,0,False,False
+DTXSID4022529,99-76-3,C015358,methylparaben,CAS exact (cleaned),review,ambiguous,CAS exact; names differ (similarity 0.63); not reviewed (outside ToxCast Category A population),Tier 2,matched_cas,983,929,True,False
+DTXSID4047593,99-83-2,C005403,alpha phellandrene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,331,331,True,True
+DTXSID6041210,99-85-4,C018669,gamma-terpinene,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,25,8,True,True
+DTXSID3026645,99-87-6,C007210,4-cymene,CAS exact (cleaned),review,accepted,CAS exact; names differ (similarity 0.86); manual: AI desk screen only (not individually verified by student),Tier 1,matched_cas,16,2,True,True
+DTXSID0029133,99-93-4,C031335,4-hydroxyacetophenone,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,2,1,True,True
+DTXSID3026647,99-96-7,C038193,4-hydroxybenzoic acid,CAS exact (cleaned),yes,accepted,CAS exact; name exact match,Tier 1,matched_cas,7,7,True,True
+DTXSID0020737,120-72-9,C030374,indole,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,26,9,True,True
+DTXSID0023745,58-86-6,D014994,Xylose,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID0024553,123-77-3,C004525,azodicarbonamide,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID0030162,24295-03-2,C000706870,2-acetylthiazole,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID0038881,633-96-5,C014722,2-naphthol orange,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID0038887,2321-07-5,D019793,Fluorescein,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,28,7,True,True
+DTXSID0046567,140-39-6,C007147,p-cresyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID0047581,540-07-8,C000705612,amyl hexanoate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID0047614,105-86-2,C572439,geranyl formate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1023730,60-18-4,D014443,Tyrosine,rescue_dtxsid+name,rescue,accepted,rescue: dtxsid+name; cas differs; dtxsid same,Tier 1,accepted_rescue,3,1,True,True
+DTXSID1024835,104-55-2,C012843,cinnamaldehyde,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,503,200,True,True
+DTXSID1040245,56038-13-2,C026285,trichlorosucrose,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,6,2,True,True
+DTXSID1044770,104-21-2,C577737,anisyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1047075,14667-55-1,C000592704,"2,3,5-trimethylpyrazine",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1047106,502-47-6,C530493,citronellic acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1047605,103-53-7,C000730779,phenethyl cinnamate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1047607,103-56-0,C526338,cinnamyl propionate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1047651,123-29-5,C000723071,ethyl nonanoate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID1049308,497-03-0,C480346,2-methyl-2-butenal,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2021284,100-42-5,D020058,Styrene,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,99,37,True,True
+DTXSID2021608,589-38-8,C000705698,3-hexanone,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2021652,1002-84-2,C117025,pentadecanoic acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2021943,112-12-9,C526928,undecan-2-one,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,6,3,True,True
+DTXSID2023193,63-42-3,D007785,Lactose,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,1,1,True,True
+DTXSID2027258,625-55-8,C546536,isopropyl formate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2029325,24851-98-7,C501952,methyldihydrojasmonate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,1,1,True,True
+DTXSID2035481,3572-06-3,C481839,4-(p-acetoxyphenyl)-2-butanone,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2042062,2756-56-1,C000614740,isobornyl propionate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2044765,103-54-8,C526329,cinnamyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2047193,141-25-3,C534321,"3,7-dimethyl-7-octen-1-ol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2047646,122-67-8,C000723309,isobutyl cinnamate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID2047648,122-72-5,C577735,3-phenylpropyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID3021851,103-05-9,C577660,2-methyl-4-phenyl-2-butanol,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID3031492,108-22-5,C555950,isopropenyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID3041663,103-41-3,C526327,benzyl cinnamate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,11,11,True,True
+DTXSID3047057,108-64-5,C475857,ethyl isovalerate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID3047186,87-19-4,C526486,isobutyl salicylate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,1,1,True,True
+DTXSID3052301,623-36-9,C000723070,2-methyl-2-pentenal,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID4020161,92-52-4,C010574,biphenyl,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,9,6,True,True
+DTXSID4021923,110-82-7,C506365,Cyclohexane,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID4022523,1085-12-7,C481602,heptylparaben,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,12,8,True,True
+DTXSID4025454,7779-65-9,C526342,isoamyl cinnamate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID4047123,143-13-5,C000731173,nonyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID4047591,79-78-7,C526345,allyl alpha-ionone,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID4047620,109-08-0,C000730792,2-methylpyrazine,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID4051586,1139-30-6,C515179,caryophyllene oxide,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,1,1,True,True
+DTXSID5021621,116-53-0,C019475,2-methylbutanoic acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID5021881,107-15-3,C031234,ethylenediamine,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,19,4,True,True
+DTXSID5022437,500-38-9,D009637,Masoprocol,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,197,53,True,True
+DTXSID5047116,89-79-2,C409816,isopulegol,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID5047118,28588-74-1,C443400,2-methyl-3-furanthiol,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID5047164,698-76-0,C000723068,Delta-octalactone,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID5047405,141-16-2,C000723618,citronellyl butyrate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID6022008,143-08-8,C014713,1-nonanol,rescue_dtxsid+name,rescue,accepted,rescue: dtxsid+name; cas ctd_missing; dtxsid same,Tier 1,accepted_rescue,2,1,True,True
+DTXSID6025272,87-25-2,C000606933,ethyl anthranilate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID6025305,5405-41-4,C435833,ethyl 3-hydroxybutyrate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID6026612,97-85-8,C000726461,isobutyl isobutyrate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID6027397,1338-43-8,C018665,sorbitan monooleate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,4,2,True,True
+DTXSID6044353,101-97-3,C521816,ethyl phenylacetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID6044513,107-74-4,C534313,"3,7-dimethyloctane-1,7-diol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID6047490,78-35-3,C475599,"3,7-dimethyl-1,6-octadien-3-yl isobutyrate",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7022049,527-60-6,C505148,"2,4,6-trimethylphenol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7024409,1122-62-9,C543930,2-acetylpyridine,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7026285,120-14-9,C427725,veratraldehyde,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7026368,69-72-7,D020156,Salicylic Acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,52,29,True,True
+DTXSID7029110,78-69-3,C534322,"2,6-dimethyl-6-octanol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7029661,3452-97-9,C553983,"3,5,5-trimethyl-1-hexanol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7041209,138-87-4,C534315,1-methyl-4-(1-methylethenyl)cyclohexanal,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7042279,103-60-6,C577734,2-phenoxyethyl isobutyrate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7044471,93-60-7,C008473,methyl nicotinate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7047190,2305-05-7,C517611,gamma-dodecalactone,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7047649,122-91-8,C577738,anisyl formate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7052652,97-89-2,C000723541,citronellyl isobutyrate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID7052654,98-02-2,C455106,furfuryl mercaptan,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8024739,87-44-5,C024714,caryophyllene,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,152,48,True,True
+DTXSID8026802,108-82-7,C553993,"2,6-dimethyl-4-heptanol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8029606,107-86-8,C544930,3-methyl-2-butenal,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8035001,112-38-9,C538763,undecylenic acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,12,7,True,True
+DTXSID8035186,1193-18-6,C473568,3-methyl-2-cyclohexen-1-one,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8044753,106-72-9,C000606932,"2,6-dimethyl-5-heptenal",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8044832,7549-37-3,C000606134,citral dimethyl acetal,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,5,2,True,True
+DTXSID8047052,4630-07-3,C506706,valencene,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8047058,539-88-8,C542586,ethyl levulinate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8047189,112-17-4,C000731175,decyl acetate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8047426,99-49-0,C006923,carvone,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,44,16,True,True
+DTXSID8047474,1191-62-4,C516316,"1,8-octanedithiol",rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8047686,564-20-5,C109395,sclareolide,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8047713,7549-33-9,C577693,anisyl propionate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID8051542,106-32-1,C549324,ethyl caprylate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9025873,122-59-8,C415326,phenoxyacetic acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9044241,4536-23-6,C000731060,2-methylhexanoic acid,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9047091,120-45-6,C577721,alpha-methylbenzyl propionate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9047095,2021-28-5,C469627,ethyl phenylpropanoate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9047203,23495-12-7,C577823,2-phenoxyethyl propionate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9047411,122-68-9,C571596,3-phenylpropyl cinnamate,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9047677,3188-00-9,C000726459,2-methyltetrahydrofuran-3-one,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
+DTXSID9047679,3777-69-3,C530101,2-pentylfuran,rescue_name,rescue,accepted,rescue: name; cas ctd_missing; dtxsid ctd_missing,Tier 1,accepted_rescue,0,0,False,True
