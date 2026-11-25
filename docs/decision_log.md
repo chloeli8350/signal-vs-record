@@ -171,3 +171,9 @@ Made before any ToxCast-CTD association was examined.
 - Rewrote `README.md`, which had been a placeholder line.
 - Still open and not addressed here: `docs/ncisc_rules.md` is absent; `results/assay_review_agreement.csv` (45 endpoints moved out of Category A) disagrees with this log (44 of 65); the placeholders `[REASON]`, `[DATE]`, `[HASH]`, `<hash>` and `[CONFIRM yes/no]` above; two corrupted sentences in the 2026-11-24 provenance and population entries; `docs/data_dictionary.csv` has never been committed.
 - No ToxCast-vs-CTD association has been viewed.
+
+## 2026-11-25 - compat_v1 re-tagged
+The first compat_v1 tag pointed at a commit whose results/compat_agreement.csv had blank final_decision and
+final_rationale columns. The filled file (final_decision for all 19 classes, crosswalk_use) was committed and
+compat_v1 was deleted and recreated on the commit containing it. Final labels are unchanged from the reviewed
+decisions (Primary: C01, C02, C05, C09, C13, C16; Related: the other 13; C18/C19 excluded from analysis).
