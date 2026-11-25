@@ -21,6 +21,9 @@ Last updated: 2026-11-24.
 | 3 | Cytotoxicity classification | `data/processed/toxcast_endpoint_states_cytotox_v1.csv` | `scripts/07_cytotox_classify.py` |
 | 4 | CTD load | `results/funnel_ctd.csv`, `data/processed/ctd_pubmed_counts_v1.parquet` | `scripts/08_load_ctd.py` |
 | 4 | DSSTox-CTD chemical crosswalk | `data/processed/dsstox_ctd_chem_crosswalk.csv`, `results/ctd_crosswalk_review.csv`, `results/funnel_ctd_link.csv` | `scripts/09_chemical_crosswalk.py` |
+| 5 | Compatibility decisions | `results/compat_agreement.csv` | finalized compatibility review |
+| 5 | Pair-level dataset | `data/processed/pair_table_v1.csv` | `scripts/12_build_pair_table.py` |
+| 5 | Pair-table counts | `results/pair_table_counts.csv` | `scripts/12_build_pair_table.py` |
 
 ## Frozen points (git tags)
 
