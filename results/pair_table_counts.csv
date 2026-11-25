@@ -1,0 +1,3 @@
+level,pairs,chemicals,genes,pairs_n_eval_ge1,pairs_n_eval_ge2,genes_n_eval_ge2,pairs_strict_defined,pairs_ctd_matched,chemicals_with_human_genes
+primary,942,199,138,605,1,1,454,11,121
+primary_related,11040,523,197,7140,643,12,6005,123,250
