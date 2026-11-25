@@ -30,10 +30,10 @@ DTXSID5021590,143-07-7,LAURIC ACID,C030358,lauric acid,CAS exact (cleaned),ok,ok
 DTXSID5025819,103-50-4,DIBENZYL ETHER,C076624,dibenzyl ether,CAS exact (cleaned),ok,ok,ok,
 DTXSID5026889,111-82-0,METHYL LAURATE,C089549,lauric acid methyl ester,CAS exact (cleaned),ok,ok,ok,
 DTXSID5029182,503-74-2,ISOVALERIC ACID,C008216,isovaleric acid,CAS exact (cleaned),ok,ok,ok,
-DTXSID5045960,72-48-0,D&C Orange No. 15,C010078,alizarin,CAS exact (cleaned),unsure,unsure,ok,"FDA lists alizarin as D&C Orange No. 15 (CAS 72-48-0); reviewers' lookup, not re-verified by AI"
+DTXSID5045960,72-48-0,D&C Orange No. 15,C010078,alizarin,CAS exact (cleaned),unsure,unsure,ok,"FDA lists alizarin as D&C Orange No. 15 (CAS 72-48-0); Chloe lookup"
 DTXSID6020307,107-30-2,CHLOROMETHYL METHYL ETHER,C073317,chloromethyl methyl ether,CAS exact (cleaned),ok,ok,ok,
 DTXSID6021377,76-13-1,CHLOROFLUOROCARBON 113,C007786,"1,1,2-trichloro-1,2,2-trifluoroethane",CAS exact (cleaned),ok,ok,ok,
-DTXSID6022008,143-08-8,NONYL ALCOHOL,C014713,1-nonanol,rescue_dtxsid+name,unsure,unsure,ok,"FDA substance record links CAS 143-08-8, MeSH C014713 and this DTXSID (reviewers' lookup)"
+DTXSID6022008,143-08-8,NONYL ALCOHOL,C014713,1-nonanol,rescue_dtxsid+name,unsure,unsure,ok,"FDA substance record links CAS 143-08-8, MeSH C014713 and this DTXSID (Vivek lookup)"
 DTXSID6022131,882-33-7,PHENYL DISULFIDE,C053871,diphenyl disulfide,CAS exact (cleaned),ok,ok,ok,
 DTXSID6022393,60-82-2,(TRIHYDROXY-PHENYL)-PROPAN-1-ONE,D010693,Phloretin,CAS exact (cleaned),unsure,unsure,ok,"FDA record links phloretin, CAS 60-82-2 and this DTXSID; descriptor abbreviated (reviewers' lookup)"
 DTXSID6025355,111-30-8,GLUTARALDEHYDE,D005976,Glutaral,CAS exact (cleaned),ok,ok,ok,
@@ -52,7 +52,7 @@ DTXSID8031077,458-37-7,Curcumin,D003474,Curcumin,CAS exact (cleaned),ok,ok,ok,
 DTXSID8037756,1123-85-9,BETA-METHYLPHENETHYL ALCOHOL,C017622,2-phenylpropanol-1,CAS exact (cleaned),ok,ok,ok,
 DTXSID8039241,100-52-7,BENZALDEHYDE,C032175,benzaldehyde,CAS exact (cleaned),ok,ok,ok,
 DTXSID8044252,628-46-6,5-METHYLHEXANOIC ACID,C481311,5-methylhexanoic acid,CAS exact (cleaned),ok,ok,ok,
-DTXSID8044753,106-72-9,"2,6-DIMETHYL-5-HEPTENAL",C000606932,"2,6-dimethyl-5-heptenal",rescue_name,unsure,unsure,ok,"MeSH C000606932 = 2,6-dimethyl-5-heptenal, CAS 106-72-9 (reviewers' lookup)"
+DTXSID8044753,106-72-9,"2,6-DIMETHYL-5-HEPTENAL",C000606932,"2,6-dimethyl-5-heptenal",rescue_name,unsure,unsure,ok,"MeSH C000606932 = 2,6-dimethyl-5-heptenal, CAS 106-72-9 (Chloe lookup)"
 DTXSID8047056,102-87-4,TRIDODECYL AMINE,C044321,tri-n-dodecylamine,CAS exact (cleaned),ok,ok,ok,
 DTXSID8047686,564-20-5,SCLAREOLIDE,C109395,sclareolide,rescue_name,unsure,unsure,ok,"MeSH C109395 = sclareolide, UNII 37W4O0O6E6; same UNII = CAS 564-20-5 and DTXSID8047686"
 DTXSID9020617,97-53-0,EUGENOL,D005054,Eugenol,CAS exact (cleaned),ok,ok,ok,
