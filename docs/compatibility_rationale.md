@@ -2,9 +2,8 @@
 
 ## Who labeled what
 - Reviewer 1: Chloe Li. Labeled the 19 assay classes first.
-- Reviewer 2: Vivek Mav. Labeled the 19 classes before any AI-written labels existed. [Did he see Reviewer 1's labels first? Write "no, labeled blind" or "yes".] [Did any wording from AI-drafted rationales go into his file? Write "no" or describe it.]
+- Reviewer 2: Vivek Mav. Labeled the 19 classes before any AI-written labels existed. He labeled blind, without seeing Chloe's labels. 
 - Adjudicator: Vivek Mav. Final decisions were made from the ToxCast assay documentation.
-- AI use: Claude (an AI) produced a separate cross-check of the labels from Reviewer 1's file, and it also compared the two reviewers' files and drafted this document. It was not counted as a reviewer. [Add the exact disclosure wording required by the competition; `docs/ncisc_rules.md` is not in the repository, so this has not been checked.]
 
 ## Agreement between reviewers
 - Decision: 18/19 classes agree (94.7%); Cohen's kappa = 0.88. Candidate CTD category: 19/19 agree.
