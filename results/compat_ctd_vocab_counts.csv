@@ -1,0 +1,54 @@
+ctd_type,simple,compound,total
+expression,588757,445935,1034692
+cotreatment,2,308521,308523
+reaction,4,236851,236855
+abundance,1133,97991,99124
+methylation,69406,9706,79112
+binding,10383,58283,68666
+activity,22883,38522,61405
+phosphorylation,19598,24167,43765
+response to substance,11046,15449,26495
+secretion,4364,13845,18209
+oxidation,553,14759,15312
+localization,3097,8919,12016
+cleavage,3146,8574,11720
+metabolic processing,2628,4050,6678
+uptake,662,3587,4249
+chemical synthesis,583,3059,3642
+O-linked glycosylation,5,3303,3308
+transport,690,2295,2985
+degradation,797,1985,2782
+sumoylation,1697,42,1739
+palmitoylation,1,1590,1591
+acetylation,372,1031,1403
+glucuronidation,869,302,1171
+reduction,358,680,1038
+hydroxylation,345,600,945
+export,221,707,928
+stability,406,510,916
+mutagenesis,676,226,902
+import,126,701,827
+splicing,616,185,801
+ubiquitination,252,400,652
+folding,162,478,640
+hydrolysis,256,380,636
+lipidation,138,461,599
+ADP-ribosylation,383,21,404
+sulfation,152,151,303
+glutathionylation,130,108,238
+alkylation,71,15,86
+nitrosation,44,34,78
+prenylation,33,20,53
+glycosylation,41,6,47
+amination,15,30,45
+ethylation,16,16,32
+glycation,6,20,26
+geranoylation,6,14,20
+acylation,1,15,16
+farnesylation,12,4,16
+N-linked glycosylation,7,6,13
+carboxylation,3,10,13
+carbamoylation,10,2,12
+ribosylation,2,2,4
+polymerization,1,1,2
+myristoylation,1,0,1

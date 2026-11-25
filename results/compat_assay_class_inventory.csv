@@ -1,0 +1,20 @@
+assay_source,design_type,measurement_type,mode,signal_direction,n_endpoints,n_genes
+NVS,enzyme reporter,enzyme_activity,loss,loss,91,91
+ERF,enzyme reporter,enzyme_activity,loss,loss,57,56
+NVS,binding reporter,binding,loss,loss,51,51
+ERF,binding reporter,binding,gain,gain,23,23
+ERF,binding reporter,binding,loss,loss,21,21
+ATG,inducible reporter,receptor_transactivation,gain,gain,17,17
+TOX21,inducible reporter,receptor_transactivation,antagonist,loss,5,5
+TOX21,biochemical reporter,enzyme_activity,antagonist,loss,4,1
+CCTE_GLTED,enzyme reporter,enzyme_activity,loss,loss,4,4
+ERF,enzyme reporter,enzyme_activity,gain,gain,4,4
+NVS,binding reporter,binding,agonist,gain,3,3
+NVS,binding reporter,binding,antagonist,loss,3,3
+CCTE_GLTED,binding reporter,binding,loss,loss,2,2
+TOX21,inducible reporter,receptor_transactivation,agonist,gain,2,2
+CCTE_DEISENROTH,ratiometric,target_engagement,bidirectional,bidirectional,1,1
+HCAN,enzyme reporter,enzyme_activity,loss,loss,1,1
+ERF,inducible reporter,receptor_transactivation,gain,gain,1,1
+CPHEA_STOKER,functional reporter,functional,loss,loss,1,1
+TOX21,functional reporter,functional,antagonist,loss,1,1

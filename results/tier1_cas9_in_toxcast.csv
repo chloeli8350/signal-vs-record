@@ -1,0 +1,3 @@
+dtxsid,n_cas,cas_all,canonical_name,dsstox_preferred_name,source_categories,dsstox_inchikey,dsstox_smiles,dsstox_molecular_formula,multicomponent
+DTXSID8034085,1,9002-93-1,"ALPHA-(P-(1,1,3,3-TETRAMETHYLBUTYL)PHENYL)-OMEGA-HYDROXYPOLY(OXYETHYLENE)(GREATER THAN 1 MOL)",Triton X 100,FoodSubstances,NA,"CC(C)(C)CC(C)(C)C1=CC=C(OCCO)C=C1 |c:16,t:8,10,lp:12:2,15:2,Sg:n:12,13,14::ht|",(C2H4O)nC14H22O,FALSE
+DTXSID8047501,1,9004-73-3,METHYLPOLYSILICONE,Poly[oxy(methylsilylene)],FoodSubstances,NA,"C[SiH](-*)O-* |$;;star_e;;star_e$,lp:3:2,Sg:n:1,0,3::ht|",(CH4OSi)n,FALSE
