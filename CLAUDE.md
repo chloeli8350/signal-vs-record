@@ -146,20 +146,44 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 
 ## Working with subagents in this repo
 
-Three subagents live in `.claude/agents/`:
+Five subagents live in `.claude/agents/`:
 
 - **`git-sync`** — run before and after any commit/push; fetches, compares
-  against the remote branch, and stops (reporting what it found) rather than
+  against the remote branch, checks `docs/agent_claims.md` for conflicting
+  in-progress work, and stops (reporting what it found) rather than
   auto-resolving divergence. It does not run unattended in the background —
   see the note on git hooks below for that.
+- **`pipeline-audit`** — read-only by default: reads every script, every
+  `results/`/`data/processed/` CSV, `docs/decision_log.md`, and
+  `docs/FILE_MANIFEST.md`, and reports exactly which parts of
+  `docs/methodology.md` are implemented, missing, or inconsistent. It may
+  fix purely mechanical gaps (a stale cross-reference, re-running an
+  already-frozen script whose output is simply missing) but does **not**
+  resolve a DRAFT amendment, a numeric disagreement, or anything requiring
+  a judgment call — those get reported, not decided, per
+  `docs/ncisc_rules.md`'s (currently missing) constraints on what AI may do
+  beyond drafting/mechanical tasks.
+- **`pipeline-builder`** — drafts pipeline scripts following
+  `docs/methodology.md` and the frozen rules in `docs/decision_log.md`.
+  Writer only: does not review its own code, does not run scripts, and does
+  not commit/push results without explicit human review first.
+- **`analysis-reviewer`** — independently reviews code from
+  `pipeline-builder` (or anyone) against `docs/methodology.md` and
+  `docs/decision_log.md` before it's run or committed. Kept separate from
+  `pipeline-builder` on purpose, the same way the Part 2.5 assay review
+  needed two independent reviewers rather than one checking its own work.
 - **`rules-checker`** — finds NCISC's official AI-assistance policy and,
   once a human confirms the quoted language, writes `docs/ncisc_rules.md`,
   then cross-checks `docs/decision_log.md`'s AI-disclosure entries against
   it.
-- **`pipeline-builder`** — drafts pipeline scripts following
-  `docs/methodology.md` and the frozen rules in `docs/decision_log.md`.
-  Writes scripts but does not run them or commit/push results without
-  explicit human review first.
+
+**Coordinating multiple agents/sessions:** `docs/agent_claims.md` is an
+append-only ledger every subagent checks before starting work and updates
+when it finishes, specifically so that this session, another Claude Code
+session, and Chloe or Vivek working directly can all touch this repo
+without duplicating or clobbering each other's work. `git-sync` enforces
+the check-before/update-after pattern — any subagent that writes files
+should invoke it rather than skip straight to `git commit`/`git push`.
 
 A subagent only runs when invoked (by name, or automatically when its
 description matches the task) — it is not a background process watching the
