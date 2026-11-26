@@ -152,19 +152,34 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 ## 4.1 Principal findings
 
-[Interpret the main findings in relation to the research question.]
+*[SKELETON — Vivek to write. Guiding questions, with the specific numbers from §3.5 to interpret:*
+- *What does it mean that the strict-level association (risk difference 0.058, CI crossing zero territory, permutation p=0.26) could not be distinguished from chance, while the broader Primary+Related level showed a real but modest difference (0.067, 0.033-0.115)? Is this a sample-size story, a compatibility-definition story, or both?*
+- *The within-chemical model (OR 1.10, CI 0.97-1.23) found essentially no evidence that a gene with higher relative activity within the same chemical is more likely to have a CTD record — but the between-chemical model found a real effect (OR 1.87) that weakened sharply once literature volume was added (1.39). State plainly what you think this means: does ToxCast activity track CTD representation mainly through "chemicals that get studied more get both more activity hits and more CTD records," rather than through gene-specific biological signal? This is the paper's central interpretive claim — it should be stated directly, not hedged into vagueness.*
+- *Does this support, qualify, or undercut the original hypothesis in §1?]*
 
 ## 4.2 Interpretation of evidence gaps
 
-[Discuss experimental signals without compatible curated records and the limitations of interpreting missing literature evidence.]
+*[SKELETON — Vivek to write. Specific numbers to anchor this:*
+- *88 of 104 strict-level active observations (84.6%) and 191 of 222 Primary+Related active observations (86.0%) had NO CTD record at all for an active chemical-gene pair. What should a reader take from a ToxCast hit with zero curated literature footprint — evidence of a real, understudied effect, evidence of assay-specific noise, or genuinely indeterminate? Say what you think and why, citing the assay-coverage and publication-volume findings from §3.5 as the basis.*
+- *The identifier-only observations (10 at strict level, 14 at Primary+Related) — CTD has a record for the pair, just not of the matching relationship type. Is that closer to "confirmed" or closer to "not confirmed"? State your reasoning.*
+- *If Amendment L's evidence-gap priority table is finished in time, this is where its top candidates go — named chemical-gene pairs worth flagging for future curation, not just an aggregate percentage.]*
 
 ## 4.3 Limitations
 
-[Discuss assay coverage, chemical identity uncertainty, publication bias, curation practices, and limitations of in vitro assays.]
+*[SKELETON — Vivek to write, one paragraph per bullet. Specific, paper-grounded limitations (not generic boilerplate):*
+- *Assay coverage: 58% of the 198 genes (115 of 198) are measured by only one ToxCast endpoint, so activity for most genes cannot be separated from assay-specific artifact — stated already as a pre-registered limitation in the decision log.*
+- *Gene random-effect variance in the mixed models was very large relative to the chemical random effect across all four step 14 models — a separation-like pattern that makes several odds ratios (especially the binary-active Model D) unstable; say this plainly rather than reporting the number without caveat.*
+- *Chemical identity: 97 of 523 chemicals (18.5%) entered the population via name-only CTD rescue rather than identifier match; S2 (identifier-confirmed only) gave a similar but not identical estimate (0.055 vs. 0.067) — note the direction and size of that difference.*
+- *Literature/publication bias: literature volume is confounded with CTD representation almost by construction — a chemical with no PubMed-indexed research cannot have a curated CTD record regardless of its true biology. This is the paper's most important caveat on interpreting "no CTD record" as biologically meaningful.*
+- *The regulatory-status flag for 23 Tier 1 chemicals was still an open decision as of this draft — confirm it's resolved and reflect the final population count here before submission.*
+- *In vitro-to-literature translation generally: ToxCast measures in vitro bioactivity, not toxicity or human-relevant exposure; CTD curates published findings, which lag and under-represent food-use chemicals relative to pharmaceuticals.]*
 
 ## 4.4 Implications and future directions
 
-[Discuss how the framework could support transparent evidence prioritization and future investigation.]
+*[SKELETON — Vivek to write. Starting points:*
+- *What would it mean for FDA food-chemical oversight if experimental bioactivity and curated literature evidence are this disconnected — not "ToxCast is wrong" or "CTD is wrong," but what follows for how either source should be used alone?*
+- *If Amendment L's two-part model is finished: does separating "never studied" from "studied but not confirmed" change the practical recommendation from what the single-outcome model alone would suggest?*
+- *Concrete next step: the evidence-gap priority list (Amendment L, if completed) as a template other researchers or FDA reviewers could apply to flag specific understudied, bioactive chemical-gene pairs.]*
 
 ---
 
