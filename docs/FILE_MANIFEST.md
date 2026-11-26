@@ -4,7 +4,7 @@ Which file is authoritative for each step, and which older files are kept only
 as a record. Nothing in this repository has been deleted: superseded files carry
 a `superseded_` prefix and stay in place so that earlier numbers can be traced.
 
-Last updated: 2026-11-24.
+Last updated: 2026-11-26.
 
 ## Live files, by analysis part
 
@@ -70,3 +70,42 @@ All four files are evidence for the review and none is superseded:
 - `docs/decision_log.md` has unfilled placeholders (`[REASON]`, `[DATE]`, `[HASH]`, `<hash>`, `[CONFIRM yes/no]`) and two corrupted sentences.
 - `docs/data_dictionary.csv`, written by `scripts/01_inspect_source_columns.R`, has never been committed.
 - Part 5 (assay-to-CTD compatibility crosswalk) and the analysis scripts after `09_` have not been written.
+
+## Part 5-6 live files (added 2026-11-26)
+
+| Part | Step | Authoritative file | Produced by |
+|---|---|---|---|
+| 5 | CTD rescue, DTXSID validation | `data/processed/dsstox_ctd_chem_crosswalk_v2.csv`, `results/crosswalk_dtxsid_validation.csv`, `results/ctd_rescue_review.csv`, `results/funnel_ctd_link_v2.csv` | `scripts/10_ctd_rescue.py` |
+| 5 | Identity audit v2 | `results/identity_audit_v2_final.csv` | manual, CTD page checks |
+| 5 | Compatibility inventory and counts | `results/compat_assay_class_inventory.csv`, `results/compat_ctd_vocab_counts.csv`, `results/compat_overlap_counts.csv` | `scripts/11a_compat_inventory.py`, `11b_compat_counts.py` |
+| 5 | Compatibility review | `results/compat_labels_reviewer1_filled.csv`, `results/compat_labels_reviewer2.csv`, `results/compat_agreement.csv` | manual two-reviewer labeling |
+| 5 | Pair-level dataset | `data/processed/pair_table_v1.csv`, `results/pair_table_counts.csv`, `results/pair_opportunity_distribution.csv` | `scripts/12_build_pair_table.py` |
+| 5 | Observation table | `data/processed/obs_table_v1.csv`, `results/obs_table_counts.csv` | `scripts/12b_build_obs_table.py` |
+| 5 | Feasibility check | `results/feasibility_v1.csv` | `scripts/12c_feasibility.py` |
+| 6 | Descriptive analysis | `results/step13_2x2.csv`, `step13_family_tests.csv`, `step13_identifier_only.csv`, `step13_permutation.csv`, `step13_pubmed_strata.csv` | `scripts/13_descriptive_analysis.py` |
+| 6 | Exploratory model | `results/step14_models.csv`, `step14_diagnostics.csv` | `scripts/14_exploratory_model.R` |
+| 6 | Figures | (PDF figures; see `scripts/15_figures.py`) | `scripts/15_figures.py` |
+
+## Tagging integrity note (added 2026-11-26)
+
+Three sets of tags were each created together, on one commit, at the same
+second, rather than at the time each stage was actually frozen:
+
+- `identity_audit_v2` and `pair_table_v1` — both 2026-11-25 17:09:08
+- `analysis_plan_v1`, `compat_v1`, and `obs_table_v1` — all 2026-11-25 22:01:30
+- `step13_results_v1` and `step14_results_v1` — both 2026-11-25 23:25:54
+
+This means these tags, as they stand, do not independently demonstrate that
+each stage's rules were frozen before the next stage's results were examined,
+which is the pre-registration claim the Methods section depends on. This
+needs the student's and mentor's attention before the paper asserts it. See
+`CLAUDE.md`.
+
+## Unresolved branch (added 2026-11-26)
+
+`backup-untracked` (pushed 2026-11-24, not merged into `main`) holds
+`results/tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
+`tier1_clean_rule_flagged.csv`, and `tier1_rule_flagged.csv`, none of which
+are in `main` or referenced by any committed script. Confirm with Chloe
+whether this is a real review step to merge or scratch output to leave
+behind, then either merge the relevant files or delete the branch.
