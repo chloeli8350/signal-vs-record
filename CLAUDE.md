@@ -5,8 +5,8 @@ subagent) working in this repository.
 
 ## What this project is
 
-A computational toxicology study for the NCISC research competition
-(deadline Dec 1, 2026). It compares EPA ToxCast in vitro bioactivity against
+A computational toxicology study for a research competition (deadline
+Dec 1, 2026). It compares EPA ToxCast in vitro bioactivity against
 CTD curated chemical-gene interactions for FDA-source food-use chemicals.
 The full pre-registered methodology is `docs/methodology.md` — **read it
 before writing or reviewing any analysis code.** `README.md` has the
@@ -70,10 +70,11 @@ AI-disclosure rules below exist to protect.
   rules require one.** See the "2026-11-23" entries in `docs/decision_log.md`
   for what went wrong once already (an AI reviewer was briefly used as the
   sole second reviewer for the Part 2.5 assay review) and how it was fixed.
-  **`docs/ncisc_rules.md` does not exist yet — this is a known, open gap.**
-  Before any AI (including this one) does analysis work beyond drafting or
-  mechanical git/file tasks, that file needs to exist and be checked. Do not
-  assume AI-assisted analysis is permitted until it's confirmed.
+  **`docs/competition_rules.md` does not exist yet — this is a known, open
+  gap.** Before any AI (including this one) does analysis work beyond
+  drafting or mechanical git/file tasks, that file needs to exist (with the
+  competition's actual, confirmed AI-assistance policy) and be checked. Do
+  not assume AI-assisted analysis is permitted until it's confirmed.
 - **Commit attribution:** no `Co-Authored-By: Claude` trailers, no Claude as
   a GitHub contributor, on any commit or PR in this repository. Commits made
   with AI assistance are authored as the human who directed them
@@ -105,9 +106,11 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 
 ## Known open items (as of 2026-11-26)
 
-- `docs/ncisc_rules.md` (competition AI-assistance and submission rules)
-  does not exist. Needed before trusting any AI-disclosure language in the
-  paper. This is the first job for the `rules-checker` subagent (below).
+- `docs/competition_rules.md` (the competition's AI-assistance and
+  submission rules) does not exist. Needed before trusting any
+  AI-disclosure language in the paper. This is the first job for the
+  `rules-checker` subagent (below) — it needs to be told which competition
+  this is before it can look anything up.
 - `backup-untracked` branch (pushed 2026-11-24, not merged) has 4 review
   files (`tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
   `tier1_clean_rule_flagged.csv`, `tier1_rule_flagged.csv`) not in `main`
@@ -161,8 +164,8 @@ Five subagents live in `.claude/agents/`:
   already-frozen script whose output is simply missing) but does **not**
   resolve a DRAFT amendment, a numeric disagreement, or anything requiring
   a judgment call — those get reported, not decided, per
-  `docs/ncisc_rules.md`'s (currently missing) constraints on what AI may do
-  beyond drafting/mechanical tasks.
+  `docs/competition_rules.md`'s (currently missing) constraints on what AI
+  may do beyond drafting/mechanical tasks.
 - **`pipeline-builder`** — drafts pipeline scripts following
   `docs/methodology.md` and the frozen rules in `docs/decision_log.md`.
   Writer only: does not review its own code, does not run scripts, and does
@@ -172,10 +175,10 @@ Five subagents live in `.claude/agents/`:
   `docs/decision_log.md` before it's run or committed. Kept separate from
   `pipeline-builder` on purpose, the same way the Part 2.5 assay review
   needed two independent reviewers rather than one checking its own work.
-- **`rules-checker`** — finds NCISC's official AI-assistance policy and,
-  once a human confirms the quoted language, writes `docs/ncisc_rules.md`,
-  then cross-checks `docs/decision_log.md`'s AI-disclosure entries against
-  it.
+- **`rules-checker`** — asks which competition this is if it isn't already
+  told, finds its official AI-assistance policy, and once a human confirms
+  the quoted language, writes `docs/competition_rules.md`, then cross-checks
+  `docs/decision_log.md`'s AI-disclosure entries against it.
 
 **Coordinating multiple agents/sessions:** `docs/agent_claims.md` is an
 append-only ledger every subagent checks before starting work and updates

@@ -9,7 +9,7 @@ where `main` currently stands against `docs/methodology.md`, and to report
 that clearly — not to make analytical decisions or write new analysis code
 to close gaps. That split exists on purpose: this project's hard rule is
 that AI assistance must not substitute for the student's own judgment, and
-`docs/ncisc_rules.md` (whether AI may do analysis work at all, beyond
+`docs/competition_rules.md` (whether AI may do analysis work at all, beyond
 drafting/mechanical tasks) may not exist or may not yet permit it — check
 `docs/FILE_MANIFEST.md`'s open items for its current status before you
 decide what you're allowed to do beyond reporting.
@@ -41,6 +41,13 @@ and append your own claim before you start.
    columns are populated, whether a file that's supposed to hold v1.1 data
    actually does (there's precedent for this mismatch in this repo already,
    see `docs/FILE_MANIFEST.md`'s note on `assay_eligibility_v1.csv`).
+5a. **Before reporting a file as missing, check beyond the current working
+   tree.** Three people and several branches have touched this repo —
+   `git log --all --diff-filter=A -- <path>` and `git branch -a --contains
+   <commit>` find a file that was added somewhere and never merged, or that
+   exists uncommitted on someone's machine (ask, don't assume). Only report
+   a file as genuinely missing after checking git history across all
+   branches, not just `main`.
 6. Cross-check `docs/FILE_MANIFEST.md`'s own "Known open items" list against
    current reality — some may have been resolved since it was last updated,
    others may have grown.

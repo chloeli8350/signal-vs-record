@@ -92,18 +92,39 @@ All four files are evidence for the review and none is superseded:
 
 ## Unresolved branch
 
-`backup-untracked` (pushed 2026-11-24, not merged into `main`) holds
-`results/tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
-`tier1_clean_rule_flagged.csv`, and `tier1_rule_flagged.csv`, none of which
-are in `main` or referenced by any committed script. **Decision
-(2026-11-26, Chloe):** reviewing these four files and merging whatever is a
-real review step is assigned to the agent workflow, not done ad hoc here —
-do not merge the branch wholesale (it predates scripts 12-15 and the
+`backup-untracked` (commit `edc764a`, pushed 2026-11-24, not merged into
+`main`) holds, per `git show --stat edc764a`:
+
+- `results/tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
+  `tier1_clean_rule_flagged.csv`, `tier1_rule_flagged.csv` — not in `main`,
+  not referenced by any committed script. Real review content or scratch
+  output, unconfirmed.
+- `results/compat_assay_class_inventory.csv`, `compat_ctd_vocab_counts.csv`,
+  `compat_overlap_counts.csv` — the outputs `scripts/11a_compat_inventory.py`
+  and `11b_compat_counts.py` are supposed to produce, which don't exist on
+  `main`. Not blocking (the compatibility review that produced the tagged
+  `compat_v1` worked from a human read of this inventory, not these files
+  directly), but worth pulling in if they're still accurate against current
+  inputs.
+- `results/compat_evidence_sheet.md`, `compat_original_docs.md`, and three
+  scripts (`11c_evidence_sheet_v3.py`, `11d_original_docs.py`,
+  `03_cytotox_classify.py`) with no equivalent reference on `main` — likely
+  superseded drafts, unconfirmed.
+- `results/crosswalk_dtxsid_validation.csv` and `ctd_rescue_review.csv` —
+  **already superseded**, don't need pulling: the versions on `main` are
+  identical (`crosswalk_dtxsid_validation.csv`) or a completed, later
+  version with reviewer decisions and rationale filled in
+  (`ctd_rescue_review.csv`, confirmed by diff 2026-11-26) of what this
+  branch holds.
+
+**Decision (2026-11-26, Chloe):** reviewing the first three groups above and
+merging whatever is real is assigned to the agent workflow, not done ad hoc
+here — do not merge the branch wholesale (it predates scripts 12-15 and the
 step13/14 results, so a full merge would roll back newer committed work).
 
 ## Known open items
 
-- `docs/ncisc_rules.md` is not in the repository. The competition's
+- `docs/competition_rules.md` is not in the repository. The competition's
   AI-assistance rules have not been recorded or checked against the
   disclosed AI review. Assigned to the `rules-checker` subagent.
 - `results/assay_review_agreement.csv` reports 45 endpoints moved out of
@@ -116,18 +137,13 @@ step13/14 results, so a full merge would roll back newer committed work).
 - Two DRAFT amendments (Tier 2 definition, oil rule), dated 2026-11-23, are
   still awaiting the student's approval.
 - The `backup-untracked` branch disposition (see above).
-- **`pipeline-audit` finding (2026-11-26):** `scripts/11a_compat_inventory.py`
-  and `11b_compat_counts.py` target `results/compat_assay_class_inventory.csv`,
-  `results/compat_ctd_vocab_counts.csv`, and `results/compat_overlap_counts.csv`
-  (per their own source), but none of the three exist in `results/` or
-  anywhere in git history. They don't block anything already run — the
-  compatibility review that produced `compat_agreement.csv` and the tagged
-  `compat_v1` used a human read of this inventory, and steps 12 onward read
-  `toxcast_endpoint_states_v1.csv` and the crosswalks directly, not these
-  outputs — but either the scripts were run only locally and never
-  committed, or never run at all. Confirm which with Chloe/Vivek before
-  deciding whether to just re-run them (they're deterministic given current
-  inputs) or treat them as dead code.
+- **`pipeline-audit` finding (2026-11-26, corrected same day):** the three
+  `compat_*` inventory files `11a`/`11b` are supposed to produce aren't on
+  `main` — but they do exist, on the `backup-untracked` branch (see above);
+  they were never missing, just never merged. First audit pass reported
+  "not in git history anywhere" before checking other branches, which was
+  wrong — `pipeline-audit` now checks `git log --all` before reporting
+  anything as missing, not just the working tree.
 - **`pipeline-audit` finding (2026-11-26):** `scripts/16_sensitivity_flagged.py`
   (commit `2a74e30`, authored `chloeli8350`) was added, by its own docstring,
   "after step 13/14 results were generated." There is no corresponding entry
