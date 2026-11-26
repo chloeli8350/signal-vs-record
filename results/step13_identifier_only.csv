@@ -1,0 +1,5 @@
+scope,strict_active,observations,ctd_same_relationship,identifier_only,no_ctd_record_for_pair
+primary,False,350,0,7,343
+primary,True,104,6,10,88
+primary_related,False,5893,59,74,5760
+primary_related,True,222,17,14,191

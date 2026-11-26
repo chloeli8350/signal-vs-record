@@ -1,0 +1,19 @@
+scope,family,n,chemicals,active_y1,active_y0,notactive_y1,notactive_y0,risk_y_given_active,risk_y_given_notactive,risk_diff,fisher_p,bh_adjusted_p,significant_bh_5pct
+primary,CCTE_GLTED | binding reporter,15,12,0,14,0,1,0.0,0.0,0.0,1.0,1.0,False
+primary,CCTE_GLTED | enzyme reporter,11,9,3,4,0,4,0.4286,0.0,0.4286,0.23636,0.70908,False
+primary,ERF | binding reporter,21,1,0,21,0,0,0.0,,,1.0,1.0,False
+primary,ERF | enzyme reporter,36,1,3,28,0,5,0.0968,0.0,0.0968,1.0,1.0,False
+primary,HCAN | enzyme reporter,6,6,0,1,0,5,0.0,0.0,0.0,1.0,1.0,False
+primary,NVS | enzyme reporter,365,113,0,30,0,335,0.0,0.0,0.0,1.0,1.0,False
+primary_related,ATG | inducible reporter,3276,384,4,19,32,3221,0.1739,0.0098,0.1641,9e-05,0.00162,True
+primary_related,CCTE_DEISENROTH | ratiometric,9,9,0,3,0,6,0.0,0.0,0.0,1.0,1.0,False
+primary_related,CCTE_GLTED | binding reporter,15,12,0,14,0,1,0.0,0.0,0.0,1.0,1.0,False
+primary_related,CCTE_GLTED | enzyme reporter,11,9,3,4,0,4,0.4286,0.0,0.4286,0.23636,0.70908,False
+primary_related,ERF | binding reporter,37,1,0,36,0,1,0.0,0.0,0.0,1.0,1.0,False
+primary_related,ERF | enzyme reporter,35,2,2,26,0,7,0.0714,0.0,0.0714,1.0,1.0,False
+primary_related,ERF | inducible reporter,3,3,0,0,0,3,,0.0,,1.0,1.0,False
+primary_related,HCAN | enzyme reporter,6,6,0,1,0,5,0.0,0.0,0.0,1.0,1.0,False
+primary_related,NVS | binding reporter,286,154,4,25,15,242,0.1379,0.0584,0.0796,0.11248,0.50616,False
+primary_related,NVS | enzyme reporter,333,113,0,16,0,317,0.0,0.0,0.0,1.0,1.0,False
+primary_related,TOX21 | biochemical reporter,518,518,1,5,7,505,0.1667,0.0137,0.153,0.08958,0.50616,False
+primary_related,TOX21 | inducible reporter,1499,476,2,37,4,1456,0.0513,0.0027,0.0485,0.00926,0.08334,False

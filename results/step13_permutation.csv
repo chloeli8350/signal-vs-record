@@ -1,0 +1,5 @@
+scope,shuffle_within,n,informative_strata,rd_obs,null_mean,p_one_sided,p_two_sided,permutations
+primary,chemical (Amendment A),454,3,0.0577,0.04625,0.25897,0.25897,10000
+primary,chemical x relationship (companion),454,2,0.0577,0.04416,0.21028,0.21028,10000
+primary_related,chemical (Amendment A),6115,47,0.0666,0.05249,0.13989,0.13989,10000
+primary_related,chemical x relationship (companion),6115,52,0.0666,0.04976,0.07449,0.07449,10000
