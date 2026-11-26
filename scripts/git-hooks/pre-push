@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Local pre-push safety check. Install with:
+#   cp scripts/git-hooks/pre-push .git/hooks/pre-push && chmod +x .git/hooks/pre-push
+# See scripts/git-hooks/README.md for what this can and can't do.
+set -euo pipefail
+
+remote="$1"
+url="$2"
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "0000000000000000000000000000000000000000" ] && continue
+
+  # Block force-pushes: refuse if the remote tip is not an ancestor of what
+  # we're about to push, UNLESS the remote ref doesn't exist yet (new branch).
+  if [ "$remote_sha" != "0000000000000000000000000000000000000000" ]; then
+    if ! git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null; then
+      echo ""
+      echo "pre-push: refusing. $remote_ref on $remote has moved since you last" >&2
+      echo "fetched, or this would not be a fast-forward (i.e. it looks like a" >&2
+      echo "force-push). Run 'git fetch --all --prune' and reconcile first." >&2
+      echo "This project never force-pushes to shared branches." >&2
+      exit 1
+    fi
+  fi
+done
+
+echo "pre-push: fast-forward check passed for $remote ($url)."

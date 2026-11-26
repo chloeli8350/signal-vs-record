@@ -21,9 +21,16 @@ Last updated: 2026-11-24.
 | 3 | Cytotoxicity classification | `data/processed/toxcast_endpoint_states_cytotox_v1.csv` | `scripts/07_cytotox_classify.py` |
 | 4 | CTD load | `results/funnel_ctd.csv`, `data/processed/ctd_pubmed_counts_v1.parquet` | `scripts/08_load_ctd.py` |
 | 4 | DSSTox-CTD chemical crosswalk | `data/processed/dsstox_ctd_chem_crosswalk.csv`, `results/ctd_crosswalk_review.csv`, `results/funnel_ctd_link.csv` | `scripts/09_chemical_crosswalk.py` |
-| 5 | Compatibility decisions | `results/compat_agreement.csv` | finalized compatibility review |
-| 5 | Pair-level dataset | `data/processed/pair_table_v1.csv` | `scripts/12_build_pair_table.py` |
-| 5 | Pair-table counts | `results/pair_table_counts.csv` | `scripts/12_build_pair_table.py` |
+| 4 | CTD rescue, DTXSID validation (Amendments D/E) | `data/processed/dsstox_ctd_chem_crosswalk_v2.csv`, `results/crosswalk_dtxsid_validation.csv`, `results/ctd_rescue_review.csv`, `results/funnel_ctd_link_v2.csv` | `scripts/10_ctd_rescue.py` |
+| 5 | Identity audit v2 (post-rescue population) | `results/identity_audit_v2_final.csv` | manual, CTD page checks |
+| 5 | Compatibility inventory and counts | `results/compat_assay_class_inventory.csv`, `results/compat_ctd_vocab_counts.csv`, `results/compat_overlap_counts.csv` | `scripts/11a_compat_inventory.py`, `11b_compat_counts.py` |
+| 5 | Compatibility decisions (final, all 19 classes) | `results/compat_agreement.csv` | finalized two-reviewer compatibility review |
+| 5 | Pair-level dataset (superseded unit, kept for Amendment F/G provenance) | `data/processed/pair_table_v1.csv`, `results/pair_table_counts.csv` | `scripts/12_build_pair_table.py` |
+| 5 | Observation table (current primary unit, per Amendment H) | `data/processed/obs_table_v1.csv`, `results/obs_table_counts.csv` | `scripts/12b_build_obs_table.py` |
+| 5 | Association-blind feasibility assessment (Amendment I) | `results/feasibility_v1.csv` | `scripts/12c_feasibility.py` |
+| 6 | Descriptive analysis (Amendment J spec) | `results/step13_2x2.csv`, `step13_family_tests.csv`, `step13_identifier_only.csv`, `step13_permutation.csv`, `step13_pubmed_strata.csv` | `scripts/13_descriptive_analysis.py` |
+| 6 | Exploratory model, Primary+Related level (Amendment K spec) | `results/step14_models.csv`, `step14_diagnostics.csv` | `scripts/14_exploratory_model.R` |
+| 6 | Figures | PDF figures referenced in the Methods/Results draft | `scripts/15_figures.py` |
 
 ## Frozen points (git tags)
 
@@ -34,10 +41,29 @@ Last updated: 2026-11-24.
 | `assay_elig_v1.1` | eligibility after the ATAD5 correction (Tier 1 Category A = 292 endpoints, 198 genes) |
 | `cytotox_v1` | cytotoxicity handling |
 | `chem_link_v1` | DSSTox-CTD chemical crosswalk and the analysis-plan freeze, part 1 |
+| `crosswalk_v1` | the chemical crosswalk as used for the first-pass population |
+| `chem_link_v2` | the DTXSID-validated, rescue-augmented crosswalk (Amendments D/E) |
+| `identity_audit_v2`, `pair_table_v1` | identity audit v2 and the (now-superseded) pooled pair table |
+| `analysis_plan_v1`, `compat_v1`, `obs_table_v1` | the compatibility crosswalk and the realigned observation-level analysis plan (Amendment H) |
+| `step13_results_v1`, `step14_results_v1` | the descriptive analysis and exploratory model results |
 
 Note: the file `data/processed/assay_eligibility_v1.csv` currently holds the
 **v1.1** table (ATAD5, aeid 781, is Category C). The v1 table is reachable at
 tag `assay_elig_v1`.
+
+**Tagging integrity note (added 2026-11-26):** three of the tag sets above
+were each created together, on one commit, at the exact same second, rather
+than individually at the time each stage was actually frozen —
+`identity_audit_v2`/`pair_table_v1` (both 2026-11-25 17:09:08),
+`analysis_plan_v1`/`compat_v1`/`obs_table_v1` (all 2026-11-25 22:01:30), and
+`step13_results_v1`/`step14_results_v1` (both 2026-11-25 23:25:54). As such
+they don't independently demonstrate that each stage's rules were frozen
+before the next stage's results were examined — the sequencing is instead
+evidenced by the dated, "what had been viewed" language in
+`docs/decision_log.md`'s own amendment entries (F through K), which is
+actually the stronger record. **Decision (2026-11-26, Chloe):** leave these
+existing tags as they are; every freeze point from here forward is tagged
+individually, at the moment it's frozen. See `CLAUDE.md`.
 
 ## Superseded files, kept for provenance
 
@@ -51,6 +77,7 @@ tag `assay_elig_v1`.
 | `data/processed/chemicals_tiered_all.csv` | tiered file before cleanup | `chemicals_tiered_all_clean.csv` |
 | `data/processed/assay_eligibility_draft.csv` | rule-based draft; still read by `05b_finalize_eligibility.py` | `assay_eligibility_v1.csv` |
 | `data/processed/dsstox_ctd_chem_crosswalk_draft.csv` | pre-review crosswalk | `dsstox_ctd_chem_crosswalk.csv` |
+| `data/processed/pair_table_v1.csv` (as an analytical unit, not as a file) | Amendment F's pooled chemical-gene-pair unit; Amendment H replaced it with the relationship-specific observation in `obs_table_v1.csv` | `data/processed/obs_table_v1.csv` |
 
 ## Assay review trail (Part 2.5)
 
@@ -63,10 +90,29 @@ All four files are evidence for the review and none is superseded:
 - `results/assay_review_final.csv` - merged, with the student's adjudication of the 22 disagreements
 - `results/assay_review_agreement.csv` - agreement statistics
 
+## Unresolved branch
+
+`backup-untracked` (pushed 2026-11-24, not merged into `main`) holds
+`results/tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
+`tier1_clean_rule_flagged.csv`, and `tier1_rule_flagged.csv`, none of which
+are in `main` or referenced by any committed script. **Decision
+(2026-11-26, Chloe):** reviewing these four files and merging whatever is a
+real review step is assigned to the agent workflow, not done ad hoc here —
+do not merge the branch wholesale (it predates scripts 12-15 and the
+step13/14 results, so a full merge would roll back newer committed work).
+
 ## Known open items
 
-- `docs/ncisc_rules.md` is not in the repository. The competition's AI-assistance rules have not been recorded or checked against the disclosed AI review.
-- `results/assay_review_agreement.csv` reports 45 endpoints moved out of Category A; `docs/decision_log.md` reports 44 of 65. One is wrong.
-- `docs/decision_log.md` has unfilled placeholders (`[REASON]`, `[DATE]`, `[HASH]`, `<hash>`, `[CONFIRM yes/no]`) and two corrupted sentences.
-- `docs/data_dictionary.csv`, written by `scripts/01_inspect_source_columns.R`, has never been committed.
-- Part 5 (assay-to-CTD compatibility crosswalk) and the analysis scripts after `09_` have not been written.
+- `docs/ncisc_rules.md` is not in the repository. The competition's
+  AI-assistance rules have not been recorded or checked against the
+  disclosed AI review. Assigned to the `rules-checker` subagent.
+- `results/assay_review_agreement.csv` reports 45 endpoints moved out of
+  Category A; `docs/decision_log.md` reports 44 of 65. One is wrong, not yet
+  reconciled.
+- `docs/decision_log.md` has unfilled placeholders (`[REASON]`, `[DATE]`,
+  `[HASH]`, `<hash>`, `[CONFIRM yes/no]`) and two corrupted sentences.
+- `docs/data_dictionary.csv`, written by `scripts/01_inspect_source_columns.R`,
+  has never been committed.
+- Two DRAFT amendments (Tier 2 definition, oil rule), dated 2026-11-23, are
+  still awaiting the student's approval.
+- The `backup-untracked` branch disposition (see above).
