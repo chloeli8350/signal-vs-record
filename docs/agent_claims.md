@@ -33,3 +33,4 @@ under it rather than assuming the original agent is still active.
 | DONE | 2026-11-26 03:00 | chat session (manual) | CLAUDE.md, docs/methodology.md, docs/FILE_MANIFEST.md, .claude/agents/*, scripts/git-hooks/* | merged to main as `d940311` |
 | DONE | 2026-11-26 15:40 | pipeline-audit (chat session) | read-only audit of main vs docs/methodology.md and docs/decision_log.md | findings added to docs/FILE_MANIFEST.md, pushed as `pipeline-audit-findings` branch |
 | OPEN | 2026-11-26 16:55 | chat session (manual) | docs/decision_log.md (Amendment L), docs/FILE_MANIFEST.md, CLAUDE.md pipeline table, scripts/17_posthoc_extension.py (new) | in progress |
+| OPEN | 2026-11-26 17:20 | chat session (manual) | docs/competition_rules.md (new), CLAUDE.md known-open-items, paper/manuscript.md, paper/methods_results_draft.md | in progress |
