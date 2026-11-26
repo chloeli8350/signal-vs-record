@@ -31,4 +31,4 @@ under it rather than assuming the original agent is still active.
 | Status | Opened (ET) | Agent | Scope | Resolved |
 |---|---|---|---|---|
 | DONE | 2026-11-26 03:00 | chat session (manual) | CLAUDE.md, docs/methodology.md, docs/FILE_MANIFEST.md, .claude/agents/*, scripts/git-hooks/* | merged to main as `d940311` |
-| OPEN | 2026-11-26 15:40 | pipeline-audit (chat session) | read-only audit of main vs docs/methodology.md and docs/decision_log.md | |
+| DONE | 2026-11-26 15:40 | pipeline-audit (chat session) | read-only audit of main vs docs/methodology.md and docs/decision_log.md | findings added to docs/FILE_MANIFEST.md, pushed as `pipeline-audit-findings` branch |

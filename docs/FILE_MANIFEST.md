@@ -116,3 +116,27 @@ step13/14 results, so a full merge would roll back newer committed work).
 - Two DRAFT amendments (Tier 2 definition, oil rule), dated 2026-11-23, are
   still awaiting the student's approval.
 - The `backup-untracked` branch disposition (see above).
+- **`pipeline-audit` finding (2026-11-26):** `scripts/11a_compat_inventory.py`
+  and `11b_compat_counts.py` target `results/compat_assay_class_inventory.csv`,
+  `results/compat_ctd_vocab_counts.csv`, and `results/compat_overlap_counts.csv`
+  (per their own source), but none of the three exist in `results/` or
+  anywhere in git history. They don't block anything already run — the
+  compatibility review that produced `compat_agreement.csv` and the tagged
+  `compat_v1` used a human read of this inventory, and steps 12 onward read
+  `toxcast_endpoint_states_v1.csv` and the crosswalks directly, not these
+  outputs — but either the scripts were run only locally and never
+  committed, or never run at all. Confirm which with Chloe/Vivek before
+  deciding whether to just re-run them (they're deterministic given current
+  inputs) or treat them as dead code.
+- **`pipeline-audit` finding (2026-11-26):** `scripts/16_sensitivity_flagged.py`
+  (commit `2a74e30`, authored `chloeli8350`) was added, by its own docstring,
+  "after step 13/14 results were generated." There is no corresponding entry
+  in `docs/decision_log.md` — every other post-freeze addition in this
+  project (Amendments A-K) has a dated entry stating explicitly what had and
+  had not been viewed when it was written, and this one doesn't. This is
+  exactly the situation `docs/methodology.md`'s pre-registration rule and
+  `CLAUDE.md`'s "write a dated amendment... before continuing" rule exist
+  for. This isn't something to silently fix (deciding whether the exclusion
+  rule is sound, and whether it was influenced by already-seen results, is
+  the kind of judgment call that belongs to the student) — flagging it here
+  so it doesn't go unnoticed before the Dec 1 deadline.
