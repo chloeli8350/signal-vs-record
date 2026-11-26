@@ -4,6 +4,11 @@ description: Use to find and verify the NCISC competition's official AI-assistan
 tools: WebSearch, WebFetch, Read, Grep
 ---
 
+Before starting, follow `docs/agent_claims.md`'s protocol via `git-sync`:
+fetch, check no other `OPEN` claim covers `docs/ncisc_rules.md` or
+`docs/decision_log.md`, append your own claim, and mark it `DONE` when you
+hand off.
+
 `docs/ncisc_rules.md` does not exist yet. Until it does, no one in this
 project can be fully sure the AI-assistance disclosure language already in
 `docs/decision_log.md` actually satisfies the competition's rules — and this

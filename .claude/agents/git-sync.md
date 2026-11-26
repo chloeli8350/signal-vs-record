@@ -20,6 +20,15 @@ divergence visible before it causes damage, not to resolve it for anyone.
    to proceed. Do not merge, rebase, or force-push to resolve it yourself.
 4. Only proceed with a commit/push once the working branch is confirmed
    fast-forwardable, or the human has told you how to reconcile it.
+5. **Check `docs/agent_claims.md`** (re-read it fresh after the fetch above,
+   not from earlier in the conversation) for any `OPEN` row whose scope
+   overlaps the files you or the agent you're supporting is about to change.
+   If one exists and it isn't yours, stop and report it — two agents (in
+   this session or another one running concurrently) editing the same
+   pipeline stage at once is exactly the kind of conflict this file exists
+   to prevent. If you're clearing the way for another subagent's work (not
+   doing git/file-only work yourself), make sure *that* agent appends its
+   own claim before it starts — don't append one on its behalf.
 
 ## After any push
 
@@ -29,6 +38,11 @@ divergence visible before it causes damage, not to resolve it for anyone.
    read `0 0`.
 3. If it doesn't — someone pushed again in the gap, or the push was
    rejected — report that plainly rather than retrying blindly.
+4. If the work you supported was tracked in `docs/agent_claims.md`, update
+   that row to `DONE` (with the commit it landed as) or `ABANDONED` (with
+   why), and push that update too — a claim left `OPEN` after the work is
+   finished blocks nobody technically, but it will mislead the next agent
+   that checks it.
 
 ## Hard limits
 
