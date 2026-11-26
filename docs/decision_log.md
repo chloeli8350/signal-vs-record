@@ -207,3 +207,58 @@ Active flag = A > 0 (strict primary; lenient and unfiltered as sensitivity) amon
 **2026-11-25 - Amendment K: specification of the step 14 exploratory model (written before it was run)**
 
 Implements Amendment I item 2. Data: Primary+Related observations with at least one evaluable endpoint (obs_table_v1.csv, scope primary_related). The strict level is not modelled (Amendment I). Outcome y = CTD record of the same relationship. Predictors: within-chemical activity (A minus the chemical's mean A) and between-chemical activity (chemical mean A), log(1 + endpoint count), relationship category; random intercepts for chemical and gene. Family count is not used (median 1). Reported effect: odds ratio per 0.10 increase in within-chemical activity with Wald 95% CI. Model A: as above. Model B: adds standardized log(1 + unique CTD PubMed IDs per chemical). Model C: adds standardized log(1 + curated human genes per chemical) (Amendment C: with and without gene-count adjustment). Model D: binary active flag (A > 0) instead of the decomposition, with log endpoint count, relationship and literature volume. Each model is also fitted as a logistic regression with chemical-clustered standard errors, reported alongside, and used as the reported estimate if the mixed model fails or is singular. Diagnostics reported: convergence messages, singular fit, variance components, largest coefficient and standard error (separation). All results are exploratory; no confirmatory claim. Model forms will not be changed after results are seen; any addition will be logged as a new amendment.
+
+## 2026-11-26 - Amendment L: post-hoc exploratory extension (hurdle model + evidence-gap priority table)
+
+**Written after step 13, step 14 and step 16 results had already been viewed.** This is not a
+blind pre-specification like Amendments F-K; it is disclosed here as a secondary,
+hypothesis-generating extension motivated by an already-seen finding, not a confirmatory
+analysis. The paper must describe it as post-hoc.
+
+Motivation: in Amendment K's step 14 models, literature volume (log unique CTD PubMed IDs) has
+a far larger association with CTD representation than ToxCast activity, and the between-chemical
+activity odds ratio drops from 1.87 to 1.39 once literature volume is added (results/step14_models.csv).
+This suggests "no CTD record" may conflate two different things: a chemical-gene pair that has
+never been studied in the curated literature, and one that has been studied but did not yield a
+matching record. The extension below separates these.
+
+**Part 1 - two-part ("studied" / "confirmed given studied") model.**
+- New outcome `y_studied`: 1 if CTD contains *any* curated human interaction record for the
+  chemical-gene pair, of any relationship type (compatible match or identifier-only), else 0.
+- New outcome `y_confirmed`: among observations with `y_studied = 1` only, 1 if the existing
+  Amendment H outcome `y` (relationship-matched record) is 1, else 0.
+- Step 1 model: `y_studied ~ within-chemical activity + between-chemical activity + log(1 + endpoint
+  count) + relationship + literature volume`, chemical and gene random intercepts, clustered-SE
+  logistic fallback - same form as Amendment K Model B.
+- Step 2 model: identical predictor set, fit on the `y_studied = 1` subset only, outcome
+  `y_confirmed`.
+- Scope: Primary+Related level only (same reasoning as Amendment I: strict level has too few
+  informative chemicals/genes for any model). Reported as exploratory, no confirmatory claim.
+- Diagnostics (convergence, singular fit, variance components, separation) reported exactly as
+  in Amendment K.
+- Model/covariate forms will not change after results are seen; any addition is a new amendment.
+
+**Part 2 - evidence-gap priority table.**
+- Descriptive only, not a model and not an inferential claim.
+- Population: observations with `A > 0` (ToxCast-active, strict definition) and `y_studied = 0`
+  (no CTD record of any kind for the pair) - i.e., chemicals/genes with an experimental signal
+  and zero curated literature footprint.
+- Sort order (fixed before the table is built): (1) activity A descending, (2) evaluable endpoint
+  count descending, (3) literature volume ascending (chemicals with fewer total CTD PubMed IDs
+  sort first, as the least-studied).
+- Reported separately for the strict and Primary+Related scopes, full qualifying list in the
+  supplementary table, top 25 of each in the paper body.
+- Purpose is to give Vivek's discussion a concrete, citable list of specific chemical-gene pairs
+  worth flagging for future literature curation - not to rank or score anything inferentially.
+
+Implementing script: `scripts/17_posthoc_extension.py`, reading `data/processed/obs_table_v1.csv`
+and the pair-level literature-volume fields already computed for step 14. Outputs:
+`results/step17_hurdle_model.csv`, `results/step17_hurdle_diagnostics.csv`,
+`results/step17_evidence_gap_priority.csv`. To be drafted by `pipeline-builder` and checked
+independently by `analysis-reviewer` before either the script or its outputs are committed to
+`main`, per the existing writer/reviewer split in `CLAUDE.md`. **Not yet reviewed or approved by
+Vivek or Chloe** - this amendment records the spec Claude drafted at Chloe's direction; it is a
+proposal awaiting their sign-off, not a decision already made. [DISCLOSE in paper, once approved:
+this extension was proposed after the step 13/14 results were known, with the amendment text and
+implementing code drafted by AI (Claude) at Chloe's direction; state here whatever Vivek's and
+Chloe's actual review of it turns out to be, not what is written above.]
