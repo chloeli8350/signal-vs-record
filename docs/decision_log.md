@@ -262,3 +262,29 @@ proposal awaiting their sign-off, not a decision already made. [DISCLOSE in pape
 this extension was proposed after the step 13/14 results were known, with the amendment text and
 implementing code drafted by AI (Claude) at Chloe's direction; state here whatever Vivek's and
 Chloe's actual review of it turns out to be, not what is written above.]
+
+## 2026-11-26 - Amendment L, two reviewer-flagged points decided by Chloe
+
+`analysis-reviewer`'s independent check of the `scripts/17_posthoc_extension.py` draft (confirming
+Amendment L's `y_studied` derivation is correct, and the R/lme4 delegation is numerically faithful
+to step 14) raised two points not settled by Amendment L's original text. Chloe decided both;
+Vivek has not yet reviewed either the amendment or the script, and Amendment L is still not
+approved as a whole.
+
+1. Standardization of `lit` (literature volume) and `logN` (log endpoint count) in the Step 2
+   ("confirmed, given studied") model: Step 2 will reuse Step 1's scale (mean/SD computed on the
+   full Primary+Related modeling data), not recompute its own scale on the smaller Step 2 subset,
+   so that Step 1 and Step 2 odds ratios for the same predictor are on the same units and
+   comparable - consistent with how A_within/A_chem_mean are already carried through unchanged
+   from the full-scope computation.
+2. An Amendment-I-style feasibility check (informative chemical/gene counts, mirroring
+   `results/feasibility_v1.csv`'s columns) will be added for the Step 2 (`y_studied==1`) subset
+   and reported before any Step 2 odds ratio is treated as reportable, given the reviewer's
+   finding that the already-frozen step 14 model shows separation-like symptoms (gene variance
+   58-75) at roughly 37x Step 2's expected sample size, and the script as drafted had no
+   equivalent upfront check.
+
+Still outstanding before Amendment L is approved: Vivek's review of the amendment and the script;
+the `rank_within_scope`/`top25` single-file encoding of the evidence-gap table (reviewer item 4,
+not yet decided); final confirmation of the `y_studied` derivation and R-subprocess approach
+(reviewer verified both correct, but Amendment L still records them as pending explicit sign-off).
