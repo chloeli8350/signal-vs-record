@@ -59,7 +59,7 @@ All four files are evidence for the review and none is superseded:
 - `results/assay_review_sheet.csv` - the 65-endpoint sample (seed 20261123)
 - `results/assay_review_student_original.csv` - the student's first independent calls, as committed in `fd9eea1`
 - `results/assay_review_chloe.csv` - Chloe's independent calls
-- `results/assay_review_reviewer2_AI.csv` - the AI reviewer's independent calls (disclosed)
+- `results/assay_review_reviewer2.csv` - Vivek's calls to check Chloe's
 - `results/assay_review_final.csv` - merged, with the student's adjudication of the 22 disagreements
 - `results/assay_review_agreement.csv` - agreement statistics
 
