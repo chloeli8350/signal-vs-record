@@ -1,0 +1,11 @@
+item,counts,mismatches
+endpoint-state rows (frozen / rebuilt),133662 / 133662,0
+activity_state,,0
+cytotox_class,,0
+observation rows (frozen / rebuilt),12151 / 12151,0
+y,,0
+identifier_only,,0
+n_endpoints,,0
+n_human_genes,,0
+A_strict,,0
+N_strict,,0
