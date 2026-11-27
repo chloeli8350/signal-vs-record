@@ -57,19 +57,19 @@ t4 = pd.DataFrame(rows4)
 
 txt = f'''# Tables
 
-**Table 1. Chemical identity and ToxCast funnel.** From `results/funnel.csv`. The 221 "excluded" at the tier split are Tier 2 (kept for sensitivity analysis), and the 23 regulatory-flagged chemicals are kept in the primary analysis (Amendment M). The final analysis population (523 chemicals) is described in section 3.1.
+**Table 1. Chemical identity and ToxCast funnel.** The 221 "excluded" at the tier split are Tier 2 (kept for sensitivity analysis), and the 23 regulatory-flagged chemicals are kept in the primary analysis. The final analysis population (523 chemicals) is described in section 3.1.
 
 {md(t1)}
 
-**Table 2. Agreement between ToxCast activity and a compatible CTD record.** From `results/step13_2x2.csv`. Cells show observations with a compatible CTD record over all observations in the group; confidence intervals are chemical-clustered bootstrap intervals.
+**Table 2. Agreement between ToxCast activity and a compatible CTD record.** Cells show observations with a compatible CTD record over all observations in the group; confidence intervals are chemical-clustered bootstrap intervals.
 
 {md(t2)}
 
-**Table 3. Exploratory models of CTD representation (Primary + Related level).** From `results/step14_models.csv`. Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. Estimates are unstable; see Limitations.
+**Table 3. Exploratory models of CTD representation (Primary + Related level).** Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. Estimates are unstable; see Limitations.
 
 {md(t3)}
 
-**Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** From `results/step26_models.csv`. Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.\n\n{md(t4)}
+**Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.\n\n{md(t4)}
 '''
 p = root/'paper'/'manuscript.md'; s = p.read_text()
 a, b = '<!-- TABLES:START -->', '<!-- TABLES:END -->'
