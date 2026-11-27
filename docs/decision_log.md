@@ -334,7 +334,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 ## 2026-11-27 - Steps 21A-21D completed; synthesis (Amendment N)
 
-- Loop check (`scripts/21_agent_loop_check.py`) passed after each agent: no repeated questions, no scope violations, no cross-reading, all deliverables present, no contradictory directions (all four directions are 0). 23 exploratory tests in total (2, 6, 12, 9 -- 21A, 21B, 21C, 21D); none significant.
+- Loop check (`scripts/21_agent_loop_check.py`) passed after each agent: no repeated questions, no scope violations, no cross-reading, all deliverables present, no contradictory directions (all four directions are 0). 29 exploratory tests in total (2, 6, 12, 9 -- 21A, 21B, 21C, 21D); none significant.
 - Deviations reported by the agents: 21D's first global test across all classes was degenerate (classes with 0-2 active observations), so it was restricted to classes with at least 5 active observations from at least 3 chemicals (p = 0.53); that first run is not counted in `n_tests_run`. 21B's chemical + gene mixed model was not estimable (variances in the thousands) and was flagged, not used.
 - Synthesis written as manuscript section 4.5: ToxCast activity, potency, burst-flag status and use class add no detectable information about CTD representation beyond literature volume. This is an interpretation of null, low-power results. The one tension, Amendment L step 2 (OR 1.64 given studied), is stated in the text and not resolved.
 - Not done: the `step17`-`step21` git tags could not be pushed (server returned 403 on tag pushes from this environment); they exist only locally. Push them with `git push origin --tags` from a machine where it works.
