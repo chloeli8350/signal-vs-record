@@ -376,3 +376,6 @@ step 13/14 results were known, with the amendment text and implementing code dra
 ## 2026-11-27 - Paper build (no analysis changes)
 - Added figure captions (Figures 1-3, from `figures/`), tier-definition limitations, and `paper/build_pdf.py`, which builds `paper/manuscript.pdf` (abstract + manuscript + formatted references from `references.bib`). The manuscript has no data tables; none were added. Captions drafted by Claude from the figures; authors to check them.
 - The reference list is the five entries in `references.bib` (in-text citations are still prose, e.g. "Filer et al. (2017)"). The CTD "update 2027" entry (published 2026) could not be verified from this environment; authors should check it. No literature search has been done for the novelty claim.
+
+## 2026-11-27 - Manuscript tables (no analysis changes)
+- Added `scripts/22_paper_tables.py`, which writes Tables 1-3 into `paper/manuscript.md` from `results/funnel.csv`, `step13_2x2.csv` and `step14_models.csv` (no new analysis; numbers match the Results text). Drafted by Claude; authors to check.

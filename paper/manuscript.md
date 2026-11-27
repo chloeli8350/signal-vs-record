@@ -192,6 +192,53 @@ Taken together, these support one reading: the visible overlap between ToxCast a
 
 ---
 
+<!-- TABLES:START -->
+# Tables
+
+**Table 1. Chemical identity and ToxCast funnel.** From `results/funnel.csv`. The 221 "excluded" at the tier split are Tier 2 (kept for sensitivity analysis), and the 23 regulatory-flagged chemicals are kept in the primary analysis (Amendment M). The final analysis population (523 chemicals) is described in section 3.1.
+
+| Stage | In | Retained | Excluded |
+|---|---|---|---|
+| FDA source records carrying a CAS number | 3,885 | 3,885 | 0 |
+| Collapse to unique CAS numbers | 3,885 | 3,495 | 390 |
+| Match to a single DSSTox record (exact CAS, or exact after CAS-format normalization) | 3,495 | 3,441 | 54 |
+| Exclude unresolved / source-qualifier identities | 3,441 | 3,373 | 68 |
+| Exclude complex materials (UVCBs: oils, extracts, gums, polymers, proteins, etc.) | 3,373 | 2,941 | 432 |
+| Split defined, matched chemicals into identity tiers | 2,941 | 2,720 | 221 |
+| FDA regulatory status flag (PROHIBITED / NLFG / DELISTED) | 2,720 | 2,697 | 23 |
+| Tier 1 chemicals with ToxCast invitrodb v4.3 hit-call data (mc5-6, Aug 2024) | 2,720 | 831 | 1,889 |
+| Tier 1 chemicals passing assay-eligibility filter (A/B/C classes) | 831 | 786 | 45 |
+
+**Table 2. Agreement between ToxCast activity and a compatible CTD record.** From `results/step13_2x2.csv`. Cells show observations with a compatible CTD record over all observations in the group; confidence intervals are chemical-clustered bootstrap intervals.
+
+| Level | Activity definition | Obs. | CTD record, active | CTD record, not active | Risk difference | Bootstrap 95% CI | Cohen kappa |
+|---|---|---|---|---|---|---|---|
+| Strict (Primary classes) | strict | 454 | 6 / 104 | 0 / 350 | 0.058 | 0.000 to 0.127 | 0.09 |
+| Strict (Primary classes) | lenient | 533 | 7 / 183 | 0 / 350 | 0.038 | 0.007 to 0.068 | 0.05 |
+| Strict (Primary classes) | unfiltered | 605 | 9 / 255 | 0 / 350 | 0.035 | 0.004 to 0.071 | 0.04 |
+| Primary + Related (exploratory) | strict | 6,115 | 17 / 222 | 59 / 5,893 | 0.067 | 0.033 to 0.115 | 0.1 |
+| Primary + Related (exploratory) | lenient | 6,867 | 33 / 1001 | 59 / 5,866 | 0.023 | 0.010 to 0.036 | 0.04 |
+| Primary + Related (exploratory) | unfiltered | 7,213 | 50 / 1360 | 58 / 5,853 | 0.027 | 0.013 to 0.042 | 0.04 |
+
+**Table 3. Exploratory models of CTD representation (Primary + Related level).** From `results/step14_models.csv`. Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. Estimates are unstable; see Limitations.
+
+| Model | Term | Mixed model OR (95% CI) | Logistic, clustered SE OR (95% CI) |
+|---|---|---|---|
+| A main | Within-chemical activity (per 0.10) | 1.10 (0.97-1.23) | 1.04 (0.91-1.18) |
+| A main | Between-chemical activity (per 0.10) | 1.87 (1.48-2.37) | 1.32 (1.20-1.45) |
+| B plus literature | Within-chemical activity (per 0.10) | 1.10 (0.98-1.24) | 1.05 (0.91-1.22) |
+| B plus literature | Between-chemical activity (per 0.10) | 1.39 (1.12-1.74) | 0.96 (0.82-1.11) |
+| B plus literature | Literature volume (per SD) | 3.19 (2.21-4.60) | 2.15 (1.75-2.64) |
+| C plus lit genes | Within-chemical activity (per 0.10) | 1.10 (0.98-1.24) | 1.06 (0.91-1.22) |
+| C plus lit genes | Between-chemical activity (per 0.10) | 1.39 (1.11-1.73) | 0.95 (0.79-1.14) |
+| C plus lit genes | Literature volume (per SD) | 3.78 (1.81-7.90) | 2.38 (1.26-4.47) |
+| D binary active | ToxCast-active (binary) | 3.64 (1.28-10.36) | 1.08 (0.30-3.85) |
+| D binary active | Literature volume (per SD) | 3.52 (2.44-5.08) | 2.02 (1.73-2.36) |
+
+<!-- TABLES:END -->
+
+---
+
 # Figures
 
 ![**Figure 1. Most ToxCast-active chemical-gene observations have no compatible CTD record.** Share of observations with a CTD record for the same relationship (blue), a CTD record for the pair but a different relationship only (orange), or no CTD record for the pair (grey), for ToxCast-active and not-active observations at the strict level (n = 104 and 350) and the Primary + Related level (n = 222 and 5,893).](../figures/fig1_coverage.png){width=100%}
