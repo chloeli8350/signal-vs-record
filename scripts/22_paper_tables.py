@@ -23,7 +23,7 @@ t2 = pd.DataFrame({'Level': d.scope.map(lab), 'Activity definition': d.activity_
                    'CTD record, active': d.active_y1.astype(str) + ' / ' + (d.active_y1 + d.active_y0).astype(str),
                    'CTD record, not active': d.notactive_y1.astype(str) + ' / ' + (d.notactive_y1 + d.notactive_y0).map('{:,}'.format),
                    'Risk difference': d.risk_diff.round(3), 'Bootstrap 95% CI': d.risk_diff_boot_ci,
-                   'Cohen kappa': d.kappa.round(2)})
+                   'Cohen kappa': d.kappa.map('{:.2f}'.format)})
 
 # Table 3: exploratory models (results/step14_models.csv)
 m = pd.read_csv(R/'step14_models.csv')
