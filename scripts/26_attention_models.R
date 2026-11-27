@@ -41,7 +41,7 @@ fit_models <- function(data, specs, set) {
   for (nm in names(specs)) {
     f <- specs[[nm]]; msgs <- character(0)
     fit <- withCallingHandlers(
-      tryCatch(glmer(as.formula(paste(deparse(f), re)), data = data, family = binomial(),
+      tryCatch(glmer(as.formula(paste(paste(deparse(f, width.cutoff = 500L), collapse = " "), re)), data = data, family = binomial(),
                      control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e5))),
                error = function(e) { msgs <<- c(msgs, paste("ERROR:", conditionMessage(e))); NULL }),
       warning = function(w) { msgs <<- c(msgs, conditionMessage(w)); invokeRestart("muffleWarning") })
