@@ -1,5 +1,7 @@
 # Model Discussion (REFERENCE ONLY - not part of the manuscript)
 
+> **SUPERSEDED 2026-11-27.** Written before the independent attention analysis (Amendment O). Its claims that attention explains the overlap are out of date. See `paper/manuscript.md` sections 3.6 and 4.1-4.5 for the current conclusions. Kept for the record.
+
 Written by Claude on 2026-11-27 at the author's request, to show what a tightly argued Discussion can look like. It is not the paper's Discussion. The authors' own Discussion should be written in their own words; do not paste this. Numbers match `paper/manuscript.md` and `results/`.
 
 ---
