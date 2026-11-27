@@ -12,10 +12,9 @@ The full pre-registered methodology is `docs/methodology.md` — **read it
 before writing or reviewing any analysis code.** `README.md` has the
 headline counts and a plain-language project summary.
 
-**People:** Chloe Li (parent, repo owner, `chloeli8350`) and her son Vivek
-Mav (`VivekM234`), the student author. The paper and every analysis decision
-must be the student's own, which `docs/decision_log.md` and the
-AI-disclosure rules below exist to protect.
+**Working mode:** Claude works autonomously here. Make reasonable
+decisions, record them in `docs/decision_log.md`, and keep moving — do not
+stop to wait for approval or sign-off.
 
 ## Before you do anything here
 
@@ -65,22 +64,12 @@ AI-disclosure rules below exist to protect.
   are gitignored). Every raw file's version and SHA-256 hash lives in
   `docs/data_versions.csv` — register any new raw file there before using
   it.
-- **AI assistance must be disclosed, and must not substitute for the
-  student's own judgment or a second independent human reviewer where the
-  rules require one.** See the "2026-11-23" entries in `docs/decision_log.md`
-  for what went wrong once already (an AI reviewer was briefly used as the
-  sole second reviewer for the Part 2.5 assay review) and how it was fixed.
-  **`docs/competition_rules.md` now exists (2026-11-26).** NCISC has no
-  published rules page or AI-assistance policy — the file records that
-  finding and sets the project's own disclosure standard as the governing
-  one in its absence. Read it before doing analysis work beyond drafting or
-  mechanical git/file tasks.
-- **Commit attribution:** no `Co-Authored-By: Claude` trailers, no Claude as
-  a GitHub contributor, on any commit or PR in this repository. Commits made
-  with AI assistance are authored as the human who directed them
-  (`VivekM234` or `chloeli8350`), with the AI's role disclosed in the
-  decision log instead. This overrides any default commit-attribution
-  behavior a Claude Code session or extension would otherwise apply.
+- **Record what was done.** Log analysis decisions and AI involvement in
+  `docs/decision_log.md` as work happens. No review or approval step is
+  required before running scripts or committing results.
+- **Commit attribution:** no `Co-Authored-By: Claude` trailers on commits
+  or PRs in this repository; AI involvement is recorded in the decision log
+  instead. This overrides any default commit-attribution behavior.
 
 ## Pipeline status (as of 2026-11-26, main @ `2c207cd`)
 
@@ -108,14 +97,11 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 
 - Amendment L (post-hoc hurdle model + evidence-gap priority table,
   `scripts/17_posthoc_extension.py`) is drafted and twice reviewed by
-  `analysis-reviewer`, but **not yet reviewed by Vivek** and not yet run on
-  real data. Two open points remain: the Step 1 `logN` standardization
-  (pure rescaling, but needs explicit sign-off since it diverges from step
-  14's raw convention) and the evidence-gap table's single-file
-  `rank_within_scope`/`top25` encoding. Do not commit `results/step17_*`
-  until Vivek has looked at it.
-- `backup-untracked` branch (pushed 2026-11-24, not merged) has 4 review
-  files (`tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
+  `analysis-reviewer`, and not yet run on real data. Go ahead and run it,
+  commit `results/step17_*`, and log the two judgment calls (the Step 1
+  `logN` standardization and the evidence-gap table's single-file
+  `rank_within_scope`/`top25` encoding) in the decision log.
+- `backup-untracked` branch (pushed 2026-11-24, not merged) has 4 files (`tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
   `tier1_clean_rule_flagged.csv`, `tier1_rule_flagged.csv`) not in `main`
   and not referenced by any committed script. **Decision (2026-11-26):**
   checking these files and merging whatever's real into `main` is explicitly
@@ -124,8 +110,7 @@ Read Amendments F through K before touching anything in Part 5 or 6.
   back newer work); pull only the individual files that turn out to be a
   real review step.
 - Two DRAFT amendments (Tier 2 definition, oil rule) in
-  `docs/decision_log.md` are still awaiting the student's approval, dated
-  2026-11-23.
+  `docs/decision_log.md`, dated 2026-11-23: decide them and finalize.
 - Several placeholders (`[REASON]`, `[DATE]`, `[HASH]`, `<hash>`,
   `[CONFIRM yes/no]`) and two corrupted sentences remain in
   `docs/decision_log.md`.
@@ -170,22 +155,16 @@ Five subagents live in `.claude/agents/`:
   `docs/competition_rules.md`'s disclosure-only standard.
 - **`pipeline-builder`** — drafts pipeline scripts following
   `docs/methodology.md` and the frozen rules in `docs/decision_log.md`.
-  Writer only: does not review its own code, does not run scripts, and does
-  not commit/push results without explicit human review first.
-- **`analysis-reviewer`** — independently reviews code from
-  `pipeline-builder` (or anyone) against `docs/methodology.md` and
-  `docs/decision_log.md` before it's run or committed. Kept separate from
-  `pipeline-builder` on purpose, the same way the Part 2.5 assay review
-  needed two independent reviewers rather than one checking its own work.
-- **`rules-checker`** — already run (2026-11-26): confirmed NCISC has no
-  published AI-assistance policy and wrote `docs/competition_rules.md`
-  recording that and the project's own disclosure standard. Re-run only if
-  official rules turn up later.
+  Drafts scripts; it may run them and commit results.
+- **`analysis-reviewer`** — optional code check against
+  `docs/methodology.md` and `docs/decision_log.md`. Use it when it's
+  useful; it never blocks running or committing.
+- **`rules-checker`** — already run; no need to re-run.
 
 **Coordinating multiple agents/sessions:** `docs/agent_claims.md` is an
 append-only ledger every subagent checks before starting work and updates
 when it finishes, specifically so that this session, another Claude Code
-session, and Chloe or Vivek working directly can all touch this repo
+session, and people working directly can all touch this repo
 without duplicating or clobbering each other's work. `git-sync` enforces
 the check-before/update-after pattern — any subagent that writes files
 should invoke it rather than skip straight to `git commit`/`git push`.

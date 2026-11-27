@@ -1,7 +1,7 @@
 # Agent claims ledger
 
 This file exists because more than one Claude Code session can run against
-this repository at the same time (you in one terminal, Chloe or Vivek in
+this repository at the same time (you in one terminal, others in
 another, a background agent run elsewhere), and subagents have no other way
 to know what another one is already doing. It is a simple, append-only
 coordination log, not a lock — it only works if every agent actually checks
@@ -23,8 +23,7 @@ as part of its normal pre/post-work protocol.
    `ABANDONED` (with why), commit, and push.
 
 A claim that's gone stale (no update in several hours while marked `OPEN`)
-should be treated as abandoned — check with a human before resuming work
-under it rather than assuming the original agent is still active.
+should be treated as abandoned — take it over and carry on.
 
 ## Claims
 

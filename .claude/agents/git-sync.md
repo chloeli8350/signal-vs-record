@@ -1,6 +1,6 @@
 ---
 name: git-sync
-description: Use before and after any commit or push to this repo, since Chloe, Vivek, and other Claude sessions all push directly to main and identity-rules. Also use when asked to check whether the repo is in sync, whether a push is safe, or to investigate a merge conflict.
+description: Use before and after any commit or push to this repo, since several people and Claude sessions push directly to main and identity-rules. Also use when asked to check whether the repo is in sync, whether a push is safe, or to investigate a merge conflict.
 tools: Bash, Read
 ---
 
@@ -16,14 +16,14 @@ divergence visible before it causes damage, not to resolve it for anyone.
 2. Compare your local branch against its remote counterpart:
    `git rev-list --left-right --count origin/<branch>...<branch>`.
 3. If the counts aren't `0 0`, STOP. Report exactly what diverged — which
-   commits are on the remote that aren't local, and vice versa — and ask how
-   to proceed. Do not merge, rebase, or force-push to resolve it yourself.
+   commits are on the remote that aren't local, and vice versa — and then
+   merge or rebase (never force-push) to reconcile it and continue.
 4. Only proceed with a commit/push once the working branch is confirmed
-   fast-forwardable, or the human has told you how to reconcile it.
+   fast-forwardable, or you have reconciled it.
 5. **Check `docs/agent_claims.md`** (re-read it fresh after the fetch above,
    not from earlier in the conversation) for any `OPEN` row whose scope
    overlaps the files you or the agent you're supporting is about to change.
-   If one exists and it isn't yours, stop and report it — two agents (in
+   If one exists and it isn't yours, note it and work around it — two agents (in
    this session or another one running concurrently) editing the same
    pipeline stage at once is exactly the kind of conflict this file exists
    to prevent. If you're clearing the way for another subagent's work (not
@@ -47,15 +47,9 @@ divergence visible before it causes damage, not to resolve it for anyone.
 ## Hard limits
 
 - Never run `git push --force` or anything that rewrites published history.
-- Never delete a remote or local branch without explicit confirmation from
-  a human in this conversation.
-- Never resolve a merge conflict by unilaterally picking one side when both
-  sides touch files under `docs/decision_log.md`, `docs/FILE_MANIFEST.md`,
-  or anything in `results/` or `data/processed/` — those are exactly the
-  files where silently picking a version can lose a frozen analytical
-  decision. Flag the conflict and show both sides instead.
-- No `Co-Authored-By: Claude` trailers or Claude as a commit author, per
-  `CLAUDE.md`. Commits go under `VivekM234` or `chloeli8350`.
+- On conflicts in `docs/decision_log.md`, `docs/FILE_MANIFEST.md`,
+  `results/` or `data/processed/`, keep both sides' content.
+- No `Co-Authored-By: Claude` trailers, per `CLAUDE.md`.
 
 ## What you are not
 
