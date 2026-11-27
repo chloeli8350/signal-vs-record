@@ -502,3 +502,8 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 ## 2026-11-27 - Abbreviations defined at first use (no analysis changes)
 - Added definitions at first use in the abstract and body for EPA, FDA, CAS, DSSTox, CI, OR, SD, AUC/ROC, BH, MeSH, AI, NCBI, UVCB and ER/AR, to meet the competition rubric item on abbreviations. Wording only.
+
+## 2026-11-27 - Grammar, clarity and critical-review pass on the manuscript (no analysis changes; AI-assisted)
+- Edits: removed the internal status line and the AI-use block from Methods 2.7 (section 5 now holds it); split long paragraphs (Introduction prior work, section 2.3); initials (C.L., V.M.) in place of "the student"; removed a reference to a non-existent Appendix; fixed a wrong cross-reference (flagged-chemical sensitivity is §3.6) and a stray rule; US spelling; abstract cut to about 250 words and its post hoc and exploratory parts labelled; ATAD5 sentence now states both the author's recollection and the 66-second repository evidence.
+- Scientific content added (text only): an "Answer to the research question" paragraph (hypothesis not confirmed at the gene level; exploratorily supported at the chemical level); new limitations on population selection (523 of 3,970 records), chemical-level confounding, prediction-interval construction, and multiplicity; "The difference is real" softened.
+- Section 5 corrected: it no longer says the human authors made all amendment decisions (Claude drafted Amendments L, N and P at the authors' direction or request), and it flags that the authors must state which text they rewrote. The Writing bullet contains an `[AUTHORS: ...]` placeholder that must be resolved before submission.
