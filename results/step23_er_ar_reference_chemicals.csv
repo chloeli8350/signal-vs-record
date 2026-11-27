@@ -1,0 +1,732 @@
+gene,dtxsid,name,positive,higher,modes_scored,strict_active,strict_eval,unf_active,unf_eval,ctd_match,ctd_other,auc_agonist,auc_antagonist,pathway_active
+ESR1,DTXSID0020107,Aspartame,False,False,3,,,,,,,0.00559,0.0,False
+ESR1,DTXSID0020151,Benzyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID0020155,Benzyl isothiocyanate,False,False,3,,,,,,,,,
+ESR1,DTXSID0020575,Estragole,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID0020654,Geranyl acetate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID0020737,Indole,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID0020868,Dichloromethane,False,False,3,,,,,,,,,
+ESR1,DTXSID0021254,Safrole,False,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID0021383,Trichloroethylene,False,False,3,,,,,,,,,
+ESR1,DTXSID0021597,Heptanal,False,False,2,,,,,,,0.0319,0.0,False
+ESR1,DTXSID0021759,2-Methyl-1-propanol,False,False,1,,,,,,,,,
+ESR1,DTXSID0021888,2-Pentanone,False,False,3,,,,,,,0.00202,0.0065,False
+ESR1,DTXSID0021915,Diethyl decanedioate,True,False,2,,,,,,,,,
+ESR1,DTXSID0021917,n-Hexane,False,False,3,,,,,,,,,
+ESR1,DTXSID0021961,Benzophenone,False,False,1,False,1.0,False,1.0,1.0,0.0,0.04,0.0,False
+ESR1,DTXSID0021969,4-Hydroxy-3-methoxybenzaldehyde,False,False,2,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID0022014,Hydroquinone dimethyl ether,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID0022519,Folic acid,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID0023113,2-Methoxyphenol,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID0023296,Methylene blue,True,False,2,,,,,,,0.00154,0.0591,False
+ESR1,DTXSID0023745,D-Xylose,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID0024395,Acetic anhydride,False,False,3,,,,,,,,,
+ESR1,DTXSID0024399,Acetoin,False,False,3,,,,,,,,,
+ESR1,DTXSID0024553,Azodicarbonamide,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID0025074,"2,4-Dihydroxybenzoic acid",False,False,3,,,,,,,,,
+ESR1,DTXSID0025234,Eosin,True,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.000439,False
+ESR1,DTXSID0025523,Maltol,False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID0026549,Gluconolactone,False,False,3,,,,,,,,,
+ESR1,DTXSID0026838,Isopropyl tetradecanoate,True,False,2,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID0027014,2-Octanol,False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID0027222,Terpinolene,False,False,3,,,,,,,0.00827,0.0,False
+ESR1,DTXSID0029133,4-Hydroxyacetophenone,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID0030162,2-Acetylthiazole,True,False,2,,,,,,,,,
+ESR1,DTXSID0038881,C.I. Acid Orange 7,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID0041517,"4-Hydroxy-2,5-dimethyl-3(2H)furanone",False,False,3,,,,,,,,,
+ESR1,DTXSID0042325,4-Propylanisole,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID0044363,Ethyl decanoate,True,False,2,,,,,,,,,
+ESR1,DTXSID0044448,4-Pentenoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID0046567,4-Tolyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID0047038,4-Ethyl-2-methoxyphenol,True,False,2,,,,,,,,,
+ESR1,DTXSID0047084,2-Acetylpyrrole,False,False,3,,,,,,,,,
+ESR1,DTXSID0047111,Sclareol,True,False,2,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID0047115,Geranic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID0047161,Piperonyl acetone,False,False,3,,,,,,,,,
+ESR1,DTXSID0047581,Pentyl hexanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID0047610,3-Phenylpropanal,False,False,3,,,,,,,,,
+ESR1,DTXSID0047614,Geranyl formate,False,False,3,,,,,,,,,
+ESR1,DTXSID0047618,4-Pentanolide,False,False,3,,,,,,,,,
+ESR1,DTXSID0048189,Lauryl gallate,True,False,2,False,0.0,False,0.0,0.0,0.0,5.27e-05,0.0773,False
+ESR1,DTXSID1020144,Benzoin,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID1020221,4-tert-Butylphenol,True,False,2,False,1.0,False,1.0,1.0,0.0,0.161,0.0,True
+ESR1,DTXSID1020306,Chloroform,False,False,3,,,,,,,,,
+ESR1,DTXSID1020647,Furfural,False,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID1020859,alpha-Methylbenzyl alcohol,False,False,3,,,,,,,,,
+ESR1,DTXSID1021164,Piperazine,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID1021619,3-Methylbutanal,False,False,3,,,,,,,,,
+ESR1,DTXSID1021665,Tetradecanal,True,False,2,,,,,,,,,
+ESR1,DTXSID1021740,1-Butanol,False,False,1,,,,,,,,,
+ESR1,DTXSID1021792,Salicylaldehyde,False,False,3,,,,,,,0.0288,0.0,False
+ESR1,DTXSID1021798,Quinoline,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID1021904,Butylamine,False,False,3,,,,,,,,,
+ESR1,DTXSID1021958,Ethyl salicylate,False,False,1,,,,,,,,,
+ESR1,DTXSID1022001,Ethyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID1023730,L-Tyrosine,False,False,1,,,,,,,,,
+ESR1,DTXSID1024097,2-Butoxyethanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID1024598,Benzyl salicylate,False,False,1,,,,,,,0.013,0.0,False
+ESR1,DTXSID1024835,3-Phenylprop-2-enal,True,False,2,,,,,,,,,
+ESR1,DTXSID1024881,2-Cyclohexen-1-one,False,False,3,,,,,,,,,
+ESR1,DTXSID1026031,Sodium dodecyl sulfate,True,False,2,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID1026033,Sodium ethasulfate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID1029128,Tetrahydrofurfuryl alcohol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID1029170,4-Methylpent-3-en-2-one,False,False,3,,,,,,,0.14,0.000626,True
+ESR1,DTXSID1034769,Nonivamide,False,False,3,,,,,,,,,
+ESR1,DTXSID1040110,Ethyl propionate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID1040112,Ethyl heptanoate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0173,0.0,False
+ESR1,DTXSID1040245,Sucralose,True,False,2,,,,,,,,,
+ESR1,DTXSID1041269,(+)-Cedrol,False,False,3,,,,,,,,,
+ESR1,DTXSID1041847,Dibutyl decanedioate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID1041970,Fenchol,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID1042281,Phenylpyruvic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID1044352,Methyl phenylacetate,False,False,3,,,,,,,,,
+ESR1,DTXSID1044770,4-Methoxybenzyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID1044772,"3,7-Dimethyloct-6-en-1-yl formate",False,False,3,,,,,,,,,
+ESR1,DTXSID1047075,"2,3,5-Trimethylpyrazine",False,False,3,,,,,,,,,
+ESR1,DTXSID1047106,Citronellic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID1047574,"3,7-Dimethylocta-1,6-dien-3-yl propanoate",False,False,3,,,,,,,,,
+ESR1,DTXSID1047601,2-Methyl-1-phenylpropan-2-ol,False,False,3,,,,,,,,,
+ESR1,DTXSID1047605,2-Phenylethyl 3-phenylprop-2-enoate,True,False,2,,,,,,,,,
+ESR1,DTXSID1047651,Ethyl nonanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID1049308,2-Methyl-2-butenal,False,False,3,,,,,,,,,
+ESR1,DTXSID2020474,"3,4-Dihydrocoumarin",False,False,3,,,,,,,,,
+ESR1,DTXSID2020505,Dimethylaminoethanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2021151,2-Phenylphenol,False,False,1,False,0.0,False,0.0,1.0,0.0,0.00543,0.0,False
+ESR1,DTXSID2021238,Resorcinol,False,False,3,,,,,,,0.00321,0.0101,False
+ESR1,DTXSID2021284,Styrene,True,False,2,,,,,,,,,
+ESR1,DTXSID2021602,Hexadecanoic acid,True,False,2,,,,,,,0.00386,0.0,False
+ESR1,DTXSID2021604,Hexanal,False,False,3,,,,,,,,,
+ESR1,DTXSID2021608,3-Hexanone,True,False,2,,,,,,,,,
+ESR1,DTXSID2021650,Pyruvic acid,True,False,2,False,1.0,False,1.0,0.0,0.0,,,
+ESR1,DTXSID2021652,Pentadecanoic acid,True,False,2,,,,,,,,,
+ESR1,DTXSID2021656,Phenylacetic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID2021658,Propanal,False,False,3,,,,,,,,,
+ESR1,DTXSID2021731,Methanol,False,False,3,,,,,,,,,
+ESR1,DTXSID2021735,Dimethyl sulfoxide,False,False,3,False,1.0,False,1.0,1.0,0.0,0.0,0.0,False
+ESR1,DTXSID2021739,1-Propanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2021943,2-Undecanone,False,False,3,,,,,,,0.00139,0.0,False
+ESR1,DTXSID2022096,Dipropyl disulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID2023193,Lactose,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2025050,Diethylenetriamine,False,False,3,,,,,,,0.0,6.03e-07,False
+ESR1,DTXSID2025345,Furfural acetone,False,False,3,,,,,,,,,
+ESR1,DTXSID2025347,Furfuryl alcohol,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID2025478,Isopropyl acetate,True,False,2,False,1.0,False,1.0,0.0,0.0,0.0152,0.000759,False
+ESR1,DTXSID2025551,2-Methoxycinnamaldehyde,False,False,3,,,,,,,,,
+ESR1,DTXSID2025688,Morpholine,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID2025925,Piperonyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID2026238,Trimethylamine,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2026446,Acetyl tributyl citrate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2026864,Methyl octanoate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2026997,4-Methoxybenzaldehyde,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2027092,Ethyl acetoacetate,False,False,3,,,,,,,,,
+ESR1,DTXSID2027204,Methyl isothiocyanate,False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID2027206,3-Methyl-2-buten-1-ol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID2027258,Isopropyl formate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2029325,Methyl dihydrojasmonate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2038732,Diethyl butanedioate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID2042062,Isobornyl propanoate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID2043874,Tyramine,True,False,2,,,,,,,,,
+ESR1,DTXSID2044347,4'-Methoxyacetophenone,False,False,3,,,,,,,,,
+ESR1,DTXSID2044391,2-Isopropylphenol,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID2044397,Trifluoromethanesulfonic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID2044765,3-Phenylprop-2-en-1-yl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID2044769,Cyclamen aldehyde,False,False,3,,,,,,,,,
+ESR1,DTXSID2046412,L-Threonine,False,False,3,,,,,,,,,
+ESR1,DTXSID2046418,L-Cystine,False,False,3,,,,,,,,,
+ESR1,DTXSID2047060,"1,3-Dimethoxybenzene",False,False,3,,,,,,,,,
+ESR1,DTXSID2047064,Hydrocinnamic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID2047066,"2,3-Hexanedione",False,False,3,,,,,,,,,
+ESR1,DTXSID2047145,"3,3-Dimethylacrylic acid",False,False,3,,,,,,,,,
+ESR1,DTXSID2047191,Linalyl benzoate,True,False,3,False,1.0,False,1.0,0.0,0.0,,,
+ESR1,DTXSID2047193,Rhodinol,False,False,3,,,,,,,,,
+ESR1,DTXSID2047511,Ethyl hexadecanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID2047567,2-Phenylethyl 2-methylbutanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID2047642,Linalyl formate,False,False,3,,,,,,,,,
+ESR1,DTXSID2047644,Isoquinoline,False,False,3,,,,,,,,,
+ESR1,DTXSID2047646,Isobutyl 3-phenylacrylate,False,False,3,,,,,,,,,
+ESR1,DTXSID2047648,3-Phenylpropyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID2049393,alpha-Amylcinnamyl alcohol,False,False,3,,,,,,,,,
+ESR1,DTXSID3020209,Butylparaben,True,False,2,True,1.0,True,1.0,1.0,0.0,0.251,5.16e-07,True
+ESR1,DTXSID3020330,Cinnamyl anthranilate,True,False,2,,,,,,,,,
+ESR1,DTXSID3020887,6-Methylquinoline,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3021304,l-Taurine,False,False,3,,,,,,,,,
+ESR1,DTXSID3021431,Vinyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID3021483,Phenylacetaldehyde,False,False,3,,,,,,,0.0042,0.0,False
+ESR1,DTXSID3021516,Methyl ethyl ketone,False,False,3,,,,,,,,,
+ESR1,DTXSID3021641,Nonanoic acid,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3021643,Octanal,False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID3021851,2-Methyl-4-phenylbutan-2-ol,False,False,3,,,,,,,,,
+ESR1,DTXSID3021930,Hexylamine,False,False,3,,,,,,,,,
+ESR1,DTXSID3021980,Ethyl hexanoate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3021982,Butyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID3022326,Rutin,False,False,3,,,,,,,,,
+ESR1,DTXSID3024077,"1,4-Dithiane",False,False,3,,,,,,,,,
+ESR1,DTXSID3024366,Triethylamine,False,False,1,,,,,,,,,
+ESR1,DTXSID3024736,Carveol,False,False,3,,,,,,,,,
+ESR1,DTXSID3025469,Isopentyl alcohol,False,False,3,,,,,,,,,
+ESR1,DTXSID3025706,Neohesperidin dihydrochalcone,False,False,3,,,,,,,,,
+ESR1,DTXSID3026645,p-Cymene,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3026647,4-Hydroxybenzoic acid,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID3026691,Triacetin,True,False,2,False,0.0,False,0.0,0.0,0.0,0.0182,0.0,False
+ESR1,DTXSID3026726,Citronellol,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID3027875,Glyceryl monooleate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3029154,Cyclopentanone,False,False,3,,,,,,,0.0,1.66e-07,False
+ESR1,DTXSID3031492,Isopropenyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID3032389,Farnesol,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0162,0.0,False
+ESR1,DTXSID3035214,1-Octen-3-ol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3039242,Benzene,False,False,3,,,,,,,,,
+ESR1,DTXSID3041663,Benzyl cinnamate,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID3041790,Citronellal,False,False,3,,,,,,,0.0,4.84e-06,False
+ESR1,DTXSID3041954,3-Octanone,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3042423,Sucrose octaacetate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3044382,Thiamine thiozole,False,False,3,,,,,,,,,
+ESR1,DTXSID3047057,Ethyl isovalerate,False,False,3,,,,,,,,,
+ESR1,DTXSID3047186,Isobutyl salicylate,False,False,3,,,,,,,,,
+ESR1,DTXSID3047633,Ethyl oleate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID3047639,Methyl 2-nonynoate,False,False,3,,,,,,,,,
+ESR1,DTXSID3047716,"3-Methyl-1,2-cyclopentanedione",False,False,3,,,,,,,,,
+ESR1,DTXSID4020161,Biphenyl,False,False,1,False,1.0,False,1.0,0.0,1.0,0.0,0.0,False
+ESR1,DTXSID4020240,Caprolactam,False,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID4020616,"1,8-Cineol",False,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID4020901,Chloroacetic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID4021135,C.I. Solvent Yellow 14,True,False,2,False,0.0,False,0.0,0.0,0.0,0.117,0.0,True
+ESR1,DTXSID4021212,"3,4-Dihydroxybenzoic acid",False,False,3,,,,,,,,,
+ESR1,DTXSID4021553,Decanal,False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,6.55e-05,False
+ESR1,DTXSID4021636,2-Methylpropanoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID4021767,Methyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID4021923,Cyclohexane,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+ESR1,DTXSID4021977,4-Ethylphenol,False,False,1,False,1.0,False,1.0,1.0,0.0,0.00352,0.0,False
+ESR1,DTXSID4022070,2-Tridecanone,True,False,2,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID4022109,gamma-Decanolactone,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID4022523,Heptylparaben,True,False,2,True,1.0,True,1.0,1.0,0.0,0.269,0.0,True
+ESR1,DTXSID4024062,"3,4-Dimethylphenol",False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID4025080,Diisobutyl ketone,True,True,2,,,,,,,0.0,4.16e-05,False
+ESR1,DTXSID4025117,Methyl disulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID4025296,2-Ethyl-2-hexenal,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID4025454,3-Methylbutyl cinnamate,False,False,3,,,,,,,,,
+ESR1,DTXSID4025662,Methyl styryl ketone,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID4026501,alpha-Pinene,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID4026684,2-(Phenylmethylene)octanal,True,False,2,False,1.0,False,1.0,0.0,0.0,0.00983,0.0,False
+ESR1,DTXSID4027991,1-Hexadecanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID4039233,Allyl isovalerate,False,False,3,,,,,,,,,
+ESR1,DTXSID4040713,Octyl gallate,True,False,2,False,0.0,False,0.0,0.0,0.0,0.0144,0.0768,False
+ESR1,DTXSID4041604,Pentyl butyrate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID4044824,4-Methyl-1-(propan-2-yl)cyclohex-3-en-1-ol,True,False,2,,,,,,,,,
+ESR1,DTXSID4047042,alpha-Irone,False,False,3,,,,,,,,,
+ESR1,DTXSID4047044,Ethyl dodecanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID4047092,Jasmone,False,False,3,,,,,,,,,
+ESR1,DTXSID4047123,Nonyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID4047202,alpha-Farnesene,False,False,3,,,,,,,,,
+ESR1,DTXSID4047410,Linalyl cinnamate,True,False,2,,,,,,,,,
+ESR1,DTXSID4047462,3-Carene,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+ESR1,DTXSID4047591,Allyl Ionone,False,False,3,,,,,,,,,
+ESR1,DTXSID4047593,alpha-Phellandrene,False,False,3,,,,,,,,,
+ESR1,DTXSID4047674,"4,5-Dimethyl-3-hydroxy-2,5-dihydrofuran-2-one",False,False,3,,,,,,,,,
+ESR1,DTXSID5020023,Acrolein,False,False,3,,,,,,,,,
+ESR1,DTXSID5020152,Benzyl alcohol,False,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID5020491,4-(Dimethylamino)azobenzene,True,False,2,,,,,,,,,
+ESR1,DTXSID5020605,2-Ethyl-1-hexanol,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID5021124,Phenol,False,False,2,False,0.0,True,1.0,0.0,1.0,0.0,0.0,False
+ESR1,DTXSID5021251,Saccharin,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID5021419,L-Tryptophan,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID5021590,Dodecanoic acid,True,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.017,False
+ESR1,DTXSID5021621,2-Methylbutanoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID5021629,6-Methyl-5-hepten-2-one,False,False,3,,,,,,,,,
+ESR1,DTXSID5021837,"N,N-Diethylethanolamine",True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID5021881,Ethylenediamine,True,True,2,,,,,,,,,
+ESR1,DTXSID5021889,4-Methyl-2-pentanone,False,False,3,,,,,,,,,
+ESR1,DTXSID5021916,2-Heptanone,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID5021968,3-Ethoxy-4-hydroxybenzaldehyde,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID5022437,Nordihydroguaiaretic acid,True,False,1,True,1.0,True,1.0,1.0,0.0,0.0998,0.0158,False
+ESR1,DTXSID5024057,Dimethylamine,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID5025152,Dimethyl succinate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID5025318,Ethyl vinyl ketone,False,False,3,,,,,,,,,
+ESR1,DTXSID5025572,Methyl benzoate,False,False,3,,,,,,,,,
+ESR1,DTXSID5025574,4-Methylbenzyl alcohol,False,False,3,,,,,,,,,
+ESR1,DTXSID5025607,Methyleugenol,True,False,2,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID5025653,2-(2-Methylpropyl)thiazole,False,False,3,,,,,,,,,
+ESR1,DTXSID5025659,Methyl salicylate,False,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID5025819,Dibenzyl ether,False,False,1,,,,,,,,,
+ESR1,DTXSID5026625,alpha-Terpineol,False,False,3,,,,,,,,,
+ESR1,DTXSID5026837,Isobutyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID5026889,Methyl dodecanoate,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID5026918,1-Dodecanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID5027146,Diethyl sulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID5027223,Butyl propionate,False,False,3,,,,,,,,,
+ESR1,DTXSID5027300,4-Methylthiazole,False,False,3,,,,,,,,,
+ESR1,DTXSID5027641,Diisopropyl adipate,False,False,1,,,,,,,,,
+ESR1,DTXSID5029182,Isovaleric acid,False,False,3,,,,,,,,,
+ESR1,DTXSID5032361,"2,2-Dibromo-3-nitrilopropionamide",False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID5039224,Acetaldehyde,True,False,2,,,,,,,,,
+ESR1,DTXSID5041516,2-Ethyl-3-hydroxy-4H-pyran-4-one,False,False,3,,,,,,,,,
+ESR1,DTXSID5044360,"3,7-Dimethyloctan-1-ol",False,False,3,,,,,,,,,
+ESR1,DTXSID5044495,4-(4-Hydroxyphenyl)butan-2-one,False,False,2,,,,,,,,,
+ESR1,DTXSID5045960,Alizarin,True,False,2,,,,,,,,,
+ESR1,DTXSID5045964,Bisabolol,False,False,3,,,,,,,,,
+ESR1,DTXSID5047083,Methyl butyrate,False,False,3,,,,,,,,,
+ESR1,DTXSID5047116,Isopulegol,False,False,3,,,,,,,,,
+ESR1,DTXSID5047118,2-Methyl-3-furanthiol,False,False,3,,,,,,,,,
+ESR1,DTXSID5047160,Linalyl isovalerate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID5047162,1-Octen-3-one,False,False,3,,,,,,,,,
+ESR1,DTXSID5047164,delta-Octanolactone,False,False,3,,,,,,,,,
+ESR1,DTXSID5047405,Citronellyl butyrate,False,False,3,,,,,,,,,
+ESR1,DTXSID6020014,Dehydroacetic acid,False,False,1,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID6020220,tert-Butylhydroquinone,True,False,2,False,1.0,False,1.0,1.0,0.0,0.00291,0.0,False
+ESR1,DTXSID6020224,4-Butyrolactone,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6020307,Chloromethyl methyl ether,False,False,3,,,,,,,0.0306,0.0,False
+ESR1,DTXSID6020359,Cyclohexanone,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID6020438,"1,2-Dichloroethane",False,False,3,,,,,,,,,
+ESR1,DTXSID6021082,C.I. Acid Orange 10,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6021165,Piperidine,True,False,2,,,,,,,,,
+ESR1,DTXSID6021377,"1,1,2-Trichloro-1,2,2-trifluoroethane",False,False,3,,,,,,,,,
+ESR1,DTXSID6021610,3-Hydroxybenzoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID6021666,Tetradecanoic acid,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6021741,1-Pentanol,False,False,3,,,,,,,,,
+ESR1,DTXSID6021828,Acetophenone,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6021901,Propyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID6021957,Phenyl salicylate,False,False,2,,,,,,,0.0,5.79e-06,False
+ESR1,DTXSID6022000,Ethanolamine,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID6022008,1-Nonanol,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID6022058,Dibutyl sulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID6022131,Diphenyl disulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID6022393,Phloretin,True,False,2,,,,,,,,,
+ESR1,DTXSID6023028,Etidronic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID6024200,m-Cresol,False,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID6024466,4-Aminobenzoic acid,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6024591,Benzoyl peroxide,False,False,3,,,,,,,,,
+ESR1,DTXSID6024836,"3,7-Dimethyl-2,6-octadienal",False,False,2,False,1.0,False,1.0,1.0,0.0,0.0,0.0,False
+ESR1,DTXSID6025145,"2,5-Dimethylphenol",False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6025220,1-Dodecanethiol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6025272,Ethyl anthranilate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6025355,Glutaraldehyde,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6025567,Methyl 2-aminobenzoate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6025690,Musk ketone,False,False,3,,,,,,,,,
+ESR1,DTXSID6025692,Myrcene,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6025804,1-Octene,False,False,3,,,,,,,,,
+ESR1,DTXSID6025983,Pyrogallol,True,False,2,,,,,,,,,
+ESR1,DTXSID6026612,Isobutyl isobutyrate,False,False,3,,,,,,,,,
+ESR1,DTXSID6026824,1-Butanethiol,False,False,3,,,,,,,,,
+ESR1,DTXSID6027397,"Sorbitan, mono-(9Z)-9-octadecenoate",False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6029127,Ethyl lactate,False,False,3,,,,,,,,,
+ESR1,DTXSID6034972,Thymol,False,False,1,False,0.0,False,0.0,0.0,0.0,0.00465,0.0,False
+ESR1,DTXSID6040111,Ethyl butyrate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6041056,L-Arginine,False,False,3,,,,,,,,,
+ESR1,DTXSID6041210,gamma-Terpinene,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6041636,(+/-)-alpha-Methylbenzyl acetate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID6041638,3-Phenyl-1-propanol,False,False,3,,,,,,,,,
+ESR1,DTXSID6042074,Isopropyl-o-cresol,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID6042232,Hydroxycitronellal,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID6044353,Ethyl phenylacetate,False,False,3,,,,,,,,,
+ESR1,DTXSID6044359,Pentadecan-15-olide,False,False,3,,,,,,,,,
+ESR1,DTXSID6044513,"3,7-Dimethyloctane-1,7-diol",False,False,3,,,,,,,,,
+ESR1,DTXSID6047070,Tetramethylpyrazine,False,False,3,,,,,,,,,
+ESR1,DTXSID6047074,Isobutyl benzoate,False,False,3,,,,,,,,,
+ESR1,DTXSID6047105,2-Methoxy-4-methylphenol,True,False,2,,,,,,,,,
+ESR1,DTXSID6047490,Linalyl isobutyrate,False,False,3,,,,,,,,,
+ESR1,DTXSID6047608,3-Phenylprop-2-en-1-yl 2-methylpropanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID6047654,Ethyl tetradecanoate,False,False,3,,,,,,,,,
+ESR1,DTXSID7020005,Acetamide,False,False,1,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID7020211,di-tert-Butyl-4-hydroxymethyl phenol,True,False,3,,,,,,,,,
+ESR1,DTXSID7020348,Coumarin,True,True,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID7020762,Isopropanol,False,False,3,,,,,,,,,
+ESR1,DTXSID7021287,Succinic anhydride,False,False,3,,,,,,,,,
+ESR1,DTXSID7021360,Toluene,False,False,1,,,,,,,,,
+ESR1,DTXSID7021607,Hexanoic acid,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID7021653,Pentanal,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID7021655,Pentanoic acid,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID7021863,Diethyl propanedioate,False,False,3,,,,,,,0.00416,0.0,False
+ESR1,DTXSID7021869,p-Cresol,False,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID7021940,1-Octanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID7021946,1-Decanol,False,False,1,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID7022049,"2,4,6-Trimethylphenol",False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID7022093,"2,5-Dimethylfuran",False,False,3,,,,,,,,,
+ESR1,DTXSID7022413,Isoeugenol,True,True,2,False,0.0,False,0.0,0.0,0.0,0.0124,0.00199,False
+ESR1,DTXSID7024087,2-Ethoxyethanol,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID7024409,2-Acetylpyridine,False,False,3,,,,,,,,,
+ESR1,DTXSID7024586,Benzothiazole,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID7024906,D & C Yellow 11,False,False,3,,,,,,,,,
+ESR1,DTXSID7025502,Linalool,False,False,3,False,1.0,False,1.0,0.0,1.0,0.0,0.0,False
+ESR1,DTXSID7025689,Musk ambrette,True,False,2,,,,,,,,,
+ESR1,DTXSID7025924,Piperonal,False,False,3,,,,,,,,,
+ESR1,DTXSID7025972,3-Propylidenephthalide,True,False,2,,,,,,,,,
+ESR1,DTXSID7026285,Veratraldehyde,False,False,2,,,,,,,0.0572,0.0,False
+ESR1,DTXSID7026368,Salicylic acid,True,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID7026811,Benzenethiol,False,False,3,,,,,,,0.00908,0.0,False
+ESR1,DTXSID7026946,Linalyl acetate,False,False,3,True,1.0,True,1.0,0.0,1.0,0.0,0.000101,False
+ESR1,DTXSID7027047,alpha-Isomethylionone,False,False,3,False,1.0,False,1.0,1.0,0.0,0.0185,0.0,False
+ESR1,DTXSID7027049,beta-Pinene,False,False,3,,,,,,,,,
+ESR1,DTXSID7027178,"1,1-Dimethoxyethane",False,False,3,,,,,,,,,
+ESR1,DTXSID7027544,2-Butenoic acid,True,False,2,,,,,,,,,
+ESR1,DTXSID7029110,"3,7-Dimethyl-3-octanol",True,True,2,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID7029661,"3,5,5-Trimethyl-1-hexanol",False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID7041209,beta-Terpineol,False,False,3,,,,,,,,,
+ESR1,DTXSID7041675,Bornyl acetate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID7042061,Isobornyl acetate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID7042196,Butyl lactate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,1.09e-05,False
+ESR1,DTXSID7042279,Phenoxyethyl isobutyrate,False,False,3,,,,,,,,,
+ESR1,DTXSID7042514,Xylitol,False,False,3,,,,,,,,,
+ESR1,DTXSID7044392,2-Methoxynaphthalene,False,False,3,,,,,,,,,
+ESR1,DTXSID7044421,3-Acetylpyridine,False,False,3,,,,,,,,,
+ESR1,DTXSID7044471,Methyl nicotinate,False,False,3,,,,,,,,,
+ESR1,DTXSID7044506,2-Phenylethyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID7045996,Guaiazulene,False,False,3,,,,,,,,,
+ESR1,DTXSID7047065,"1,2-Dimethoxybenzene",False,False,3,,,,,,,,,
+ESR1,DTXSID7047067,Lepidine,False,False,3,,,,,,,,,
+ESR1,DTXSID7047641,Dodecyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID7047649,4-Methoxybenzyl formate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID7049398,Safranal,False,False,3,,,,,,,,,
+ESR1,DTXSID8020591,Ethyl methylphenylglycidate,False,False,3,,,,,,,0.00327,0.0102,False
+ESR1,DTXSID8020759,Isophorone,False,False,1,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID8021482,Acetone,False,False,3,,,,,,,,,
+ESR1,DTXSID8021513,Butyraldehyde,False,False,3,,,,,,,,,
+ESR1,DTXSID8021515,Butanoic acid,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID8021648,4-Oxopentanoic acid,True,False,2,,,,,,,,,
+ESR1,DTXSID8021690,Undecanoic acid,True,False,2,,,,,,,,,
+ESR1,DTXSID8021775,3-Methylindole,False,False,3,,,,,,,,,
+ESR1,DTXSID8021808,o-Cresol,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID8021931,1-Hexanol,False,False,2,,,,,,,0.0,0.0,False
+ESR1,DTXSID8021937,1-Heptanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID8022666,Betaine,False,False,3,,,,,,,,,
+ESR1,DTXSID8024448,Allyl propyl disulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID8024739,beta-Caryophyllene,False,False,3,,,,,,,,,
+ESR1,DTXSID8025096,Dimethyl adipate,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID8025670,4-Methylumbelliferone,False,False,1,,,,,,,,,
+ESR1,DTXSID8025886,Ethyl 3-phenylglycidate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,2.39e-05,False
+ESR1,DTXSID8026488,Camphene,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID8026773,"1,3-Butanediol",True,False,2,False,1.0,False,1.0,0.0,0.0,0.000104,0.0,False
+ESR1,DTXSID8026775,3-Mercaptopropanoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID8026802,"2,6-Dimethyl-4-heptanol",False,False,3,,,,,,,,,
+ESR1,DTXSID8026935,1-Octadecanol,False,False,3,,,,,,,,,
+ESR1,DTXSID8027169,D-Gluconic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID8029153,Benzyl benzoate,False,False,3,,,,,,,0.0,2.89e-07,False
+ESR1,DTXSID8029157,2-(Phenylmethylene)-heptanal,False,False,3,,,,,,,0.00842,0.0,False
+ESR1,DTXSID8029606,3-Methylbut-2-enal,False,False,3,,,,,,,,,
+ESR1,DTXSID8031077,Curcumin,True,False,1,,,,,,,,,
+ESR1,DTXSID8035001,10-Undecenoic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID8035186,3-Methyl-2-cyclohexen-1-one,False,False,3,,,,,,,,,
+ESR1,DTXSID8037756,2-Phenylpropan-1-ol,False,False,2,,,,,,,,,
+ESR1,DTXSID8039241,Benzaldehyde,False,False,3,,,,,,,,,
+ESR1,DTXSID8044202,Octyl acetate,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID8044252,5-Methylhexanoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID8044753,"2,6-Dimethylhept-5-enal",False,False,3,,,,,,,,,
+ESR1,DTXSID8044832,"1,1-Dimethoxy-3,7-dimethylocta-2,6-diene",False,False,3,,,,,,,,,
+ESR1,DTXSID8047056,Tridodecylamine,False,False,3,,,,,,,,,
+ESR1,DTXSID8047058,Ethyl levulinate,False,False,3,,,,,,,,,
+ESR1,DTXSID8047189,Decyl acetate,False,False,3,,,,,,,,,
+ESR1,DTXSID8047420,4-(4-Hydroxy-3-methoxyphenyl)-2-butanone,False,False,3,,,,,,,,,
+ESR1,DTXSID8047426,dl-Carvone,False,False,3,,,,,,,,,
+ESR1,DTXSID8047474,"1,8-Octanedithiol",False,False,3,,,,,,,,,
+ESR1,DTXSID8047551,epsilon-Decalactone,False,False,3,,,,,,,,,
+ESR1,DTXSID8047684,Phenethyl tiglate,False,False,3,,,,,,,,,
+ESR1,DTXSID8047686,(3aR)-(+)-Sclareolide,False,False,3,,,,,,,,,
+ESR1,DTXSID8047713,Anisyl propionate,False,False,3,,,,,,,,,
+ESR1,DTXSID8047717,4-Methyl-1-phenyl-2-pentanol,False,False,3,,,,,,,,,
+ESR1,DTXSID8047898,Rebaudioside A,False,False,3,,,,,,,,,
+ESR1,DTXSID9020241,Capsaicin,False,False,3,,,,,,,,,
+ESR1,DTXSID9020580,Dulcin,True,False,2,,,,,,,,,
+ESR1,DTXSID9020582,Ethoxyquin,False,False,3,False,0.0,False,0.0,0.0,0.0,0.000107,0.0,False
+ESR1,DTXSID9020584,Ethanol,False,False,3,,,,,,,,,
+ESR1,DTXSID9020617,Eugenol,False,False,1,False,1.0,False,1.0,1.0,0.0,0.0,0.0,False
+ESR1,DTXSID9020667,Glycine,False,False,3,,,,,,,,,
+ESR1,DTXSID9020877,1-Methylnaphthalene,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID9021348,Thiourea,False,False,1,,,,,,,0.0,0.0,False
+ESR1,DTXSID9021392,Triethanolamine,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9021554,Decanoic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,0.000102,0.0,False
+ESR1,DTXSID9021633,2-Methylpentanoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID9021635,2-Methylpropanal,False,False,3,,,,,,,,,
+ESR1,DTXSID9021639,Nonanal,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID9021685,"2,6,6-Trimethyl-2-cyclohexene-1,4-dione",False,False,3,,,,,,,,,
+ESR1,DTXSID9021762,2-Butanol,False,False,3,,,,,,,,,
+ESR1,DTXSID9021764,1-Amino-2-propanol,False,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID9021847,Diphenyl oxide,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9021924,Pyridine,False,False,3,,,,,,,,,
+ESR1,DTXSID9021974,4-Isopropylbenzaldehyde,False,False,3,,,,,,,,,
+ESR1,DTXSID9021976,2-Phenoxyethanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9022100,4-Propylphenol,False,False,1,False,1.0,False,1.0,1.0,0.0,0.0275,0.0,False
+ESR1,DTXSID9022520,Ethyl cinnamate,False,False,3,,,,,,,,,
+ESR1,DTXSID9023419,Paraldehyde,False,False,3,,,,,,,,,
+ESR1,DTXSID9024063,"2,6-Dimethylphenol",False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID9025035,7-Diethylamino-4-methylcoumarin,True,False,2,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID9025451,"4-(2,6,6-Trimethyl-cyclohex-1-enyl)-but-3-en-2-one",False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9025453,3-Methylbutyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+ESR1,DTXSID9025534,Menthofuran,False,False,3,,,,,,,,,
+ESR1,DTXSID9025588,6-Methyl coumarin,False,False,3,,,,,,,,,
+ESR1,DTXSID9025611,2-Methylfuran,False,False,3,,,,,,,,,
+ESR1,DTXSID9025873,Phenoxyacetic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID9026132,Theobromine,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9026342,2-Phenylethanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9026710,1-Methoxy-4-methylbenzene,False,False,3,,,,,,,,,
+ESR1,DTXSID9026926,1-Tetradecanol,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9027104,"Hexadecanoic acid, 1-methylethyl ester",False,False,3,,,,,,,,,
+ESR1,DTXSID9027528,3-(Methylthio)propanal,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9035206,Diallyl disulfide,False,False,3,,,,,,,,,
+ESR1,DTXSID9041491,3-Phenyl-2-propen-1-ol,False,False,3,,,,,,,0.00786,0.0,False
+ESR1,DTXSID9041815,"3,3,5-Trimethylcyclohexanol",False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9044241,2-Methylhexanoic acid,False,False,3,,,,,,,,,
+ESR1,DTXSID9044536,"1-(6-tert-Butyl-1,1-dimethyl-2,3-dihydro-1H-inden-4-yl)ethanone",False,False,3,,,,,,,0.0,7.15e-05,False
+ESR1,DTXSID9044663,C.I. Acid Red 1,False,False,3,,,,,,,0.0,0.0,False
+ESR1,DTXSID9047091,1-Phenylethyl propionate,False,False,3,,,,,,,,,
+ESR1,DTXSID9047093,Methyl 2-octynoate,False,False,3,,,,,,,,,
+ESR1,DTXSID9047095,Ethyl hydrocinnamate,False,False,3,,,,,,,,,
+ESR1,DTXSID9047203,Phenoxyethyl propionate,False,False,3,,,,,,,,,
+ESR1,DTXSID9047411,3-Phenylpropyl cinnamate,True,False,2,,,,,,,,,
+ESR1,DTXSID9047417,4-Hydroxy-5-methyl-3-furanone,False,False,3,,,,,,,,,
+ESR1,DTXSID9047677,2-Methyldihydrofuran-3(2H)-one,False,False,3,,,,,,,,,
+ESR1,DTXSID9047679,2-Pentylfuran,True,False,2,False,0.0,False,0.0,0.0,0.0,,,
+ESR1,DTXSID9047702,2-Propylphenol,False,False,3,,,,,,,,,
+AR,DTXSID0020155,Benzyl isothiocyanate,False,False,1,,,,,,,,,
+AR,DTXSID0020868,Dichloromethane,False,False,3,,,,,,,,,
+AR,DTXSID0021383,Trichloroethylene,False,False,1,,,,,,,,,
+AR,DTXSID0021759,2-Methyl-1-propanol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0021915,Diethyl decanedioate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0021917,n-Hexane,False,False,3,,,,,,,,,
+AR,DTXSID0024395,Acetic anhydride,False,False,3,,,,,,,,,
+AR,DTXSID0024399,Acetoin,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0026549,Gluconolactone,False,False,3,,,,,,,,,
+AR,DTXSID0030162,2-Acetylthiazole,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0041517,"4-Hydroxy-2,5-dimethyl-3(2H)furanone",False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0044363,Ethyl decanoate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0044448,4-Pentenoic acid,False,False,3,,,,,,,,,
+AR,DTXSID0046567,4-Tolyl acetate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0047038,4-Ethyl-2-methoxyphenol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0047084,2-Acetylpyrrole,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0047115,Geranic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0047161,Piperonyl acetone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0047581,Pentyl hexanoate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0047610,3-Phenylpropanal,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID0047614,"(2E)-3,7-Dimethylocta-2,6-dien-1-yl formate",False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0047618,4-Pentanolide,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID0048189,Dodecyl gallate,True,False,2,False,0.0,False,0.0,0.0,0.0,0.0,0.177,True
+AR,DTXSID1020306,Chloroform,False,False,3,,,,,,,,,
+AR,DTXSID1020358,beta-Cyclodextrin,False,False,3,,,,,,,,,
+AR,DTXSID1020859,alpha-Methylbenzyl alcohol,False,False,3,,,,,,,,,
+AR,DTXSID1021619,3-Methylbutanal,False,False,3,,,,,,,,,
+AR,DTXSID1021665,Tetradecanal,False,False,3,,,,,,,,,
+AR,DTXSID1021904,Butylamine,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID1021958,Ethyl salicylate,False,False,3,,,,,,,,,
+AR,DTXSID1022001,Ethyl acetate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID1023730,L-Tyrosine,False,False,3,,,,,,,,,
+AR,DTXSID1024835,3-Phenylprop-2-enal,False,False,3,,,,,,,,,
+AR,DTXSID1024881,2-Cyclohexen-1-one,False,False,3,,,,,,,,,
+AR,DTXSID1040245,Sucralose,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID1041269,(+)-Cedrol,False,False,3,,,,,,,,,
+AR,DTXSID1042281,Phenylpyruvic acid,False,False,1,,,,,,,,,
+AR,DTXSID1044352,Methyl phenylacetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID1044770,4-Methoxybenzyl acetate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID1044772,"3,7-Dimethyloct-6-en-1-yl formate",False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID1047075,"2,3,5-Trimethylpyrazine",False,False,3,,,,,,,,,
+AR,DTXSID1047106,Citronellic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID1047574,"3,7-Dimethylocta-1,6-dien-3-yl propanoate",False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID1047601,2-Methyl-1-phenylpropan-2-ol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID1047605,2-Phenylethyl 3-phenylprop-2-enoate,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID1047651,Ethyl nonanoate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID1049308,2-Methyl-2-butenal,False,False,3,,,,,,,,,
+AR,DTXSID2020474,"3,4-Dihydrocoumarin",False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2021284,Styrene,False,False,1,,,,,,,,,
+AR,DTXSID2021604,Hexanal,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2021608,3-Hexanone,False,False,3,,,,,,,,,
+AR,DTXSID2021650,2-Oxopropanoic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2021652,Pentadecanoic acid,False,False,1,,,,,,,,,
+AR,DTXSID2021656,Phenylacetic acid,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2021658,Propanal,False,False,3,,,,,,,,,
+AR,DTXSID2021731,Methanol,False,False,3,,,,,,,,,
+AR,DTXSID2022096,Dipropyl disulfide,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2025345,Furfural acetone,False,False,3,,,,,,,,,
+AR,DTXSID2025925,Piperonyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2027092,Ethyl acetoacetate,False,False,3,,,,,,,,,
+AR,DTXSID2027206,3-Methyl-2-buten-1-ol,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2035481,4-(4-(Acetyloxy)phenyl)-2-butanone,False,False,3,,,,,,,,,
+AR,DTXSID2043874,Tyramine,False,False,3,,,,,,,,,
+AR,DTXSID2044347,4'-Methoxyacetophenone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2044397,Trifluoromethanesulfonic acid,False,False,3,,,,,,,,,
+AR,DTXSID2044765,3-Phenylprop-2-en-1-yl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2044769,2-Methyl-3-[4-(propan-2-yl)phenyl]propanal,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2046412,L-Threonine,False,False,3,,,,,,,,,
+AR,DTXSID2046418,L-Cystine,False,False,1,,,,,,,,,
+AR,DTXSID2047060,"1,3-Dimethoxybenzene",False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2047064,Hydrocinnamic acid,False,False,3,,,,,,,,,
+AR,DTXSID2047066,"2,3-Hexanedione",False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2047145,"3,3-Dimethylacrylic acid",False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2047191,Linalyl benzoate,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2047193,Rhodinol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2047511,Ethyl hexadecanoate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2047567,2-Phenylethyl 2-methylbutanoate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2047642,Linalyl formate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID2047644,Isoquinoline,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2047646,Isobutyl 3-phenylacrylate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2047648,3-Phenylpropyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID2049393,alpha-Amylcinnamyl alcohol,False,False,1,,,,,,,,,
+AR,DTXSID3020330,Cinnamyl anthranilate,False,False,1,,,,,,,,,
+AR,DTXSID3021304,l-Taurine,False,False,1,,,,,,,,,
+AR,DTXSID3021431,Vinyl acetate,False,False,3,,,,,,,,,
+AR,DTXSID3021516,Methyl ethyl ketone,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID3021851,2-Methyl-4-phenylbutan-2-ol,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID3021930,Hexylamine,False,False,3,,,,,,,,,
+AR,DTXSID3021982,Butyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID3022326,Rutin trihydrate,False,False,3,,,,,,,,,
+AR,DTXSID3024077,"1,4-Dithiane",False,False,3,,,,,,,,,
+AR,DTXSID3024366,Triethylamine,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID3024736,Carveol,False,False,3,,,,,,,,,
+AR,DTXSID3025706,Neohesperidin dihydrochalcone,False,False,3,,,,,,,,,
+AR,DTXSID3031492,Isopropenyl acetate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID3039242,Benzene,False,False,3,,,,,,,,,
+AR,DTXSID3044382,Thiamine thiozole,False,False,3,,,,,,,,,
+AR,DTXSID3047057,Ethyl isovalerate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID3047186,Isobutyl salicylate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID3047639,Methyl 2-nonynoate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID3047716,"3-Methyl-1,2-cyclopentanedione",False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID4020901,Chloroacetic acid,False,False,3,,,,,,,,,
+AR,DTXSID4021212,"3,4-Dihydroxybenzoic acid",False,False,3,,,,,,,,,
+AR,DTXSID4021636,2-Methylpropanoic acid,False,False,3,,,,,,,,,
+AR,DTXSID4021767,Methyl acetate,False,False,3,,,,,,,,,
+AR,DTXSID4021923,Cyclohexane,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4022070,2-Tridecanone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4025117,Methyl disulfide,False,False,3,,,,,,,,,
+AR,DTXSID4025454,3-Methylbutyl cinnamate,False,False,3,,,,,,,,,
+AR,DTXSID4026501,alpha-Pinene,False,False,3,False,1.0,False,1.0,0.0,1.0,0.0,0.0,False
+AR,DTXSID4039233,Allyl isovalerate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4040713,Octyl gallate,True,False,2,False,1.0,False,1.0,0.0,0.0,0.0,0.369,True
+AR,DTXSID4044824,4-Methyl-1-(propan-2-yl)cyclohex-3-en-1-ol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID4047044,Ethyl dodecanoate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID4047092,Jasmone,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID4047123,Nonyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4047202,alpha-Farnesene,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID4047410,Linalyl cinnamate,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4047462,3-Carene,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4047591,Allyl Ionone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID4047593,alpha-Phellandrene,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID4047674,"4,5-Dimethyl-3-hydroxy-2,5-dihydrofuran-2-one",False,False,3,,,,,,,,,
+AR,DTXSID5020023,Acrolein,False,False,1,,,,,,,,,
+AR,DTXSID5021621,2-Methylbutanoic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID5021629,6-Methyl-5-hepten-2-one,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID5021881,Ethylenediamine,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID5021889,4-Methyl-2-pentanone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID5025318,Ethyl vinyl ketone,False,False,1,,,,,,,,,
+AR,DTXSID5025574,4-Methylbenzyl alcohol,False,False,1,,,,,,,,,
+AR,DTXSID5025653,2-(2-Methylpropyl)thiazole,False,False,1,,,,,,,,,
+AR,DTXSID5025819,Dibenzyl ether,False,False,1,,,,,,,,,
+AR,DTXSID5026625,alpha-Terpineol,False,False,3,,,,,,,,,
+AR,DTXSID5027146,Diethyl sulfide,False,False,1,,,,,,,,,
+AR,DTXSID5027223,Butyl propionate,False,False,3,,,,,,,,,
+AR,DTXSID5029182,Isovaleric acid,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID5044360,"3,7-Dimethyloctan-1-ol",False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID5044495,4-(4-Hydroxyphenyl)butan-2-one,False,False,1,False,0.0,False,0.0,1.0,0.0,,,
+AR,DTXSID5045960,Alizarin,False,False,1,,,,,,,,,
+AR,DTXSID5047083,Methyl butyrate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID5047116,Isopulegol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID5047118,2-Methyl-3-furanthiol,False,False,3,,,,,,,,,
+AR,DTXSID5047160,Linalyl isovalerate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID5047162,1-Octen-3-one,False,False,3,,,,,,,,,
+AR,DTXSID5047164,delta-Octanolactone,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID5047405,Citronellyl butyrate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6020438,"1,2-Dichloroethane",False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6021165,Piperidine,False,False,3,,,,,,,,,
+AR,DTXSID6021377,"1,1,2-Trichloro-1,2,2-trifluoroethane",False,False,3,,,,,,,,,
+AR,DTXSID6021610,3-Hydroxybenzoic acid,False,False,3,,,,,,,,,
+AR,DTXSID6021741,1-Pentanol,False,False,1,,,,,,,,,
+AR,DTXSID6021901,Propyl acetate,False,False,3,,,,,,,,,
+AR,DTXSID6022058,Dibutyl sulfide,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID6022131,Diphenyl disulfide,False,False,3,,,,,,,,,
+AR,DTXSID6022393,Phloretin,True,False,2,,,,,,,,,
+AR,DTXSID6023028,Etidronic acid,False,False,3,,,,,,,,,
+AR,DTXSID6024591,Benzoyl peroxide,False,False,3,,,,,,,,,
+AR,DTXSID6025690,Musk ketone,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID6025804,1-Octene,False,False,3,,,,,,,,,
+AR,DTXSID6026612,Isobutyl isobutyrate,False,False,3,,,,,,,,,
+AR,DTXSID6026824,1-Butanethiol,False,False,1,,,,,,,,,
+AR,DTXSID6029127,Ethyl lactate,False,False,3,,,,,,,,,
+AR,DTXSID6041056,L-Arginine,False,False,3,,,,,,,,,
+AR,DTXSID6041638,3-Phenyl-1-propanol,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID6044353,Ethyl phenylacetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID6044359,Pentadecan-15-olide,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6044513,"3,7-Dimethyloctane-1,7-diol",False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID6047070,Tetramethylpyrazine,False,False,3,,,,,,,,,
+AR,DTXSID6047074,Isobutyl benzoate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6047105,2-Methoxy-4-methylphenol,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6047490,Linalyl isobutyrate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6047608,3-Phenylprop-2-en-1-yl 2-methylpropanoate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID6047654,Ethyl tetradecanoate,False,False,3,False,1.0,False,1.0,1.0,0.0,,,
+AR,DTXSID7020211,di-tert-Butyl-4-hydroxymethyl phenol,False,False,1,,,,,,,,,
+AR,DTXSID7021287,Succinic anhydride,False,False,1,,,,,,,,,
+AR,DTXSID7021360,Toluene,False,False,1,,,,,,,,,
+AR,DTXSID7022093,"2,5-Dimethylfuran",False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID7024409,2-Acetylpyridine,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID7025689,Musk ambrette,False,False,3,,,,,,,,,
+AR,DTXSID7025972,3-Propylidenephthalide,False,False,3,,,,,,,,,
+AR,DTXSID7027043,Potassium acetate,False,False,3,,,,,,,,,
+AR,DTXSID7027049,beta-Pinene,False,False,3,,,,,,,,,
+AR,DTXSID7027178,"1,1-Dimethoxyethane",False,False,3,,,,,,,,,
+AR,DTXSID7027544,2-Butenoic acid,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID7041209,beta-Terpineol,False,False,3,,,,,,,,,
+AR,DTXSID7041675,Bornyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,0.0,0.0,False
+AR,DTXSID7042196,Butyl lactate,False,False,3,False,0.0,False,0.0,0.0,0.0,0.0,0.0,False
+AR,DTXSID7042279,Phenoxyethyl isobutyrate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID7044392,2-Methoxynaphthalene,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID7044421,3-Acetylpyridine,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID7044471,Methyl nicotinate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID7044506,2-Phenylethyl acetate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID7045996,Guaiazulene,False,False,3,,,,,,,,,
+AR,DTXSID7047065,"1,2-Dimethoxybenzene",False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID7047067,Lepidine,False,False,3,,,,,,,,,
+AR,DTXSID7047641,Dodecyl acetate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID7047649,4-Methoxybenzyl formate,False,False,3,,,,,,,,,
+AR,DTXSID7049398,"2,6,6-Trimethylcyclohexa-1,3-dienylmethanal",False,False,3,,,,,,,,,
+AR,DTXSID8021482,Acetone,False,False,3,,,,,,,,,
+AR,DTXSID8021513,Butyraldehyde,False,False,3,False,1.0,False,1.0,0.0,1.0,,,
+AR,DTXSID8021648,4-Oxopentanoic acid,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8021690,Undecanoic acid,False,False,1,,,,,,,,,
+AR,DTXSID8021775,3-Methylindole,False,False,3,,,,,,,,,
+AR,DTXSID8024448,Allyl propyl disulfide,False,False,1,,,,,,,,,
+AR,DTXSID8026775,3-Mercaptopropanoic acid,False,False,3,,,,,,,,,
+AR,DTXSID8026802,"2,6-Dimethyl-4-heptanol",False,False,3,,,,,,,,,
+AR,DTXSID8026935,1-Octadecanol,False,False,1,,,,,,,,,
+AR,DTXSID8027169,D-Gluconic acid,False,False,3,,,,,,,,,
+AR,DTXSID8029606,3-Methylbut-2-enal,False,False,3,,,,,,,,,
+AR,DTXSID8035186,3-Methyl-2-cyclohexen-1-one,False,False,3,,,,,,,,,
+AR,DTXSID8037756,2-Phenylpropan-1-ol,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8039241,Benzaldehyde,False,False,3,,,,,,,,,
+AR,DTXSID8044252,5-Methylhexanoic acid,False,False,1,,,,,,,,,
+AR,DTXSID8044753,"2,6-Dimethylhept-5-enal",False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8044832,"1,1-Dimethoxy-3,7-dimethylocta-2,6-diene",False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID8047052,Valencene,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8047056,Tridodecylamine,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID8047058,Ethyl levulinate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID8047189,Decyl acetate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8047420,4-(4-Hydroxy-3-methoxyphenyl)-2-butanone,False,False,1,False,1.0,False,1.0,1.0,0.0,,,
+AR,DTXSID8047426,dl-Carvone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8047474,"1,8-Octanedithiol",False,False,1,,,,,,,,,
+AR,DTXSID8047551,epsilon-Decalactone,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8047684,Phenethyl tiglate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID8047686,(3aR)-(+)-Sclareolide,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID8047713,Anisyl propionate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID8047717,4-Methyl-1-phenyl-2-pentanol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID9020580,Dulcin,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID9020584,Ethanol,False,False,3,,,,,,,,,
+AR,DTXSID9020667,Glycine,False,False,3,,,,,,,,,
+AR,DTXSID9021633,2-Methylpentanoic acid,False,False,3,,,,,,,,,
+AR,DTXSID9021635,2-Methylpropanal,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9021685,"2,6,6-Trimethyl-2-cyclohexene-1,4-dione",False,False,3,,,,,,,,,
+AR,DTXSID9021762,2-Butanol,False,False,3,,,,,,,,,
+AR,DTXSID9021924,Pyridine,False,False,1,,,,,,,,,
+AR,DTXSID9021974,4-Isopropylbenzaldehyde,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9022520,Ethyl cinnamate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9023419,Paraldehyde,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID9025035,7-Diethylamino-4-methylcoumarin,True,False,3,True,2.0,True,2.0,1.0,0.0,,,
+AR,DTXSID9025534,Menthofuran,False,False,1,,,,,,,,,
+AR,DTXSID9025588,6-Methyl coumarin,False,False,1,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID9025611,2-Methylfuran,False,False,1,,,,,,,,,
+AR,DTXSID9025873,Phenoxyacetic acid,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9026710,1-Methoxy-4-methylbenzene,False,False,3,,,,,,,,,
+AR,DTXSID9026926,1-Tetradecanol,False,False,1,False,1.0,False,1.0,0.0,0.0,0.0143,0.0,False
+AR,DTXSID9027104,"Hexadecanoic acid, 1-methylethyl ester",False,False,3,,,,,,,,,
+AR,DTXSID9035206,Diallyl disulfide,False,False,3,,,,,,,,,
+AR,DTXSID9044241,2-Methylhexanoic acid,False,False,3,,,,,,,,,
+AR,DTXSID9047091,1-Phenylethyl propionate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9047093,Methyl 2-octynoate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9047095,Ethyl hydrocinnamate,False,False,3,False,0.0,False,0.0,0.0,0.0,,,
+AR,DTXSID9047203,Phenoxyethyl propionate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9047411,3-Phenylpropyl cinnamate,False,False,3,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9047417,4-Hydroxy-5-methyl-3-furanone,False,False,3,,,,,,,,,
+AR,DTXSID9047677,2-Methyldihydrofuran-3(2H)-one,False,False,3,,,,,,,,,
+AR,DTXSID9047679,2-Pentylfuran,False,False,1,False,1.0,False,1.0,0.0,0.0,,,
+AR,DTXSID9047702,2-Propylphenol,False,False,3,False,0.0,False,0.0,0.0,0.0,,,

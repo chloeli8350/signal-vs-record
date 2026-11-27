@@ -1,0 +1,25 @@
+gene,reference_group,measure,n_chemicals,n_positive,proportion,ci_lo,ci_hi,reference_chemicals_in_population
+ESR1,literature positive,study strict activity,12,3,0.25,0.055,0.572,73
+ESR1,literature positive,study unfiltered activity,12,3,0.25,0.055,0.572,73
+ESR1,literature positive,EPA pathway model AUC>=0.1,35,4,0.114,0.032,0.267,73
+ESR1,literature positive,CTD record (any type),25,5,0.2,0.068,0.407,73
+ESR1,of which higher potency,study strict activity,0,0,,,,5
+ESR1,of which higher potency,study unfiltered activity,0,0,,,,5
+ESR1,of which higher potency,EPA pathway model AUC>=0.1,4,0,0.0,0.0,0.602,5
+ESR1,of which higher potency,CTD record (any type),2,0,0.0,0.0,0.842,5
+ESR1,literature inactive,study strict activity,35,1,0.029,0.001,0.149,402
+ESR1,literature inactive,study unfiltered activity,36,2,0.056,0.007,0.187,402
+ESR1,literature inactive,EPA pathway model AUC>=0.1,168,1,0.006,0.0,0.033,402
+ESR1,literature inactive,CTD record (any type),53,12,0.226,0.123,0.362,402
+AR,literature positive,study strict activity,2,1,0.5,0.013,0.987,4
+AR,literature positive,study unfiltered activity,2,1,0.5,0.013,0.987,4
+AR,literature positive,EPA pathway model AUC>=0.1,2,2,1.0,0.158,1.0,4
+AR,literature positive,CTD record (any type),3,1,0.333,0.008,0.906,4
+AR,of which higher potency,study strict activity,0,0,,,,0
+AR,of which higher potency,study unfiltered activity,0,0,,,,0
+AR,of which higher potency,EPA pathway model AUC>=0.1,0,0,,,,0
+AR,of which higher potency,CTD record (any type),0,0,,,,0
+AR,literature inactive,study strict activity,78,0,0.0,0.0,0.046,252
+AR,literature inactive,study unfiltered activity,78,0,0.0,0.0,0.046,252
+AR,literature inactive,EPA pathway model AUC>=0.1,4,0,0.0,0.0,0.602,252
+AR,literature inactive,CTD record (any type),136,5,0.037,0.012,0.084,252
