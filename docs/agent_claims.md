@@ -31,6 +31,10 @@ should be treated as abandoned — take it over and carry on.
 |---|---|---|---|---|
 | DONE | 2026-11-26 03:00 | chat session (manual) | CLAUDE.md, docs/methodology.md, docs/FILE_MANIFEST.md, .claude/agents/*, scripts/git-hooks/* | merged to main as `d940311` |
 | DONE | 2026-11-26 15:40 | pipeline-audit (chat session) | read-only audit of main vs docs/methodology.md and docs/decision_log.md | findings added to docs/FILE_MANIFEST.md, pushed as `pipeline-audit-findings` branch |
-| OPEN | 2026-11-26 16:55 | chat session (manual) | docs/decision_log.md (Amendment L), docs/FILE_MANIFEST.md, CLAUDE.md pipeline table, scripts/17_posthoc_extension.py (new) | in progress |
+| DONE | 2026-11-26 16:55 | chat session (manual) | docs/decision_log.md (Amendment L), docs/FILE_MANIFEST.md, CLAUDE.md pipeline table, scripts/17_posthoc_extension.py (new) | step 17 run and committed 2026-11-27; closed in the 2026-11-27 housekeeping pass |
 | DONE | 2026-11-26 17:20 | chat session (manual) | docs/competition_rules.md (new), CLAUDE.md known-open-items, paper/manuscript.md, paper/methods_results_draft.md | merged to main; manuscript.md sections 2.3-2.7, 3.1-3.5 filled with verified numbers |
 | DONE | 2026-11-26 17:55 | chat session (manual) | paper/manuscript.md (Discussion skeleton), paper/abstract.md (new) | merged to main |
+| DONE | 2026-11-27 | Claude (cloud session) | steps 18-20 (scripts/18-20, results/step18-20), Amendments M and N, docs/data_dictionary.csv, requirements.txt, tests/ | on main; entries added after the fact in the 2026-11-27 housekeeping pass |
+| DONE | 2026-11-27 | agents 21A-21D (four subagents) | scripts/21a-21d_*, results/step21a-21d_* only (scope fixed in docs/novel_analysis_registry.csv) | commits c2c7afa, cd71cac, 56ee97c, 843daca |
+| DONE | 2026-11-26 | Claude (local VS Code session) | steps 22-23, Amendment O, ER/AR files | commits 9e64361..b60067a on main |
+| DONE | 2026-11-27 | Claude (cloud session) | steps 24-25, decision-log housekeeping, manuscript 3.6-3.7, draft amendments finalized | on main |

@@ -158,6 +158,8 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 ---
 
+*Activity-definition variants (8.1, 9.4).* Weighting by endpoints instead of assay families gave the same estimate (risk difference 0.067, 0.035 to 0.115), because almost every observation rests on one assay family. Requiring at least two active endpoints left only 10 active observations (2 with a CTD record) and an imprecise estimate (0.188, -0.013 to 0.489). Only 87 of 6,115 observations involve more than one redundancy group, so a redundancy adjustment cannot change the picture (results/step25_activity_variants.csv).
+
 *Detectable effect size (post hoc).* A simulation that keeps the observed design (6,115 observations, 523 chemicals, 222 active) and re-draws the CTD outcome of active observations suggests the Primary + Related comparison had 80% power to detect a true risk difference of about 0.03 if outcomes were independent across a chemical's observations, and about 0.07 to 0.08 if they were moderately correlated within chemical (intra-chemical correlation 0.3). Smaller true differences would often be missed (results/step24_power.csv). This describes the design; it is not a power calculation for the observed result.
 
 ## 3.7 Post-hoc extensions (Amendments L and N)
