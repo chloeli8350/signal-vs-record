@@ -35,3 +35,6 @@ Read `CLAUDE.md`, the tail of `docs/decision_log.md` (Amendments L, M, N and the
 
 ## Starter prompt for the new chat
 > Read docs/HANDOFF.md, CLAUDE.md, and the tail of docs/decision_log.md. Then: (1) create and push the step17-step20 tags using the commands in HANDOFF.md; (2) run the Tier 2 identity-sensitivity analysis using the raw files in data/raw/toxcast (log it as a new amendment, keep Tier 1 outputs untouched); (3) look for ER/AR reference chemicals from public sources and finish the 9.3 case study if possible; (4) commit and push everything to main.
+
+## Update 2026-11-26 (local session)
+Open items 1 (tags), 2 (Tier 2), 3 (missing ToxCast file) and 4 (ER/AR) are done: see the Amendment O entries in `docs/decision_log.md`. Items 5 and 6 remain.

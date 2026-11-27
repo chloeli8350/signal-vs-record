@@ -146,6 +146,16 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 *Exploratory models.* The within-chemical association between activity and CTD representation was not clearly different from no association (odds ratio per 0.10 increase in A: 1.10, 95% CI 0.97 to 1.23 in the mixed model; 1.04, 0.91 to 1.18 with clustered standard errors) and did not change meaningfully when literature volume was added (Model B: 1.10, 0.98 to 1.24 mixed; same clustered estimate). The between-chemical association was positive without literature volume (mixed 1.87, 1.48 to 2.37; clustered 1.32, 1.20 to 1.45) but weakened with it (Model B mixed 1.39, 1.12 to 1.74). Literature volume was strongly associated with CTD representation (Model D, binary active flag: odds ratio per SD 3.52, 2.44 to 5.08 in the mixed model; 2.02, 1.73 to 2.36 clustered), whereas the number of curated genes added little (Model C clustered: 0.90, 0.51 to 1.56). The two model types disagreed most on the binary active indicator (Model D mixed: active OR 3.64, 1.28 to 10.36; clustered: 1.08, 0.30 to 3.85); the mixed models' gene random-effect variance is very large relative to the chemical random effect across all four model specifications (a separation-like pattern — see Amendment L's motivation for the post-hoc extension), so these estimates are treated as unstable (Figure 3). All model results are exploratory.
 
+## 3.6 Sensitivity and validation analyses (post hoc)
+
+*Chemical identity (methodology 8.4).* Excluding the FDA-flagged chemicals (Primary + Related risk difference 0.057, 95% CI 0.029 to 0.096) or keeping only identifier-confirmed CTD links (0.055, 0.026 to 0.100) did not change the direction of the main result. Of 221 Tier 2 chemicals, 25 met the analysis criteria (362 analyzable Primary + Related observations). None of their 15 active observations had a compatible CTD record, compared with 3 of 347 not-active observations (risk difference -0.009, -0.019 to 0.000). Pooling Tier 1 and Tier 2 gave 0.062 (0.031 to 0.104). The Tier 2 group is too small to support a separate conclusion.
+
+*Model specification (8.5).* The within-chemical odds ratio per 0.10 increase in A was 1.10 (crossed mixed model), 1.04 (conditional logistic by chemical with gene-clustered errors) and 1.04 (two-way clustered logistic); all intervals included 1.
+
+*Computational validation (9.1).* All 11 internal checks passed. Rerunning the frozen processing scripts from the registered ToxCast file reproduced all 133,662 Tier 1 endpoint states and all 12,151 observations with no mismatches in activity, endpoint counts or CTD outcome.
+
+*ER/AR reference check (9.3).* EPA's literature reference calls covered 475 study chemicals for ER and 256 for AR, mostly as inactive. Among chemicals also measured on ESR1 in this study, 3 of 12 literature-positive chemicals were active compared with 1 of 35 literature-inactive chemicals; for AR the figures were 1 of 2 and 0 of 78. None of the higher-potency reference chemicals (5 for ER, none for AR) had an evaluable ESR1 result in this study. The agreement is in the expected direction but rests on very few positives, and it is not a validation of the CTD association.
+
 ---
 
 # 4. Discussion

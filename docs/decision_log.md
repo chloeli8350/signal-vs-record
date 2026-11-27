@@ -349,3 +349,11 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Tier 2 reporting: risk difference (strict activity) with chemical-cluster bootstrap CI, for Tier 2 alone and Tier 1 + Tier 2, both scopes. Reported whatever the result. The Tier 1 primary result is not changed.
 - ER/AR: use only EPA's literature reference lists and pathway scores shipped in the same archive (`endocrine_models/`). Report how many reference chemicals are in the study population and whether study-level ESR1/AR activity agrees with the reference call. Descriptive only.
 - AI involvement: designed, coded and run by Claude.
+
+## 2026-11-26 - Steps 22 and 23 run (Amendment O results)
+
+- Run on the student machine, which has `data/raw/`. The `mc5-6` file and three `endocrine_models/` files were extracted from EPA's v4.3 `INVITRODB_SUMMARY.zip` using partial downloads (CRC checked). The `mc5-6` SHA-256 matches the registered value exactly. The three endocrine files were added to `docs/data_versions.csv` on the same day they were first read.
+- Step 22 reproduction check: 133,662 endpoint-state rows and 12,151 observations rebuilt from raw with 0 mismatches (`results/step22_reproduction_check.csv`).
+- Step 22 Tier 2: 221 chemicals, 73 in ToxCast, 65 with evaluable Category A, 25 in the analysis population. Primary+Related risk difference: Tier 2 -0.009 (15 active, 0 CTD-positive among them), Tier 1+2 0.062 (0.031-0.104), Tier 1 0.067. Primary conclusion unchanged. This replaces the earlier statement that Tier 2 could not be estimated; step 18 outputs are left as they were.
+- Step 23: this replaces the earlier statement that no reference-chemical check was possible (that was based on a short name list). ESR1: 3/12 literature-positive vs 1/35 literature-inactive active; AR: 1/2 vs 0/78. Descriptive, few positives.
+- `__pycache__` folders committed by an earlier AI session were removed from git tracking (local files kept) and added to `.gitignore`.
