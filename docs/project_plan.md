@@ -23,7 +23,7 @@ Question: to what extent is ToxCast bioactivity associated with the presence of 
 | Nov 23 | Assay review (65 endpoints), eligibility frozen, ATAD5 correction |
 | Nov 24 | CTD crosswalk, identity exclusions, analysis-plan freeze, rescue candidates triaged |
 | Nov 25 | Identity audit, compatibility labels, observation table, steps 13 and 14 |
-| Nov 26-27 | Post hoc extensions (steps 17-21), validation, figures, manuscript, references |
+| Nov 26-27 | Post hoc extensions (steps 17-26, including the independent PubMed attention analysis), validation, figures, manuscript, references |
 | Nov 28 | Rewrite Discussion; second PubMed query; Vivek checks prior-work abstracts; PDF review |
 | Nov 29 | Mentor review (Dr. Jayasundara) [confirm] |
 | Nov 30 | Apply revisions; final read-through; format check; clean PDF |

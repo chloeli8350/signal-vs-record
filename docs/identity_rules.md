@@ -97,7 +97,7 @@ Separate classification flags must be maintained for:
 
 Keyword patterns must be predefined, documented, and applied consistently. Broad terms such as `oil` and `resin` must not automatically trigger Tier 3 without a justified classification rule.
 
-Oils (justified rule, added 2026-11-23): a record whose FDA-listed name contains the word "oil" is assigned Tier 3 under Tier 3 rule 5, because a named oil is a natural mixture (UVCB), not a single defined chemical.
+Oils (justified rule, added 2026-11-23): a record whose FDA-listed name contains the word "oil" is assigned Tier 3 under Tier 3 rule 5, because a named oil is a mixture of variable or unresolved composition (UVCB), not a single defined chemical. Applied as the whole word `oil`, case-insensitive, on `canonical_name` (162 records, all Tier 3).
 
 Keyword flags must be retained as evidence. Their effects on tier assignment must be explicitly defined before classification.
 
