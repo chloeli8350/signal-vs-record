@@ -66,10 +66,10 @@ eg = pd.read_csv(R/'step17_evidence_gap_priority.csv'); eg = eg[eg.scope_label =
 cn = pd.read_csv(root/'data/processed/chemicals_tiered_all_clean.csv', dtype=str)[['dtxsid', 'canonical_name']].drop_duplicates('dtxsid').set_index('dtxsid').canonical_name
 ae = pd.read_csv(root/'data/processed/assay_eligibility_v1.csv', dtype=str)
 gs = ae.dropna(subset=['ncbi_gene_id']).drop_duplicates('ncbi_gene_id').set_index('ncbi_gene_id').intended_target_name
-pa = pd.read_csv(root/'data/processed/pubmed_attention_v1.csv', dtype={'gid': str}).set_index(['dtxsid', 'gid']).pair_n
+pa = pd.read_csv(root/'results/step28_text_comention.csv', dtype={'gid': str}).set_index(['dtxsid', 'gid']).text_comention_n
 t5 = pd.DataFrame({'Rank': eg.rank_within_scope.astype(int), 'Chemical': eg.dtxsid.map(cn).str.title(), 'Gene': eg.gid.astype(str).map(gs),
                    'Relationship': eg.relationship, 'Activity A': eg.A_strict.round(2), 'Endpoints': eg.n_endpoints.astype(int),
-                   'PubMed papers with both': [int(pa.get((d, str(g)), -1)) for d, g in zip(eg.dtxsid, eg.gid)]})
+                   'PubMed papers mentioning both': [int(pa.get((d, str(g)), -1)) for d, g in zip(eg.dtxsid, eg.gid)]})
 
 txt = f'''# Tables
 
@@ -87,7 +87,7 @@ txt = f'''# Tables
 
 **Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.\n\n{md(t4)}
 
-**Table 5. Highest-ranked evidence-gap pairs at the strict level.** ToxCast-active chemical-gene observations with no CTD record of any kind, ranked by activity, number of endpoints and, for ties, little CTD literature. "PubMed papers with both" counts papers that mention the chemical and are about the gene (0 means none found). The full ranked list is in the project repository.\n\n{md(t5)}
+**Table 5. Highest-ranked evidence-gap pairs at the strict level.** ToxCast-active chemical-gene observations with no CTD record of any kind, ranked by activity, number of endpoints and, for ties, little CTD literature. "PubMed papers mentioning both" counts PubMed titles and abstracts that contain both the chemical name and the gene symbol (0 means none found). The full ranked list is in the project repository.\n\n{md(t5)}
 '''
 p = root/'paper'/'manuscript.md'; s = p.read_text()
 a, b = '<!-- TABLES:START -->', '<!-- TABLES:END -->'

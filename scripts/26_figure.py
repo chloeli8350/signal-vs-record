@@ -16,7 +16,7 @@ x = range(len(bands)); labels = ["None", "1-4", "5 or more"]
 ax[0].bar(x, bands.rate * 100, color=BLUE, width=0.55)
 for i, r in enumerate(bands.itertuples()):
     ax[0].text(i, r.rate * 100 + 0.5, f"{r.rate*100:.1f}%\n{int(r.ctd_same_relationship)} of {int(r.observations):,}", ha="center", va="bottom", fontsize=8, color=INK)
-ax[0].set_xticks(list(x)); ax[0].set_xticklabels(labels); ax[0].set_ylim(0, 20); ax[0].set_xlabel("Papers mentioning both the chemical and the gene")
+ax[0].set_xticks(list(x)); ax[0].set_xticklabels(labels); ax[0].set_ylim(0, 20); ax[0].set_xlabel("Papers about the gene that mention the chemical")
 ax[0].set_ylabel("Observations with a CTD record (%)"); ax[0].set_title("A. A CTD record is likelier where papers mention both", loc="left", fontsize=9)
 ax[0].yaxis.grid(True, color=GRID); ax[0].set_axisbelow(True)
 m = a[a.model.isin(["activity_only", "attention_only", "both"])].reset_index(drop=True)
