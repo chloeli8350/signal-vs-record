@@ -386,3 +386,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - **Step 25** (`scripts/25_activity_variants.py` -> `results/step25_activity_variants.csv`) closes the remaining 8.1 and 9.4 items. The strict primary reproduces step 13 (risk difference 0.067, 0.035 to 0.115). Endpoint-weighted is the same (0.067). Requiring at least 2 active endpoints leaves 10 active observations (0.188, -0.013 to 0.489). 87 of 6,115 observations involve more than one redundancy group, so redundancy adjustment cannot matter. Post hoc, after all step 13-24 results were viewed; no earlier number changes.
 - `docs/agent_claims.md`: the stale Amendment L row is closed and rows added for the work done since (steps 18-25 and agents 21A-21D).
 - **Still not doable here:** the 50-row manual audit sample needs a human or web reviewer (an AI filling it in would not be an independent audit); the CompTox spot check needs web access.
+
+## 2026-11-27 - Abstract and Discussion wording tightened (AI-assisted)
+
+- At the user's request, `paper/abstract.md` and manuscript §4.1 and §4.3 now state that agreement beyond chance is weak (kappa 0.10), the within-chemical permutation test is not clearly significant (p = 0.14; 0.074 stratified by relationship), prediction accuracy was not evaluated, the extra post hoc analyses were null (29 tests), and the design's detectable effect is about 0.03-0.08. Wording only; no analysis or number changed.
