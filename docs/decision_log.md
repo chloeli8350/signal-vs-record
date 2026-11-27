@@ -546,3 +546,6 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 ## 2026-11-27 - Abstract rewritten for strength and clarity (no analysis changes)
 - `paper/abstract.md` rewritten (about 270 words): leads with the two kinds of evidence and the gap, states the weak strict-level agreement, keeps the chemical-level result with its use-class caveat, uses the 75% direct-search figure, and ends with the evidence-gap list and the safety caution. Numbers unchanged from Results. Drafted by Claude; authors to review.
+
+## 2026-11-27 - Significance statement added (no analysis changes)
+- Added a significance sentence to the abstract, a "This question matters" paragraph to the Introduction (cites Karmaus et al., 2016 for limited toxicological evaluation of many food chemicals; the authors should confirm that sentence against the paper, since Claude only saw it in a search summary), and a "Why the findings matter" paragraph to section 4.4 (renamed "Significance, implications and future directions"). Wording only; claims kept to what the data support (suggestions for where to look, not evidence of harm). Drafted by Claude.
