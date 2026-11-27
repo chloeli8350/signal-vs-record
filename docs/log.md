@@ -24,3 +24,8 @@
 - What: second sensitivity analysis added to the 2026-11-22 cytotoxicity entry; singular wording and the script path (03_ → 07_) corrected; cytotox_crosswalk.md §6 updated.
 - Why: student decision, so methodology §4.3/§8.2 and the decision log agree.
 - Check: 07_cytotox_classify.py has no unfiltered column yet; add one (new column, nothing overwritten) when it next runs.
+
+## 2026-11-26 — README brought up to date
+- What: rewrote README.md: Parts 5-6 status and tags, v2 crosswalk counts (705 linked, 523 analysis population, 250 with human genes, 454/6,115 observations), full script run order 01-16, a "where to look first" table, open items.
+- Why: the old README said Parts 5-6 were not started, that no association had been viewed, and used the superseded v1 population (426); none of that matched the repo.
+- Check: every count in the README against results/funnel.csv, funnel_ctd_link_v2.csv and obs_table_counts.csv; that the step 16 post hoc note matches the decision log.
