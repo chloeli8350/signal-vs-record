@@ -7,7 +7,7 @@ step,stage,n_in,n_retained,n_excluded,exclusion_or_split_reason,note,status
 4,Exclude unresolved / source-qualifier identities,3441,3373,68,unresolved identity or FDA source qualifier unresolved,-> Tier 3,computed
 5,"Exclude complex materials (UVCBs: oils, extracts, gums, polymers, proteins, etc.)",3373,2941,432,not a single defined chemical,52 flagged originally + 380 moved from Tier 1 in 2026-11-22 cleanup -> Tier 3,computed
 6,"Split defined, matched chemicals into identity tiers",2941,2720,221,Tier 2: provisional CAS-format match or FDA alias support,Tier 1 = 2720 (primary set); Tier 2 = 221 (sensitivity set),computed
-7,FDA regulatory status flag (PROHIBITED / NLFG / DELISTED),2720,2697,23,not a current permitted food use (DECISION NEEDED: exclude or keep),Tier 1 flagged 23; Tier 2 flagged 3; Tier 3 flagged 3,decision_pending
+7,FDA regulatory status flag (PROHIBITED / NLFG / DELISTED),2720,2697,23,not a current permitted food use (DECISION NEEDED: exclude or keep),Tier 1 flagged 23; Tier 2 flagged 3; Tier 3 flagged 3,kept_in_primary (Amendment M; sensitivity in step16/step18)
 8,"Tier 1 chemicals with ToxCast invitrodb v4.3 hit-call data (mc5-6, Aug 2024)",2720,831,1889,no ToxCast testing for DTXSID,FILL IN after Part 2 (join on DTXSID); report Tier 1+2 separately,computed
 9,Tier 1 chemicals passing assay-eligibility filter (A/B/C classes),831,786,45,no Category A endpoint (eligibility v1.1),"786 chemicals with an evaluable Category A result; 17004 chemical-gene pairs tested, 11129 with >=1 evaluable endpoint (enter primary analysis), 935 with >=2",computed
 10,Tier 1 chemicals with CTD curated chemical-gene interactions,,,,CAS not in CTD / no curated interactions,FILL IN (join on CAS),to_fill

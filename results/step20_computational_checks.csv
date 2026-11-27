@@ -1,0 +1,12 @@
+check,passed,detail
+population is 523 chemicals,True,523
+"no duplicated observation (scope, chemical, gene, relationship)",True,
+"activity proportions within [0,1]",True,
+y and identifier_only never both 1,True,
+A_within + A_chem_mean reproduces A_strict,True,
+strict observations are a subset of Primary+Related (same chemical-gene-relationship),True,
+every analysed chemical has an accepted CTD link,True,
+every analysed chemical is Tier 1,True,
+no CTD match_basis missing,True,
+step 13 2x2 reproduced independently (primary),True,"got (6, 98, 0, 350), frozen (6, 98, 0, 350)"
+step 13 2x2 reproduced independently (primary_related),True,"got (17, 205, 59, 5834), frozen (17, 205, 59, 5834)"

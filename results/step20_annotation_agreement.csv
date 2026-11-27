@@ -1,0 +1,5 @@
+review,n,raw_agreement,kappa
+assay-class compatibility (reviewer 1 vs 2),19,0.947,0.883
+assay category review (Category A vs not),65,0.662,0.489
+identity audit first pass (reviewer 1 vs 2),60,1.0,1.0
+identity audit final labels equal to 'ok',60,1.0,
