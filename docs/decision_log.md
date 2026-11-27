@@ -339,3 +339,13 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Synthesis written as manuscript section 4.5: ToxCast activity, potency, burst-flag status and use class add no detectable information about CTD representation beyond literature volume. This is an interpretation of null, low-power results. The one tension, Amendment L step 2 (OR 1.64 given studied), is stated in the text and not resolved.
 - Not done: the `step17`-`step21` git tags could not be pushed (server returned 403 on tag pushes from this environment); they exist only locally. Push them with `git push origin --tags` from a machine where it works.
 - AI involvement: the four analyses were designed and written by Claude subagents; interpretation drafted by Claude.
+
+## 2026-11-26 - Amendment O: Tier 2 identity sensitivity (8.4) and ER/AR reference check (9.3), declared before either is run
+
+- Date note: dates here follow the local machine clock; some earlier AI-session entries are dated 2026-11-27.
+- Viewed beforehand: all Tier 1 results (steps 13-21). No Tier 2 activity or Tier 2 activity-by-CTD result, and no ER/AR reference list, had been viewed. Post hoc and exploratory.
+- Tier 2 inputs: the registered `mc5-6_winning_model_fits-flags_invitrodbv4_3_AUG2024.csv`, taken from EPA's v4.3 `INVITRODB_SUMMARY.zip` (accepted only if its SHA-256 matches `docs/data_versions.csv`), and the committed `data/processed/ctd_pubmed_counts_v1.parquet` for CTD presence. Before use, that parquet reproduced `y`, `identifier_only` and `n_human_genes` for all 12,151 Tier 1 observations with 0 mismatches. It cannot provide `y_simple` or chemical-level PubMed counts, so those are not reported for Tier 2.
+- Tier 2 rules: the frozen scripts 03, 06, 07 and 12b are run unchanged in a temporary folder, with Tier 2 chemicals in place of Tier 1; same eligibility, compatibility classes, cytotoxicity rules, identity exclusions, and accepted CTD links. The same harness is first run on Tier 1 and compared with the committed tables. Nothing frozen is overwritten.
+- Tier 2 reporting: risk difference (strict activity) with chemical-cluster bootstrap CI, for Tier 2 alone and Tier 1 + Tier 2, both scopes. Reported whatever the result. The Tier 1 primary result is not changed.
+- ER/AR: use only EPA's literature reference lists and pathway scores shipped in the same archive (`endocrine_models/`). Report how many reference chemicals are in the study population and whether study-level ESR1/AR activity agrees with the reference call. Descriptive only.
+- AI involvement: designed, coded and run by Claude.
