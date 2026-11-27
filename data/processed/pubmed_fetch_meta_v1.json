@@ -1,0 +1,11 @@
+{
+ "run_date_utc": "2026-11-27T15:50:11",
+ "pubmed_lastupdate": "2026/11/26 23:46",
+ "pubmed_count": "41508175",
+ "chemicals": 523,
+ "genes": 183,
+ "pairs": 6069,
+ "chem_name_field": "[tiab]",
+ "chunk_threshold": 9500,
+ "sleep_s": 0.4
+}
