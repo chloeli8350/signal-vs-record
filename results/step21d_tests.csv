@@ -1,0 +1,10 @@
+test,chi2,df,p,note
+global_GEE_wald_any_class_difference,2.1995256985430687,3.0,0.5320417998495124,"active obs, outcome uncurated, chemical-clustered; classes overlap"
+dark_rule_flavoring,,,,"share 0.903 CI [0.814,0.973] vs overall 0.860; dark=False"
+dark_rule_colorant,,,,"share nan CI [nan,nan] vs overall 0.860; dark=False"
+dark_rule_preservative_antimicrobial_antioxidant,,,,"share 0.839 CI [0.652,0.961] vs overall 0.860; dark=False"
+dark_rule_emulsifier_stabilizer_texturizer,,,,"share 0.933 CI [0.667,1.000] vs overall 0.860; dark=False"
+dark_rule_solvent_carrier,,,,"share nan CI [nan,nan] vs overall 0.860; dark=False"
+dark_rule_sweetener,,,,"share nan CI [nan,nan] vs overall 0.860; dark=False"
+dark_rule_nutrient,,,,"share nan CI [nan,nan] vs overall 0.860; dark=False"
+dark_rule_other,,,,"share 1.000 CI [1.000,1.000] vs overall 0.860; dark=False"
