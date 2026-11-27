@@ -543,3 +543,6 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 ## 2026-11-27 - Judge-facing project plan, timeline and budget (no analysis changes)
 - Added `paper/project_plan.md` and `paper/project_plan.pdf` (components, timeline, budget, other details; no internal file references). It supersedes `docs/project_plan.md` for submission purposes (that file is kept as the internal draft). Three `[AUTHORS: ...]` placeholders remain: AI-assistant and printing costs and total, ethics confirmation, and the mentor's first name, affiliation and role. AI involvement: drafted by Claude from the project record.
+
+## 2026-11-27 - Abstract rewritten for strength and clarity (no analysis changes)
+- `paper/abstract.md` rewritten (about 270 words): leads with the two kinds of evidence and the gap, states the weak strict-level agreement, keeps the chemical-level result with its use-class caveat, uses the 75% direct-search figure, and ends with the evidence-gap list and the safety caution. Numbers unchanged from Results. Drafted by Claude; authors to review.
