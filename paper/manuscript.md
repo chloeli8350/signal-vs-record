@@ -371,7 +371,7 @@ The second analysis (section 3.8) replaced that measure with independent PubMed 
 
 # Data and code availability
 
-Raw data are from public sources (U.S. FDA, U.S. EPA ToxCast and DSSTox, and the Comparative Toxicogenomics Database) and are not redistributed here; versions, download dates and file checksums were recorded. Analysis code, derived data tables and a dated decision log recording every analysis decision, including which were made after results were seen, are kept in a project repository [AUTHORS: add the link if it will be public, or state that it is available on request].
+Raw data are from public sources (U.S. FDA, U.S. EPA ToxCast and DSSTox, and the Comparative Toxicogenomics Database) and are not redistributed here; versions, download dates and file checksums were recorded. Analysis code, derived data tables and a dated decision log recording every analysis decision, including which were made after results were seen, are kept in a project repository and are available from the authors upon request.
 
 ---
 
@@ -389,7 +389,7 @@ Claude (Anthropic) was used as an AI assistant in this project. Each use was log
 - **Code and analyses:** Claude helped draft and run the analysis scripts (including the post hoc analyses), the figures, tables and PDF build, and the validation checks (automated tests and a validation script).
 - **Analysis plans:** Claude drafted several analysis plans and post hoc analyses (the studied-versus-confirmed analysis, the four exploratory checks, the independent-attention analysis and the use-class adjustment) at the authors' direction or request; each is marked as AI-drafted in the decision log. The research question and hypothesis were set by the authors.
 - **Literature:** Claude ran web searches to find prior work; the authors verified the references from PubMed.
-- **Writing:** The first drafts of the Discussion, the abstract and this statement were written by Claude from the decision log and the saved results, and revised by Claude as results changed. [AUTHORS: state exactly which sections you rewrote in your own words before submission.] All numbers are traceable to saved output files.
+- **Writing:** The first drafts of the Discussion, the abstract and this statement were written by Claude from the decision log and the saved results. The authors rewrote the Discussion (sections 4.1 to 4.5) in their own words. The abstract and this statement were drafted by Claude. All numbers are traceable to saved output files.
 
 ---
 
