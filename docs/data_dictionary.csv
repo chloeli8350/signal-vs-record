@@ -1,0 +1,38 @@
+column_name,type,allowed_values,definition,source_step
+scope,string,primary|primary_related,Compatibility level of the observation set (primary = strict Primary classes only; primary_related = Primary+Related),12b
+dtxsid,string,DTXSID#########,DSSTox substance identifier of the chemical,12b
+gid,string,integer string,Human NCBI (Entrez) Gene ID of the assay target,12b
+relationship,string,binding|activity|expression,Predefined relationship category supported by the assay class,12b
+n_endpoints,int,>=1,Eligible Category A endpoints contributing to the observation,12b
+n_inconclusive,int,>=0,"Endpoints with an inconclusive state (excluded from denominators, not treated as inactive)",12b
+n_flagged_active,int,>=0,Active results not counted as active under the strict definition (near/above cytotoxicity burst),12b
+n_redundancy_groups,int,>=1,Distinct redundancy groups among contributing endpoints,12b
+n_classes,int,>=1,Distinct assay classes contributing,12b
+classes,string,class ids,Assay class identifiers contributing (semicolon/comma separated),12b
+A_strict,float,0-1,"Family-balanced activity proportion, strict definition (unweighted mean of per-family proportions)",12b
+A_endpoint_strict,float,0-1,"Simple endpoint-level activity proportion, strict definition (descriptive only)",12b
+N_strict,float,>=0,Evaluable endpoint count contributing to the strict score,12b
+F_strict,float,>=0,"Number of assay families represented, strict definition",12b
+H_strict,float,>=0,"Number of active endpoints, strict definition",12b
+A_lenient,float,0-1,"Family-balanced activity proportion, lenient definition (adds actives with inconclusive cytotoxicity)",12b
+A_endpoint_lenient,float,0-1,"Endpoint-level proportion, lenient definition",12b
+N_lenient,float,>=0,"Evaluable endpoint count, lenient definition",12b
+F_lenient,float,>=0,"Families represented, lenient definition",12b
+H_lenient,float,>=0,"Active endpoints, lenient definition",12b
+A_unfiltered,float,0-1,"Family-balanced activity proportion, unfiltered for cytotoxicity",12b
+A_endpoint_unfiltered,float,0-1,"Endpoint-level proportion, unfiltered",12b
+N_unfiltered,float,>=0,"Evaluable endpoint count, unfiltered",12b
+F_unfiltered,float,>=0,"Families represented, unfiltered",12b
+H_unfiltered,float,>=0,"Active endpoints, unfiltered",12b
+y,int,0|1,Primary outcome: 1 if a qualifying human CTD record of the same relationship category exists for the chemical and gene,12b
+y_simple,int,0|1,Outcome using the simple (non-compound-interaction) CTD record filter,12b
+identifier_only,int,0|1,1 if CTD has a human record for the chemical-gene pair but none in the matching relationship category,12b
+pair_id,string,dtxsid|gid,Underlying chemical-gene pair identifier (repeated across relationship categories),12b
+analyzable_strict,bool,True|False,Observation has at least one evaluable endpoint under the strict definition,12b
+n_human_genes,float,>=0,Curated human genes for the chemical in CTD (chemical-level),12b
+n_pubmed_ids,float,>=0,"Unique PubMed IDs for the chemical in CTD (chemical-level, descriptive literature volume)",12b
+log_pubmed,float,>=0,log(1 + n_pubmed_ids),12b
+identifier_confirmed,bool,True|False,False when the CTD chemical match came from a name-based rescue rather than an identifier,12b
+match_basis,string,CAS|rescue_name|...,How the DSSTox chemical was linked to CTD,10
+A_chem_mean,float,0-1,Mean strict activity across the chemical's eligible observations (between-chemical component),12b
+A_within,float,-1..1,Observation strict activity minus the chemical mean (within-chemical component),12b

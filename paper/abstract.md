@@ -1,38 +1,9 @@
-<!-- SKELETON — Vivek to write the final prose. Structure and numbers below are pulled from
-     paper/manuscript.md (already-verified committed results); nothing here is new analysis.
-     Target length: check NCISC's actual word/character limit if one exists anywhere in your
-     submission materials — none was found in this repo, so confirm before finalizing. -->
-
 # Abstract
 
-**[1 sentence — background/motivation]**
-Food-use chemicals are evaluated by both high-throughput experimental screening (EPA ToxCast)
-and curated literature (CTD), but it is unclear how well these two evidence sources agree.
+Food-use chemicals are evaluated by both high-throughput screening (EPA ToxCast) and curated literature (CTD), but it is unclear how well the two agree. We asked whether FDA-listed food-use chemicals with stronger ToxCast bioactivity are more likely to have a compatible curated chemical-gene interaction record in CTD.
 
-**[1 sentence — research question/hypothesis]**
-This study asks whether FDA-listed food-use chemicals with stronger ToxCast bioactivity are more
-likely to have a compatible curated chemical-gene interaction record in CTD.
+The analysis population was 523 chemicals, 198 human genes and 292 gene-specific ToxCast endpoints, cross-walked to CTD binding and activity categories through 19 assay classes. The unit of analysis was the chemical-gene-relationship observation. The strict level was analyzed descriptively; the broader Primary + Related level was fitted with exploratory mixed-effects logistic models.
 
-**[2-3 sentences — methods, specific enough to be checkable]**
-[VIVEK: state the population (523 chemicals, 198 genes, 292 Category A ToxCast endpoints, 19
-assay classes cross-walked to CTD binding/activity categories), the unit of analysis (chemical-
-gene-relationship observation), and the two analytical levels (strict/Primary descriptive;
-Primary+Related exploratory mixed-effects logistic model) — in your own words, not copy-pasted
-from the Methods section.]
+At the strict level, 6 of 104 active observations had a compatible CTD record, against 0 of 350 not-active (risk difference 0.058, not distinguishable from chance). At the Primary + Related level the difference was 0.067 (95% CI 0.033 to 0.115). Within a chemical, higher relative activity showed no clear gene-specific effect (OR 1.10, 0.97 to 1.23), while literature volume strongly predicted which chemicals had CTD records (OR 3.19 per SD). Of the active observations, 84.6% (strict) and 86.0% (Primary + Related) had no CTD record of any kind.
 
-**[2-4 sentences — key results, the real numbers]**
-[VIVEK: pick the 2-3 numbers that matter most for a one-paragraph summary. Strong candidates,
-already verified in §3.5: the Primary+Related risk difference (0.067, 95% CI 0.033-0.115) between
-active and not-active observations; that 84-86% of ToxCast-active observations had no CTD record
-at all; that the within-chemical model found no clear gene-specific effect (OR 1.10, CI 0.97-1.23)
-while literature volume, not biology, best explained which chemicals had CTD records (Model D
-OR per SD 3.52 mixed / 2.02 clustered). State these as your own interpretation, not as a list.]
-
-**[1-2 sentences — what it means / limitations]**
-[VIVEK: one sentence on what you think the gap means (see §4.1-4.2 skeleton in manuscript.md),
-one sentence flagging the literature-volume confound as the main reason not to over-read "no CTD
-record" as evidence of safety.]
-
-**[Optional closing sentence — if Amendment L's evidence-gap framing is finished in time]**
-[VIVEK: only include if script 17 is run, reviewed, and you're using its results — otherwise cut
-this sentence rather than reference unfinished work.]
+ToxCast activity and curated literature overlap only weakly, and the overlap is largely explained by research attention. A missing CTD record should not be read as evidence of no effect. A post hoc evidence-gap table lists bioactive chemical-gene pairs with no curated record as candidates for future curation.

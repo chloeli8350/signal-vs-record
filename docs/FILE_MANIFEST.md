@@ -156,3 +156,9 @@ step13/14 results, so a full merge would roll back newer committed work).
   rule is sound, and whether it was influenced by already-seen results, is
   the kind of judgment call that belongs to the student) — flagging it here
   so it doesn't go unnoticed before the Dec 1 deadline.
+
+## Added 2026-11-27
+
+- `scripts/17_posthoc_extension.py`, `scripts/17_hurdle_models.R` -> `results/step17_hurdle_model.csv`, `step17_hurdle_diagnostics.csv`, `step17_hurdle_feasibility.csv`, `step17_evidence_gap_priority.csv` (`step17_obs_work.csv` is the model input). Tag `step17_results_v1`. Amendment L.
+- `docs/data_dictionary.csv` (columns of `data/processed/obs_table_v1.csv`), `requirements.txt`, `tests/test_pipeline.py`.
+- `results/compat_assay_class_inventory.csv`, `compat_ctd_vocab_counts.csv`, `compat_overlap_counts.csv` (from `backup-untracked`; outputs of 11a/11b; not re-run here), and `results/tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`, `tier1_clean_rule_flagged.csv`, `tier1_rule_flagged.csv` (tier 1 review files from `backup-untracked`).
