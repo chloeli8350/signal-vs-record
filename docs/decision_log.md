@@ -296,3 +296,12 @@ single-file encoding of the evidence-gap table is accepted as drafted, and the `
 derivation and R-subprocess approach are accepted as the reviewer verified them. The script may be
 run and `results/step17_*` committed. Amendment L remains a post-hoc extension, proposed after the
 step 13/14 results were known, with the amendment text and implementing code drafted by AI (Claude).
+
+## 2026-11-27 - Amendment L executed (step 17)
+
+- Ran `scripts/17_posthoc_extension.py` (calls `scripts/17_hurdle_models.R`) on `data/processed/obs_table_v1.csv`. Both are new; nothing frozen was changed.
+- `y_studied` = relationship-matched `y` or `identifier_only` (the two are disjoint in the data); `y_confirmed` = `y` among studied pairs. Step 1 and Step 2 both use Step 1's mean/SD for `lit` and `logN` (Amendment L decision 1). `logN` is standardized here, unlike step 14's raw `log1p(N)`, so its odds ratio is per 1 SD. A pure rescaling.
+- Feasibility (decision 2): Step 1 has 6,115 observations, 164 studied, 68 informative chemicals and 39 informative genes. Step 2 has 164 observations, 76 confirmed, 14 informative chemicals and 13 informative genes. Step 2 is therefore thin and its odds ratios are treated as exploratory only.
+- Result summary (mixed model): literature volume is the strongest predictor of being studied (OR about 5.0 per SD). Activity is not associated with being studied (within-chemical OR 1.02 per 0.10 A). Given studied, between-chemical activity is associated with a relationship-matched record (OR 1.64 per 0.10 A, CI 1.07-2.50; clustered logistic 1.35) and literature volume is inversely associated (OR 0.32). Both fits were non-singular. Gene variance is large (1.7-1.8) so separation is possible; the clustered-SE logistic is reported alongside.
+- Evidence-gap table: 88 strict and 191 Primary+Related observations are ToxCast-active with no CTD record of any kind. The single-file `rank_within_scope`/`top25` encoding is used as drafted.
+- Post hoc: proposed after the step 13/14 results were known. Code and amendment text drafted with AI assistance (Claude).

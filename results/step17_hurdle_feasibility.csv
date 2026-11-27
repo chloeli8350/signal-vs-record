@@ -1,0 +1,3 @@
+"model","observations","positives","chemicals","genes","informative_chemicals","informative_genes"
+"Step1_studied",6115,164,523,183,68,39
+"Step2_confirmed_given_studied",164,76,68,42,14,13

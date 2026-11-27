@@ -1,0 +1,5 @@
+"model","kind","singular","var_chemical","var_gene","max_abs_coef","max_se","messages"
+"Step1_studied","mixed",FALSE,2.17607379858921,1.65573779841078,6.72303701531344,1.11273820912176,""
+"Step1_studied","clustered logistic",NA,NA,NA,4.39118247277004,0.857126411784178,""
+"Step2_confirmed_given_studied","mixed",FALSE,2.34406840496711,1.83880384649804,4.92244808795435,2.16002008524817,""
+"Step2_confirmed_given_studied","clustered logistic",NA,NA,NA,2.97783410600581,0.811465348602037,""
