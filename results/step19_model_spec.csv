@@ -1,0 +1,6 @@
+"spec","term","estimate","se","OR_per_0.10","lo","hi","note"
+"crossed mixed (chemical + gene intercepts)","A_within",0.909,0.596,1.095,0.974,1.231,"within-chemical effect"
+"crossed mixed (chemical + gene intercepts)","A_chem_mean",6.275,1.209,1.873,1.478,2.374,"between-chemical effect"
+"conditional logistic by chemical, gene-clustered SE","A_within",0.392,0.608,1.04,0.923,1.172,"informative chemicals 47"
+"logistic, two-way cluster SE (chemical, gene)","A_within",0.365,0.754,1.037,0.895,1.202,"within-chemical effect"
+"logistic, two-way cluster SE (chemical, gene)","A_chem_mean",2.768,0.717,1.319,1.146,1.518,"between-chemical effect"
