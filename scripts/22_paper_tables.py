@@ -71,6 +71,20 @@ t5 = pd.DataFrame({'Rank': eg.rank_within_scope.astype(int), 'Chemical': eg.dtxs
                    'Relationship': eg.relationship, 'Activity A': eg.A_strict.round(2), 'Endpoints': eg.n_endpoints.astype(int),
                    'PubMed papers mentioning both': [int(pa.get((d, str(g)), -1)) for d, g in zip(eg.dtxsid, eg.gid)]})
 
+# Table 6: chemicals with the most ToxCast-active genes that have no CTD record (gene level)
+o6 = pd.read_csv(root/'data/processed/obs_table_v1.csv', dtype={'gid': str})
+o6 = o6[(o6.scope == 'primary_related') & (o6.N_strict > 0) & (o6.A_strict > 0) & (o6.y == 0)]
+x6 = pd.read_csv(root/'results/step28_text_comention.csv', dtype={'gid': str})[['dtxsid', 'gid', 'text_comention_n']]
+pr = o6[['dtxsid', 'gid']].drop_duplicates().merge(x6, on=['dtxsid', 'gid'])
+ch6 = pr.groupby('dtxsid').agg(genes=('gid', 'nunique'), silent=('text_comention_n', lambda v: int((v == 0).sum()))).reset_index()
+cf = pd.read_csv(root/'data/processed/chemicals_tiered_all_clean.csv', dtype=str)[['dtxsid', 'canonical_name', 'fda_status_flag']].drop_duplicates('dtxsid').set_index('dtxsid')
+uc = pd.read_csv(root/'results/step27_use_class.csv').set_index('dtxsid').use3
+ch6 = ch6.sort_values(['genes', 'silent'], ascending=False).head(10)
+lab6 = {'flavoring': 'flavoring', 'other_known': 'other known use', 'unknown': 'unknown'}
+t6 = pd.DataFrame({'Chemical': ch6.dtxsid.map(cf.canonical_name).str.title(), 'Active genes with no CTD record': ch6.genes,
+                   'Of these, no PubMed paper mentioning both': ch6.silent, 'FDA use class': ch6.dtxsid.map(uc).map(lab6),
+                   'FDA status flag': ch6.dtxsid.map(cf.fda_status_flag).fillna('none').str.replace('_', ' ').str.lower()})
+
 txt = f'''# Tables
 
 **Table 1. Chemical identity and ToxCast funnel.** The 221 "excluded" at the tier split are Tier 2 (kept for sensitivity analysis), and the 23 regulatory-flagged chemicals are kept in the primary analysis. The final analysis population (523 chemicals) is described in section 3.1.
@@ -88,6 +102,8 @@ txt = f'''# Tables
 **Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.\n\n{md(t4)}
 
 **Table 5. Highest-ranked evidence-gap pairs at the strict level.** ToxCast-active chemical-gene observations with no CTD record of any kind, ranked by activity, number of endpoints and, for ties, little CTD literature. "PubMed papers mentioning both" counts PubMed titles and abstracts that contain both the chemical name and the gene symbol (0 means none found). The full ranked list is in the project repository.\n\n{md(t5)}
+
+**Table 6. Chemicals with the most ToxCast-active genes that have no CTD record.** Counts are gene targets within this study's 198-gene panel; \"no PubMed paper mentioning both\" uses the direct title-and-abstract search. This is a list of where evidence is thinnest, not a ranking of hazard: broadly active chemicals such as curcumin may partly reflect assay interference, and activity is in vitro screening activity.\n\n{md(t6)}
 '''
 p = root/'paper'/'manuscript.md'; s = p.read_text()
 a, b = '<!-- TABLES:START -->', '<!-- TABLES:END -->'

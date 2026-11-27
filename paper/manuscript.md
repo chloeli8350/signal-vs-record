@@ -188,7 +188,7 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 ## 3.7 Post hoc extensions
 
-*Studied versus confirmed.* Literature volume was the strongest predictor of a pair being studied at all (odds ratio 5.03 per SD, 95% CI 3.63 to 6.96; 164 of 6,115 observations). Activity was not clearly associated with being studied in the mixed model (within-chemical OR 1.02 per 0.10 A, 0.94 to 1.11; between-chemical 1.12, 0.90 to 1.40), although the chemical-clustered logistic model found a small inverse between-chemical association (0.85, 0.77 to 0.94), so this null is model-dependent. Among the 164 studied observations (68 chemicals, 76 with a relationship-matched record), between-chemical activity was associated with a matching record (OR 1.64 per 0.10 A, 1.07 to 2.50; clustered logistic 1.35), within-chemical activity was not (0.99, 0.84 to 1.16), and literature volume was inversely associated (0.32, 0.13 to 0.75). This second step is thin (14 informative chemicals, 13 informative genes) and is exploratory only. The evidence-gap list contains 88 strict and 191 Primary + Related observations that are ToxCast-active with no CTD record of any kind; its top entries are in Table 5.
+*Studied versus confirmed.* Literature volume was the strongest predictor of a pair being studied at all (odds ratio 5.03 per SD, 95% CI 3.63 to 6.96; 164 of 6,115 observations). Activity was not clearly associated with being studied in the mixed model (within-chemical OR 1.02 per 0.10 A, 0.94 to 1.11; between-chemical 1.12, 0.90 to 1.40), although the chemical-clustered logistic model found a small inverse between-chemical association (0.85, 0.77 to 0.94), so this null is model-dependent. Among the 164 studied observations (68 chemicals, 76 with a relationship-matched record), between-chemical activity was associated with a matching record (OR 1.64 per 0.10 A, 1.07 to 2.50; clustered logistic 1.35), within-chemical activity was not (0.99, 0.84 to 1.16), and literature volume was inversely associated (0.32, 0.13 to 0.75). This second step is thin (14 informative chemicals, 13 informative genes) and is exploratory only. The evidence-gap list contains 88 strict and 191 Primary + Related observations that are ToxCast-active with no CTD record of any kind; its top entries are in Table 5, and Table 6 summarizes it by chemical.
 
 *Four exploratory questions.* Literature-adjusted expected representation, potency, cytotoxicity-burst concordance and food-use class each showed no clear effect (29 tests in total, none significant). (i) Using only literature volume, chemical gene counts and relationship type, the expected representation of ToxCast-active observations (observed 14.0%, expected 15.3% for any CTD record) did not differ from not-active ones (mean residual difference -0.014, 95% CI -0.102 to 0.122). (ii) Among active observations, potency was unrelated to representation (adjusted OR 1.09 per log10 AC50, 0.54 to 2.18; 17 CTD-positive observations). (iii) Hits flagged as near or above the cytotoxicity burst (n = 40) were represented like not-active observations (2.5% versus 2.3% for any record), not like gene-specific actives (14.0%), and the adjusted gene-specific effect was not significant. (iv) The uncurated share of active observations was similar across FDA technical-effect classes (flavoring 90.3%, preservative 83.9%, emulsifier 93.3% versus 86.0% overall), with no class meeting the pre-stated evidence-dark rule. These are null results from small samples and do not rule out modest effects.
 
@@ -222,7 +222,7 @@ The mixed models show where the difference comes from. Within a chemical, a gene
 
 Of the active observations, 88 of 104 (84.6%) at the strict level and 191 of 222 (86.0%) at the Primary + Related level had no CTD record of any kind for the chemical-gene pair. A ToxCast hit with no curated footprint can mean an understudied real effect, an assay artifact, or an effect that is real but not curated, and this study cannot tell these apart. It can only show that the experimental signal is largely absent from the curated literature. The PubMed check (section 3.8) narrows this somewhat: 154 of the 205 such observations (75%) had no title or abstract mentioning both the chemical and the gene, which points to unstudied pairs more than to overlooked ones, although about a quarter were co-mentioned, and a name search can miss papers. Among the active observations, the identifier-only ones (10 at strict level, 14 at Primary + Related) have a record for the pair, but not of the matching relationship type. We count them as studied but not confirmed.
 
-The two-part analysis in section 3.7 (post hoc, exploratory) separates "never studied" from "studied but not confirmed". Being studied was driven by literature volume (OR about 5 per SD) and was not associated with activity (within-chemical OR 1.02). Given that a pair was studied, between-chemical activity was associated with a matching record (OR 1.64 per 0.10 A, 1.07 to 2.50; chemical-clustered 1.35), while literature volume was inversely associated (OR 0.32). The second part rests on 164 studied observations and 14 informative chemicals, so it is a hypothesis for follow-up rather than a finding. Because "studied" there meant having a CTD record and literature volume was counted from CTD records, the first part of that analysis is partly circular, and the independent analysis in section 3.8 is the more reliable test. The evidence-gap list contains 88 strict and 191 Primary + Related ToxCast-active observations with no CTD record, ranked by activity, endpoint count and literature volume; Table 5 shows the top ten strict-level pairs as candidates for future curation.
+The two-part analysis in section 3.7 (post hoc, exploratory) separates "never studied" from "studied but not confirmed". Being studied was driven by literature volume (OR about 5 per SD) and was not associated with activity (within-chemical OR 1.02). Given that a pair was studied, between-chemical activity was associated with a matching record (OR 1.64 per 0.10 A, 1.07 to 2.50; chemical-clustered 1.35), while literature volume was inversely associated (OR 0.32). The second part rests on 164 studied observations and 14 informative chemicals, so it is a hypothesis for follow-up rather than a finding. Because "studied" there meant having a CTD record and literature volume was counted from CTD records, the first part of that analysis is partly circular, and the independent analysis in section 3.8 is the more reliable test. The evidence-gap list contains 88 strict and 191 Primary + Related ToxCast-active observations with no CTD record, ranked by activity, endpoint count and literature volume; Table 5 shows the top ten strict-level pairs as candidates for future curation, and Table 6 shows the chemicals with the most unstudied active targets, led by curcumin (64 active genes with no CTD record), octyl gallate (18) and sodium lauryl sulfate (11).
 
 ## 4.3 Limitations
 
@@ -254,7 +254,7 @@ The two-part analysis in section 3.7 (post hoc, exploratory) separates "never st
 
 Experimental bioactivity and curated literature evidence overlap only weakly for these chemicals. What overlap there is reflects chemical-level bioactivity and literature availability together, not gene-specific agreement. Neither source should be read alone: ToxCast hits without literature may mark understudied chemicals, and a lack of literature should not be read as a lack of activity. The two-part analysis suggests that regulators and curators could treat "never studied" and "studied but unconfirmed" separately.
 
-A concrete next step is the evidence-gap priority list (Table 5 shows its top entries), which other groups could apply to flag specific bioactive but uncurated chemical-gene pairs for review. Future work could also add more assays per gene and use updated CTD releases.
+A concrete next step is the evidence-gap priority list (Tables 5 and 6 show its top entries, by pair and by chemical), which other groups could apply to flag specific bioactive but uncurated chemical-gene pairs for review. Future work could also add more assays per gene and use updated CTD releases.
 
 ## 4.5 Does attention explain the overlap? Exploratory checks
 
@@ -337,6 +337,21 @@ The second analysis (section 3.8) replaced that measure with independent PubMed 
 | 8 | Benzenethiol | SERPINA7 | binding | 1.0 | 1 | 0 |
 | 9 | Furfural | PTPN13 | activity | 1.0 | 1 | 0 |
 | 10 | Octyl Gallate | CYP1A2 | activity | 1.0 | 1 | 0 |
+
+**Table 6. Chemicals with the most ToxCast-active genes that have no CTD record.** Counts are gene targets within this study's 198-gene panel; "no PubMed paper mentioning both" uses the direct title-and-abstract search. This is a list of where evidence is thinnest, not a ranking of hazard: broadly active chemicals such as curcumin may partly reflect assay interference, and activity is in vitro screening activity.
+
+| Chemical | Active genes with no CTD record | Of these, no PubMed paper mentioning both | FDA use class | FDA status flag |
+|---|---|---|---|---|
+| Curcumin | 64 | 31 | unknown | none |
+| Octyl Gallate | 18 | 18 | other known use | none |
+| Sodium Lauryl Sulfate | 11 | 11 | other known use | none |
+| Nordihydroguaiaretic Acid | 7 | 5 | other known use | prohibited with exceptions |
+| Heptylparaben | 6 | 6 | other known use | none |
+| Ethoxyquin | 6 | 6 | other known use | none |
+| Farnesol | 6 | 4 | flavoring | none |
+| Butyl P-Hydroxybenzoate | 5 | 5 | flavoring | none |
+| 4-Methyl-7-Diethylaminocoumarin | 5 | 5 | unknown | none |
+| Ext. D&C Blue No. 1 | 4 | 4 | unknown | none |
 
 <!-- TABLES:END -->
 
