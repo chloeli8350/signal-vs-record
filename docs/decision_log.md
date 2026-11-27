@@ -379,3 +379,8 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 ## 2026-11-27 - Manuscript tables (no analysis changes)
 - Added `scripts/22_paper_tables.py`, which writes Tables 1-3 into `paper/manuscript.md` from `results/funnel.csv`, `step13_2x2.csv` and `step14_models.csv` (no new analysis; numbers match the Results text). Drafted by Claude; authors to check.
+
+## 2026-11-27 - Correction: identity cleanup did NOT use ToxCast data; AI-use statement; reviewer order
+- CORRECTION to the entry above ("cleanup DID use ToxCast information"): the author clarified that the cleanup used identity information only (FDA names, CAS numbers, DSSTox records; DSSTox is the EPA chemical registry that ToxCast also uses) and that no ToxCast assay results were used or viewed. `clean.py` and `detect.py` contain no reference to ToxCast data (grep, this session). The earlier "yes" was a misreading of the question. The paper (section 2.3) now says this. Author statements, not independently verifiable here: 22 CAS numbers moved by hand, each with a written reason, chosen from substance identity alone.
+- AI-use statement kept; only the "[AUTHOR TO CONFIRM]" placeholder line was removed at the author's request. Who rewrote the Discussion should be stated in it.
+- Assay review order: the author states Chloe reviewed first, then Vivek, and no AI model took part. The committed file labels reviewer 1 = Vivek, reviewer 2 = Chloe. The labels are not reconciled; the paper says "two human reviewers" without an order.
