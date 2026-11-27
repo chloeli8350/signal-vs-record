@@ -416,3 +416,6 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Added methods citations (checked by web search at abstract level, not opened): Bates et al. 2015 (lme4), Grulke et al. 2019 (DSSTox), Richard et al. 2016 (ToxCast landscape; author list truncated to "others" in `references.bib`), R Core Team 2024. The clustered standard errors use the R packages sandwich and survival; they are not cited.
 - Added an Acknowledgments section naming the mentor, Dr. Jayasundara (first name and affiliation still needed). Added `docs/project_plan.md` (draft; bracketed items need the authors).
 - A spell check found no misspellings beyond "analysed"; no full grammar edit was done.
+
+## 2026-11-27 - Rubric fixes (no analysis changes)
+- Rewrote `paper/abstract.md` around the main claim (agreement is weak and tracks research attention; a missing record is not evidence of no effect); numbers unchanged from the Results. Added a hypothesis rationale paragraph to the Introduction and a "Controls and repeated trials" paragraph to section 2.7. Added `docs/portfolio_index.md`. Wording drafted by Claude; authors to review.
