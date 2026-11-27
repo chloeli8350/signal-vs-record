@@ -8,7 +8,7 @@ head, rest = ms.split('---', 1)
 rest = re.sub(r'# 6\. References.*?(?=\n---|\*\*Research interpretation)', '# 6. References\n\n::: {#refs}\n:::\n\n', rest, flags=re.S)
 meta = '---\nbibliography: references.bib\nnocite: "@*"\ncss: style.css\n---\n\n'
 (here/'_build.md').write_text(meta + head + '\n' + ab + '\n---' + rest)
-(here/'style.css').write_text('body{font-family:Georgia,serif;font-size:11pt;line-height:1.45;max-width:7in;margin:auto}h1{font-size:16pt}h2{font-size:13pt}img{max-width:100%}figure{page-break-inside:avoid}code{font-size:9pt}')
+(here/'style.css').write_text('body{font-family:Georgia,serif;font-size:11pt;line-height:1.45;max-width:7in;margin:auto}h1{font-size:16pt}h2{font-size:13pt}img{max-width:100%}figure{page-break-inside:avoid}code{font-size:9pt}table{font-size:8.5pt;border-collapse:collapse;margin:6px 0 14px}th,td{padding:2px 6px;border-bottom:1px solid #ddd;text-align:left;vertical-align:top}tr{page-break-inside:avoid}')
 subprocess.run(['pandoc','_build.md','-s','--citeproc','--embed-resources','--resource-path=.','-o','_build.html'],cwd=here,check=True)
 chrome = shutil.which('chromium') or shutil.which('google-chrome') or next(pathlib.Path('/opt/pw-browsers').glob('chromium-*/chrome-linux*/chrome'))
 subprocess.run([str(chrome),'--headless','--no-sandbox','--disable-gpu','--no-pdf-header-footer',f'--print-to-pdf={here/"manuscript.pdf"}',(here/'_build.html').as_uri()],check=True)

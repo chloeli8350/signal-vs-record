@@ -272,36 +272,37 @@ The second analysis (section 3.8) replaced that measure with independent PubMed 
 | Match to a single DSSTox record (exact CAS, or exact after CAS-format normalization) | 3,495 | 3,441 | 54 |
 | Exclude unresolved / source-qualifier identities | 3,441 | 3,373 | 68 |
 | Exclude complex materials (UVCBs: oils, extracts, gums, polymers, proteins, etc.) | 3,373 | 2,941 | 432 |
-| Split defined, matched chemicals into identity tiers | 2,941 | 2,720 | 221 |
-| FDA regulatory status flag (PROHIBITED / NLFG / DELISTED) | 2,720 | 2,697 | 23 |
+| Split defined, matched chemicals into identity tiers (Tier 1 primary, Tier 2 sensitivity) | 2,941 | 2,720 | 221 to Tier 2 (kept for sensitivity analysis) |
+| FDA regulatory-status flag (PROHIBITED, NLFG or DELISTED): flagged, not excluded | 2,720 | 2,720 | 0 (23 flagged, kept) |
 | Tier 1 chemicals with ToxCast invitrodb v4.3 hit-call data (mc5-6, Aug 2024) | 2,720 | 831 | 1,889 |
-| Tier 1 chemicals passing assay-eligibility filter (A/B/C classes) | 831 | 786 | 45 |
+| Tier 1 chemicals with at least one eligible gene-specific (Category A) ToxCast endpoint | 831 | 786 | 45 |
+| Analysis population: eligible ToxCast result, accepted CTD link, no identity exclusion | 786 | 523 | 263 (no accepted CTD link, or identity exclusion) |
 
 **Table 2. Agreement between ToxCast activity and a compatible CTD record.** Cells show observations with a compatible CTD record over all observations in the group; confidence intervals are chemical-clustered bootstrap intervals.
 
 | Level | Activity definition | Obs. | CTD record, active | CTD record, not active | Risk difference | Bootstrap 95% CI | Cohen kappa |
 |---|---|---|---|---|---|---|---|
-| Strict (Primary classes) | strict | 454 | 6 / 104 | 0 / 350 | 0.058 | 0.000 to 0.127 | 0.09 |
-| Strict (Primary classes) | lenient | 533 | 7 / 183 | 0 / 350 | 0.038 | 0.007 to 0.068 | 0.05 |
-| Strict (Primary classes) | unfiltered | 605 | 9 / 255 | 0 / 350 | 0.035 | 0.004 to 0.071 | 0.04 |
-| Primary + Related (exploratory) | strict | 6,115 | 17 / 222 | 59 / 5,893 | 0.067 | 0.033 to 0.115 | 0.10 |
-| Primary + Related (exploratory) | lenient | 6,867 | 33 / 1001 | 59 / 5,866 | 0.023 | 0.010 to 0.036 | 0.04 |
-| Primary + Related (exploratory) | unfiltered | 7,213 | 50 / 1360 | 58 / 5,853 | 0.027 | 0.013 to 0.042 | 0.04 |
+| Strict | strict | 454 | 6 / 104 | 0 / 350 | 0.058 | 0.000 to 0.127 | 0.09 |
+| Strict | lenient | 533 | 7 / 183 | 0 / 350 | 0.038 | 0.007 to 0.068 | 0.05 |
+| Strict | unfiltered | 605 | 9 / 255 | 0 / 350 | 0.035 | 0.004 to 0.071 | 0.04 |
+| Primary + Related | strict | 6,115 | 17 / 222 | 59 / 5,893 | 0.067 | 0.033 to 0.115 | 0.10 |
+| Primary + Related | lenient | 6,867 | 33 / 1,001 | 59 / 5,866 | 0.023 | 0.010 to 0.036 | 0.04 |
+| Primary + Related | unfiltered | 7,213 | 50 / 1,360 | 58 / 5,853 | 0.027 | 0.013 to 0.042 | 0.04 |
 
 **Table 3. Exploratory models of CTD representation (Primary + Related level).** Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. Estimates are unstable; see Limitations.
 
 | Model | Term | Mixed model OR (95% CI) | Logistic, clustered SE OR (95% CI) |
 |---|---|---|---|
-| A main | Within-chemical activity (per 0.10) | 1.10 (0.97-1.23) | 1.04 (0.91-1.18) |
-| A main | Between-chemical activity (per 0.10) | 1.87 (1.48-2.37) | 1.32 (1.20-1.45) |
-| B plus literature | Within-chemical activity (per 0.10) | 1.10 (0.98-1.24) | 1.05 (0.91-1.22) |
-| B plus literature | Between-chemical activity (per 0.10) | 1.39 (1.12-1.74) | 0.96 (0.82-1.11) |
-| B plus literature | Literature volume (per SD) | 3.19 (2.21-4.60) | 2.15 (1.75-2.64) |
-| C plus lit genes | Within-chemical activity (per 0.10) | 1.10 (0.98-1.24) | 1.06 (0.91-1.22) |
-| C plus lit genes | Between-chemical activity (per 0.10) | 1.39 (1.11-1.73) | 0.95 (0.79-1.14) |
-| C plus lit genes | Literature volume (per SD) | 3.78 (1.81-7.90) | 2.38 (1.26-4.47) |
-| D binary active | ToxCast-active (binary) | 3.64 (1.28-10.36) | 1.08 (0.30-3.85) |
-| D binary active | Literature volume (per SD) | 3.52 (2.44-5.08) | 2.02 (1.73-2.36) |
+| A: activity only | Within-chemical activity (per 0.10) | 1.10 (0.97-1.23) | 1.04 (0.91-1.18) |
+| A: activity only | Between-chemical activity (per 0.10) | 1.87 (1.48-2.37) | 1.32 (1.20-1.45) |
+| B: + CTD literature volume | Within-chemical activity (per 0.10) | 1.10 (0.98-1.24) | 1.05 (0.91-1.22) |
+| B: + CTD literature volume | Between-chemical activity (per 0.10) | 1.39 (1.12-1.74) | 0.96 (0.82-1.11) |
+| B: + CTD literature volume | Literature volume (per SD) | 3.19 (2.21-4.60) | 2.15 (1.75-2.64) |
+| C: + literature volume and gene count | Within-chemical activity (per 0.10) | 1.10 (0.98-1.24) | 1.06 (0.91-1.22) |
+| C: + literature volume and gene count | Between-chemical activity (per 0.10) | 1.39 (1.11-1.73) | 0.95 (0.79-1.14) |
+| C: + literature volume and gene count | Literature volume (per SD) | 3.78 (1.81-7.90) | 2.38 (1.26-4.47) |
+| D: binary activity + literature volume | ToxCast-active (binary) | 3.64 (1.28-10.36) | 1.08 (0.30-3.85) |
+| D: binary activity + literature volume | Literature volume (per SD) | 3.52 (2.44-5.08) | 2.02 (1.73-2.36) |
 
 **Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.
 
@@ -317,6 +318,21 @@ The second analysis (section 3.8) replaced that measure with independent PubMed 
 | M3: + gene and pair attention | Chemical attention (per SD) | 1.31 (0.87-1.98) | 0.92 (0.63-1.33) |
 | M3: + gene and pair attention | Gene attention (per SD) | 1.19 (0.35-4.03) | 1.87 (1.33-2.65) |
 | M3: + gene and pair attention | Pair attention (per SD) | 1.34 (1.11-1.61) | 1.25 (1.13-1.37) |
+
+**Table 5. Highest-ranked evidence-gap pairs at the strict level.** ToxCast-active chemical-gene observations with no CTD record of any kind, ranked by activity, number of endpoints and, for ties, little CTD literature. "PubMed papers with both" counts papers that mention the chemical and are about the gene (0 means none found). The full ranked list is in the project repository.
+
+| Rank | Chemical | Gene | Relationship | Activity A | Endpoints | PubMed papers with both |
+|---|---|---|---|---|---|---|
+| 1 | Curcumin | CYP2C19 | activity | 1.0 | 2 | 0 |
+| 2 | D&C Orange No. 4 | TTR | binding | 1.0 | 1 | 0 |
+| 3 | Nonanoyl 4-Hydroxy-3-Methoxybenzylamide | CYP2C19 | activity | 1.0 | 1 | 0 |
+| 4 | Nonanoyl 4-Hydroxy-3-Methoxybenzylamide | CYP2C9 | activity | 1.0 | 1 | 0 |
+| 5 | Nonanoyl 4-Hydroxy-3-Methoxybenzylamide | CYP2D6 | activity | 1.0 | 1 | 0 |
+| 6 | Isopropenyl Acetate | MMP9 | activity | 1.0 | 1 | 0 |
+| 7 | 3,7-Dimethyl-1-Octanol | MMP9 | activity | 1.0 | 1 | 0 |
+| 8 | Benzenethiol | SERPINA7 | binding | 1.0 | 1 | 0 |
+| 9 | Furfural | PTPN13 | activity | 1.0 | 1 | 0 |
+| 10 | Octyl Gallate | CYP1A2 | activity | 1.0 | 1 | 0 |
 
 <!-- TABLES:END -->
 

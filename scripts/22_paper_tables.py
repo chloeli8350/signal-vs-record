@@ -12,15 +12,21 @@ def md(df):
 
 # Table 1: identity and ToxCast funnel (results/funnel.csv, computed rows 1-9)
 f = pd.read_csv(R/'funnel.csv'); f = f[f.step.astype(str).isin([str(i) for i in range(1, 10)])]
-t1 = pd.DataFrame({'Stage': f.stage, 'In': f.n_in.map('{:,.0f}'.format), 'Retained': f.n_retained.map('{:,.0f}'.format),
-                   'Excluded': f.n_excluded.map('{:,.0f}'.format)})
+ret = f.n_retained.map('{:,.0f}'.format).tolist(); exc = f.n_excluded.map('{:,.0f}'.format).tolist(); stg = f.stage.tolist(); stp = f.step.astype(str).tolist()
+for i, k in enumerate(stp):
+    if k == '6': exc[i] = '221 to Tier 2 (kept for sensitivity analysis)'; stg[i] = 'Split defined, matched chemicals into identity tiers (Tier 1 primary, Tier 2 sensitivity)'
+    if k == '7': ret[i] = '2,720'; exc[i] = '0 (23 flagged, kept)'; stg[i] = 'FDA regulatory-status flag (PROHIBITED, NLFG or DELISTED): flagged, not excluded'
+    if k == '9': stg[i] = 'Tier 1 chemicals with at least one eligible gene-specific (Category A) ToxCast endpoint'
+t1 = pd.DataFrame({'Stage': stg + ['Analysis population: eligible ToxCast result, accepted CTD link, no identity exclusion'],
+                   'In': f.n_in.map('{:,.0f}'.format).tolist() + ['786'], 'Retained': ret + ['523'],
+                   'Excluded': exc + ['263 (no accepted CTD link, or identity exclusion)']})
 
 # Table 2: descriptive agreement (results/step13_2x2.csv)
 d = pd.read_csv(R/'step13_2x2.csv')
 d = d[(d.outcome == 'y') & (d.subset == 'all') & (d.activity_variant.isin(['strict', 'lenient', 'unfiltered']))]
-lab = {'primary': 'Strict (Primary classes)', 'primary_related': 'Primary + Related (exploratory)'}
+lab = {'primary': 'Strict', 'primary_related': 'Primary + Related'}
 t2 = pd.DataFrame({'Level': d.scope.map(lab), 'Activity definition': d.activity_variant, 'Obs.': d.n.map('{:,}'.format),
-                   'CTD record, active': d.active_y1.astype(str) + ' / ' + (d.active_y1 + d.active_y0).astype(str),
+                   'CTD record, active': d.active_y1.astype(str) + ' / ' + (d.active_y1 + d.active_y0).map('{:,}'.format),
                    'CTD record, not active': d.notactive_y1.astype(str) + ' / ' + (d.notactive_y1 + d.notactive_y0).map('{:,}'.format),
                    'Risk difference': d.risk_diff.round(3), 'Bootstrap 95% CI': d.risk_diff_boot_ci,
                    'Cohen kappa': d.kappa.map('{:.2f}'.format)})
@@ -36,7 +42,7 @@ for (mod, term), g in m.groupby([m.model.str.split(' | ').str[0], 'term'], sort=
     for _, r in g.iterrows():
         k = 'Mixed' if 'mixed' in r.model else 'Clustered'
         cell[k] = f'{r.OR:.2f} ({r.OR_lo:.2f}-{r.OR_hi:.2f})'
-    rows.append({'Model': mod.replace('_', ' '), 'Term': names[term], 'Mixed model OR (95% CI)': cell.get('Mixed', ''),
+    rows.append({'Model': {'A_main': 'A: activity only', 'B_plus_literature': 'B: + CTD literature volume', 'C_plus_lit_genes': 'C: + literature volume and gene count', 'D_binary_active': 'D: binary activity + literature volume'}.get(mod, mod), 'Term': names[term], 'Mixed model OR (95% CI)': cell.get('Mixed', ''),
                  'Logistic, clustered SE OR (95% CI)': cell.get('Clustered', '')})
 t3 = pd.DataFrame(rows)
 
@@ -55,6 +61,16 @@ for mod in lab4:
         rows4.append({'Model': lab4[mod], 'Term': nm4[term], 'Mixed model OR (95% CI)': cell.get('Mixed', ''), 'Logistic, clustered SE OR (95% CI)': cell.get('Clustered', '')})
 t4 = pd.DataFrame(rows4)
 
+# Table 5: top-ranked evidence-gap pairs (strict scope) with names and independent co-mention counts
+eg = pd.read_csv(R/'step17_evidence_gap_priority.csv'); eg = eg[eg.scope_label == 'strict'].sort_values('rank_within_scope').head(10)
+cn = pd.read_csv(root/'data/processed/chemicals_tiered_all_clean.csv', dtype=str)[['dtxsid', 'canonical_name']].drop_duplicates('dtxsid').set_index('dtxsid').canonical_name
+ae = pd.read_csv(root/'data/processed/assay_eligibility_v1.csv', dtype=str)
+gs = ae.dropna(subset=['ncbi_gene_id']).drop_duplicates('ncbi_gene_id').set_index('ncbi_gene_id').intended_target_name
+pa = pd.read_csv(root/'data/processed/pubmed_attention_v1.csv', dtype={'gid': str}).set_index(['dtxsid', 'gid']).pair_n
+t5 = pd.DataFrame({'Rank': eg.rank_within_scope.astype(int), 'Chemical': eg.dtxsid.map(cn).str.title(), 'Gene': eg.gid.astype(str).map(gs),
+                   'Relationship': eg.relationship, 'Activity A': eg.A_strict.round(2), 'Endpoints': eg.n_endpoints.astype(int),
+                   'PubMed papers with both': [int(pa.get((d, str(g)), -1)) for d, g in zip(eg.dtxsid, eg.gid)]})
+
 txt = f'''# Tables
 
 **Table 1. Chemical identity and ToxCast funnel.** The 221 "excluded" at the tier split are Tier 2 (kept for sensitivity analysis), and the 23 regulatory-flagged chemicals are kept in the primary analysis. The final analysis population (523 chemicals) is described in section 3.1.
@@ -70,6 +86,8 @@ txt = f'''# Tables
 {md(t3)}
 
 **Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.\n\n{md(t4)}
+
+**Table 5. Highest-ranked evidence-gap pairs at the strict level.** ToxCast-active chemical-gene observations with no CTD record of any kind, ranked by activity, number of endpoints and, for ties, little CTD literature. "PubMed papers with both" counts papers that mention the chemical and are about the gene (0 means none found). The full ranked list is in the project repository.\n\n{md(t5)}
 '''
 p = root/'paper'/'manuscript.md'; s = p.read_text()
 a, b = '<!-- TABLES:START -->', '<!-- TABLES:END -->'
