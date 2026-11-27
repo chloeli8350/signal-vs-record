@@ -345,3 +345,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - `paper/manuscript.md`: replaced the outdated status line; added section 6 "Use of AI assistance" (marked for the authors to confirm in their own words). Drafted by Claude from this log.
 - Competition rules: a web search found no NCISC rules page. `docs/competition_rules.md` is unchanged. The authors should ask the organizers directly.
 - Not done (needs the authors): school name, `[CONFIRM]`/`[REASON]` log placeholders, 44-vs-45 count, the two DRAFT amendments.
+
+## 2026-11-27 - School confirmed; competition rules
+- Institution: Green Level High School (per the author). Added to the manuscript.
+- The author confirmed the competition publishes no rules, AI or otherwise, beyond "research paper and abstract". `docs/competition_rules.md` already records this; the paper's own AI-use statement (section 5) is the governing disclosure. Section order fixed (AI-use statement now precedes References).

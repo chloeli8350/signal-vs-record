@@ -2,7 +2,7 @@
 
 ## A coverage-aware comparison of EPA ToxCast and the Comparative Toxicogenomics Database for FDA-listed food-use chemicals
 **Author:** Vivek Mav  
-**Institution:** [school name still needed]  
+**Institution:** Green Level High School  
 **Study status:** Analysis complete (pre-registered Amendments A-K; post-hoc extensions Amendments L-N, labelled exploratory). Results are drawn from committed, tagged output files.
 
 ---
@@ -188,13 +188,7 @@ Taken together, these support one reading: the visible overlap between ToxCast a
 
 ---
 
-# 5. References
-
-Bibliographic records are maintained in the accompanying `references.bib` file. The final formatted reference list will be inserted during manuscript preparation.
-
----
-
-# 6. Use of AI assistance
+# 5. Use of AI assistance
 
 Claude (Anthropic) was used as an AI assistant in this project. Each use is logged at the time it happened in `docs/decision_log.md`. In summary:
 
@@ -204,6 +198,12 @@ Claude (Anthropic) was used as an AI assistant in this project. Each use is logg
 - **Not delegated:** The research question, hypothesis, pre-registered rules and decisions to amend them were made by the human authors.
 
 [AUTHOR TO CONFIRM OR EDIT this statement in their own words before submission.]
+
+---
+
+# 6. References
+
+Bibliographic records are maintained in the accompanying `references.bib` file. The final formatted reference list will be inserted during manuscript preparation.
 
 ---
 
