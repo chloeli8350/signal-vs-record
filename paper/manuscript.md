@@ -180,6 +180,12 @@ Experimental bioactivity and curated literature evidence overlap only weakly for
 
 A concrete next step is the evidence-gap priority list, which other groups could apply to flag specific bioactive but uncurated chemical-gene pairs for review. Future work could also add more assays per gene and use updated CTD releases.
 
+## 4.5 Attention rather than bioactivity: an exploratory synthesis
+
+Four independent exploratory analyses (Amendment N) asked whether anything about ToxCast activity predicts CTD representation once literature volume is accounted for. None found a clear effect. (21A) Using only literature volume, chemical gene counts and relationship type, the expected representation of ToxCast-active observations (observed 14.0%, expected 15.3% for any CTD record) did not differ from not-active ones (mean residual difference -0.014, 95% CI -0.102 to 0.122). (21B) Among active observations, potency was unrelated to representation (adjusted OR 1.09 per log10 AC50, 0.54 to 2.18; 17 CTD-positive observations). (21C) Hits flagged as near or above the cytotoxicity burst (n = 40) were represented like not-active observations (2.5% versus 2.3% for any record), not like gene-specific actives (14.0%), and the adjusted gene-specific effect was not significant. (21D) The uncurated share of active observations was similar across FDA technical-effect classes (flavoring 90.3%, preservative 83.9%, emulsifier 93.3% versus 86.0% overall), with no class meeting the pre-stated evidence-dark rule.
+
+Taken together, these support one reading: the visible overlap between ToxCast activity and CTD is carried by how much a chemical has been studied, and the evidence gap is spread evenly across chemical uses instead of concentrated in particular classes. This is an interpretation of null results from small samples (17 CTD-positive active observations, 40 burst-flagged ones) and cannot rule out modest effects. One result points the other way: in the Amendment L second step, conditional on a pair having been studied, between-chemical activity was associated with a matching record (OR 1.64 per 0.10 A, 1.07 to 2.50). The two are compatible if activity matters only for what gets curated after a chemical is studied, and not for whether it is studied at all, but this was not tested directly. Twenty-three exploratory tests were run across the four analyses; none reached significance, so no multiplicity correction changes a conclusion.
+
 ---
 
 # 5. References
