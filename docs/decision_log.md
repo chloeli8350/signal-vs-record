@@ -103,7 +103,7 @@ Made before any ToxCast-CTD association was examined.
 - Tag note: chem_link_v1 was first created on commit c58fa1c and then moved to a30924b, before this entry was committed; it is re-created once more on the commit that contains this entry.
 - No ToxCast-vs-CTD association has been viewed at the time of this entry.
 
-## 2026-11-23 — Tier 2 definition amended (identity_rules.md) — DRAFT, awaiting student approval
+## 2026-11-23 — Tier 2 definition amended (identity_rules.md) — ACCEPTED 2026-11-27 (retrospective; see entry below)
 **Decision:** Tier 2 = provisionally supported identity: `identity_status` `PROVISIONAL_FORMAT_MATCH` (176 records, 175 currently Tier 2) or `FDA_ALIAS_SUPPORTED` (46, all Tier 2). Salt, hydrate and isomer distinctions are qualifier flags, not a tier.
 **Why:** the implemented tiering (221 Tier 2 rows in chemicals_tiered_all_clean.csv) already uses this definition, and it is close to methodology §2.2 ("documented aliases, synonyms, or other cross-references"; §2.2 does not explicitly mention format-only matches). The earlier wording in identity_rules.md (Tier 2 = salt/hydrate/isomer qualification) was never implemented and conflicted with decision-log entry 1 ("salts and multicomponent substances are flagged, not excluded").
 **Precedence added:** records with either Tier 2 status are Tier 2 even if Tier 1 criterion 3 ("documented FDA alias") would otherwise admit them. This follows from the decision and removes a contradiction found in QC.
@@ -119,7 +119,7 @@ Made before any ToxCast-CTD association was examined.
 
 
 
-## 2026-11-23 — Oil keyword rule justified (identity_rules.md §5) — DRAFT, awaiting student approval
+## 2026-11-23 — Oil keyword rule justified (identity_rules.md §5) — ACCEPTED 2026-11-27 with corrections (retrospective; see entry below)
 **Decision:** records whose FDA-listed name contains the word "oil" stay in Tier 3 (Tier 3 rule 5), because a named oil is a natural mixture (UVCB), not a single defined chemical. This supplies the justified rule that identity_rules.md §5 requires before "oil" can trigger Tier 3.
 **Records affected:** 45 records moved to Tier 3 by the oil keyword alone in the 2026-11-22 cleanup (44 with cleanup_note "moved to Tier 3: complex material (oil)", plus CALAMUS OIL, 8015-79-0, whose note also records an FDA status suffix); 104 more matched "oil" together with another complex-material flag (149 oil-flagged in total, all originally Tier 1). 13 further oil-named records were already Tier 3. All 162 oil-named records are Tier 3; none is Tier 1 or 2. Tier counts unchanged (2,720 / 221 / 554).
 **Evidence:** of the 44 with the oil-only note, 43 have no SMILES in DSSTox (DSSTox itself records no single structure); their DSSTox names are oils ("Oils, star anise", "Lavender oil", ...).
@@ -361,3 +361,18 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Class-level compatibility review (`docs/compatibility_rationale.md`): Reviewer 1 Chloe Li, Reviewer 2 Vivek Mav (labelled blind to Chloe's labels); Vivek adjudicated.
 - Placeholders now filled: ATAD5 reason and "results not seen"; tier1_v1 commit/dates; file SHA-256; ToxCast use in identity cleanup (yes).
 - OPEN DISCREPANCY: the author described ATAD5 as "Claude C, Chloe B", but the committed file (and the author's earlier answer) has reviewer 1 = Vivek (C), reviewer 2 = Chloe (B). Kept as Vivek pending the author's confirmation.
+
+## 2026-11-27 - Acceptance of the two 2026-11-23 DRAFT amendments (Tier 2 definition; oil rule). Retrospective, no rule changes, no analysis changes
+**Tier 2 definition: accepted, retrospective.** It describes what was actually run (175 PROVISIONAL_FORMAT_MATCH + 46 FDA_ALIAS_SUPPORTED = 221 Tier 2). It was written after the 2026-11-22 tiering and before any association result was viewed. The four open issues in the entry above remain UNRESOLVED and are carried into the paper as limitations (section 4.3); the original entry is not edited.
+- Name agreement is the main one: about 1,570 of 2,720 Tier 1 records do not match the DSSTox name even after normalization. Tier 1 as implemented is CAS-based matching to a single DSSTox record with a check-digit-valid CAS. No name check was run, and the paper says so.
+- Issues 2 to 4 (format-only name matches for Tier 3 rule 6; meaning of "unresolved qualification"; missing evidence/ambiguity/qualifier columns) are likewise disclosed as limitations.
+**Oil rule: accepted with four corrections.**
+1. Wording: a named oil is "a mixture of variable or unresolved composition (UVCB)", not a "natural mixture" (mineral oil and epoxidized soybean oil are not natural).
+2. The pattern is `\bOILS?\b` (`scripts/python/detect.py`), i.e. "oil" or "oils", run on the uppercased cleaned `canonical_name`, not the raw FDA name (field per the author).
+3. Reproducibility: the "script not in repository" note is withdrawn. The pattern is in `detect.py`; per the author it was committed 2026-11-23 and the run is dated 2026-11-22 (in this clone the file first appears in e98f395, 2026-11-24). End-to-end reproduction of the 2026-11-22 run is NOT verified.
+4. The rule is not changed now that results exist. Known edge cases are recorded, not fixed: oil-soluble chlorophyllin (11006-34-1), mineral oil (8012-95-1) and epoxidized soybean oil (8013-07-8), plus the borderline processed-oil records listed above.
+- No ToxCast-vs-CTD result was viewed when either rule was written. AI involvement: the draft entries were written by Claude; acceptance decisions are the author's.
+
+## 2026-11-27 - Paper build (no analysis changes)
+- Added figure captions (Figures 1-3, from `figures/`), tier-definition limitations, and `paper/build_pdf.py`, which builds `paper/manuscript.pdf` (abstract + manuscript + formatted references from `references.bib`). The manuscript has no data tables; none were added. Captions drafted by Claude from the figures; authors to check them.
+- The reference list is the five entries in `references.bib` (in-text citations are still prose, e.g. "Filer et al. (2017)"). The CTD "update 2027" entry (published 2026) could not be verified from this environment; authors should check it. No literature search has been done for the novelty claim.
