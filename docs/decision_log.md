@@ -394,3 +394,8 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Added a related-work paragraph to the Introduction (hedged: "To our knowledge"). The search was limited, so the novelty claim must be rechecked (docs/literature_review.md).
 - `docs/discussion_model_example.md`: a model Discussion written by Claude at the author's request, for reference only; not part of the manuscript.
 - Author states (2026-11-27) that she reviewed first, before Vivek, for the assay review; file labels (reviewer 1 = Vivek) still unreconciled; the paper gives no order.
+
+## 2026-11-27 - Novelty claim softened; reference details (author-verified)
+- CTD "update 2027": author-verified on PubMed (PMID 42922360; online ahead of print 2026 Oct 23). Cited as an advance article.
+- Novelty sentence rewritten: "We found no earlier study that compares ToxCast bioactivity with CTD curated chemical-gene interactions, relationship by relationship, for FDA food-use chemicals ... (literature searches, November 2026); we cannot exclude that one exists." Added Gifford et al. 2015 (ToxCast vs CTD disease/adverse-event annotations; found by web search, abstract only) as a precedent. Counts from Kosnik et al. 2019 (9,019 chemicals, 359 assays; 3,237 shared chemicals; 285 shared genes; no concordance statistic) and Karmaus et al. 2016 (1,530) are author-verified from full text/PubMed; Claude did not open the full texts.
+- STILL TO DO by the authors: run the PubMed query `ToxCast AND ("Comparative Toxicogenomics Database" OR CTD)` and record the date here; add the journal, volume and DOI for Gifford et al. 2015 (the `references.bib` entry is incomplete).
