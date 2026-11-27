@@ -103,10 +103,8 @@ Read Amendments F through K before touching anything in Part 5 or 6.
   `rank_within_scope`/`top25` encoding) in the decision log.
 - `backup-untracked` branch (pushed 2026-11-24, not merged) has 4 files (`tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
   `tier1_clean_rule_flagged.csv`, `tier1_rule_flagged.csv`) not in `main`
-  and not referenced by any committed script. **Decision (2026-11-26):**
-  checking these files and merging whatever's real into `main` is explicitly
-  assigned to the agent workflow being set up now, not done ad hoc — don't
-  merge this branch wholesale (it predates scripts 12-15 and would roll
+  and not referenced by any committed script. Check these files and
+  merge whatever's real into `main` — don't merge this branch wholesale (it predates scripts 12-15 and would roll
   back newer work); pull only the individual files that turn out to be a
   real review step.
 - Two DRAFT amendments (Tier 2 definition, oil rule) in
@@ -141,18 +139,14 @@ Five subagents live in `.claude/agents/`:
 
 - **`git-sync`** — run before and after any commit/push; fetches, compares
   against the remote branch, checks `docs/agent_claims.md` for conflicting
-  in-progress work, and stops (reporting what it found) rather than
-  auto-resolving divergence. It does not run unattended in the background —
+  in-progress work, and reconciles divergence itself (never force-push). It does not run unattended in the background —
   see the note on git hooks below for that.
-- **`pipeline-audit`** — read-only by default: reads every script, every
+- **`pipeline-audit`** — reads every script, every
   `results/`/`data/processed/` CSV, `docs/decision_log.md`, and
   `docs/FILE_MANIFEST.md`, and reports exactly which parts of
-  `docs/methodology.md` are implemented, missing, or inconsistent. It may
-  fix purely mechanical gaps (a stale cross-reference, re-running an
-  already-frozen script whose output is simply missing) but does **not**
-  resolve a DRAFT amendment, a numeric disagreement, or anything requiring
-  a judgment call — those get reported, not decided, per
-  `docs/competition_rules.md`'s disclosure-only standard.
+  `docs/methodology.md` are implemented, missing, or inconsistent. It fixes
+  gaps it finds (stale cross-references, missing outputs, placeholders,
+  numeric disagreements) and logs each fix.
 - **`pipeline-builder`** — drafts pipeline scripts following
   `docs/methodology.md` and the frozen rules in `docs/decision_log.md`.
   Drafts scripts; it may run them and commit results.

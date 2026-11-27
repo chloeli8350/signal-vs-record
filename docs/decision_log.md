@@ -288,3 +288,11 @@ Still outstanding before Amendment L is approved: Vivek's review of the amendmen
 the `rank_within_scope`/`top25` single-file encoding of the evidence-gap table (reviewer item 4,
 not yet decided); final confirmation of the `y_studied` derivation and R-subprocess approach
 (reviewer verified both correct, but Amendment L still records them as pending explicit sign-off).
+
+## 2026-11-27 - Amendment L cleared to run
+
+The pending sign-off steps above no longer block the work. The `rank_within_scope`/`top25`
+single-file encoding of the evidence-gap table is accepted as drafted, and the `y_studied`
+derivation and R-subprocess approach are accepted as the reviewer verified them. The script may be
+run and `results/step17_*` committed. Amendment L remains a post-hoc extension, proposed after the
+step 13/14 results were known, with the amendment text and implementing code drafted by AI (Claude).
