@@ -158,6 +158,8 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 ---
 
+*Detectable effect size (post hoc).* A simulation that keeps the observed design (6,115 observations, 523 chemicals, 222 active) and re-draws the CTD outcome of active observations suggests the Primary + Related comparison had 80% power to detect a true risk difference of about 0.03 if outcomes were independent across a chemical's observations, and about 0.07 to 0.08 if they were moderately correlated within chemical (intra-chemical correlation 0.3). Smaller true differences would often be missed (results/step24_power.csv). This describes the design; it is not a power calculation for the observed result.
+
 ## 3.7 Post-hoc extensions (Amendments L and N)
 
 *Studied versus confirmed (Amendment L).* Literature volume was the strongest predictor of a pair being studied at all (odds ratio 5.03 per SD, 95% CI 3.63 to 6.96; 164 of 6,115 observations). Activity was not associated with being studied (within-chemical OR 1.02 per 0.10 A, 0.94 to 1.11; between-chemical 1.12, 0.90 to 1.40). Among the 164 studied observations (68 chemicals, 76 with a relationship-matched record), between-chemical activity was associated with a matching record (OR 1.64 per 0.10 A, 1.07 to 2.50; clustered logistic 1.35), within-chemical activity was not (0.99, 0.84 to 1.16), and literature volume was inversely associated (0.32, 0.13 to 0.75). This second step is thin (14 informative chemicals, 13 informative genes) and is exploratory only. The evidence-gap table lists 88 strict and 191 Primary + Related observations that are ToxCast-active with no CTD record of any kind (results/step17_evidence_gap_priority.csv).
