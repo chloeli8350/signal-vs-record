@@ -387,3 +387,10 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 ## 2026-11-27 - Literature review started (not complete)
 - `docs/literature_review.md`: five web searches; closest precedent is a Tox21/ToxCast + CTD integration study, so the paper must not claim to be the first ToxCast-CTD comparison. All citations unverified (pages unreachable from the session); nothing added to `references.bib` or the manuscript. Drafted by Claude.
+
+## 2026-11-27 - References checked; related-work paragraph added; model Discussion (reference only)
+- Checked by web search (abstract/listing level; full texts not opened): Kosnik et al. 2019 (Comput Toxicol 12), Karmaus et al. 2016 (Food Chem Toxicol 92:188-196), Karmaus et al. 2017 (Food Chem Toxicol 103:174-182; authors Karmaus, Trautman, Krishan, Filer, Fix) and Arowolo and Suvorov 2024 (J Xenobiotics 14(3):939-949) were found and their citation details match. Added to `references.bib`.
+- NOT confirmed: Davis et al. 2026 "CTD: update 2027" (doi 10.1093/nar/gkag1041). Search found no record of it. The authors report it was published online 2026-10-23; it stays in `references.bib` as given by the authors until someone opens the DOI.
+- Added a related-work paragraph to the Introduction (hedged: "To our knowledge"). The search was limited, so the novelty claim must be rechecked (docs/literature_review.md).
+- `docs/discussion_model_example.md`: a model Discussion written by Claude at the author's request, for reference only; not part of the manuscript.
+- Author states (2026-11-27) that she reviewed first, before Vivek, for the assay review; file labels (reviewer 1 = Vivek) still unreconciled; the paper gives no order.

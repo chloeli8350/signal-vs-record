@@ -15,6 +15,8 @@ The U.S. Environmental Protection Agency's ToxCast program uses high-throughput 
 
 However, apparent disagreement between the datasets may reflect differences in assay coverage, biological relationships measured, chemical identity mapping, and the availability of published research rather than true biological disagreement.
 
+Prior work has combined these resources for other purposes. Kosnik et al. (2019) integrated Tox21/ToxCast screening results with CTD curated data to extend chemical-gene coverage for disease-pathway analysis, and Karmaus et al. (2016, 2017) assembled and curated food-relevant chemicals and profiled them in ToxCast. Curated resources also reflect where researchers choose to look: Arowolo and Suvorov (2024), using chemical-gene data and publication counts per gene, found that research attention is concentrated on a small set of well-studied genes. To our knowledge, no earlier study has asked, for food-use chemicals, how often a ToxCast-active chemical-gene observation has a matching curated CTD relationship, and how much of that agreement is explained by how much has been published about the chemical.
+
 This study investigates whether chemical–gene pairs with stronger ToxCast activity are more likely to have a compatible curated interaction record in CTD, focusing on FDA-listed food-use chemicals.
 
 **Research question:** To what extent is ToxCast bioactivity associated with the presence of compatible curated chemical–gene interaction records in CTD for FDA-listed food-use chemicals?
