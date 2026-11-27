@@ -339,3 +339,9 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Synthesis written as manuscript section 4.5: ToxCast activity, potency, burst-flag status and use class add no detectable information about CTD representation beyond literature volume. This is an interpretation of null, low-power results. The one tension, Amendment L step 2 (OR 1.64 given studied), is stated in the text and not resolved.
 - Not done: the `step17`-`step21` git tags could not be pushed (server returned 403 on tag pushes from this environment); they exist only locally. Push them with `git push origin --tags` from a machine where it works.
 - AI involvement: the four analyses were designed and written by Claude subagents; interpretation drafted by Claude.
+
+## 2026-11-27 - Reviewer attribution restored; paper header and AI-use statement (no analysis changes)
+- Reverted commit 2c207cd (a 2026-11-26 edit that relabelled all 65 `reviewer1_name` entries in `results/assay_review_final.csv` from "Claude (Anthropic)" to "Vivek" with no log entry). The revert restores the attribution this log records (calls by Claude, disclosed). The call text itself was unchanged. A human should confirm who made the reviewer-1 calls; if the relabel was correct, log why.
+- `paper/manuscript.md`: replaced the outdated status line; added section 6 "Use of AI assistance" (marked for the authors to confirm in their own words). Drafted by Claude from this log.
+- Competition rules: a web search found no NCISC rules page. `docs/competition_rules.md` is unchanged. The authors should ask the organizers directly.
+- Not done (needs the authors): school name, `[CONFIRM]`/`[REASON]` log placeholders, 44-vs-45 count, the two DRAFT amendments.

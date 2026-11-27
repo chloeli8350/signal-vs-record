@@ -3,7 +3,7 @@
 ## A coverage-aware comparison of EPA ToxCast and the Comparative Toxicogenomics Database for FDA-listed food-use chemicals
 **Author:** Vivek Mav  
 **Institution:** [school name still needed]  
-**Study status:** Analysis complete through the primary descriptive and exploratory-model stages (Amendments A-K); a post-hoc exploratory extension (Amendment L) is drafted and under review but not yet run. Methods and Results below are drafted from committed output files; Discussion is not yet written.
+**Study status:** Analysis complete (pre-registered Amendments A-K; post-hoc extensions Amendments L-N, labelled exploratory). Results are drawn from committed, tagged output files.
 
 ---
 
@@ -191,6 +191,19 @@ Taken together, these support one reading: the visible overlap between ToxCast a
 # 5. References
 
 Bibliographic records are maintained in the accompanying `references.bib` file. The final formatted reference list will be inserted during manuscript preparation.
+
+---
+
+# 6. Use of AI assistance
+
+Claude (Anthropic) was used as an AI assistant in this project. Each use is logged at the time it happened in `docs/decision_log.md`. In summary:
+
+- **Assay review:** Claude made one of the two independent endpoint reviews (reviewer 1 in `results/assay_review_final.csv`); a human reviewer made the other, and a human adjudicated every disagreement. Agreement was 43 of 65 (66.2%).
+- **Code:** Claude helped draft and run the analysis scripts (including the post-hoc steps 17-21), which are checked by an automated test file and a validation script (`scripts/20_validation.py`).
+- **Writing:** The first drafts of the Discussion, the abstract and this statement were written by Claude from the decision log and committed results, then edited by the author. All numbers are traceable to files in `results/`.
+- **Not delegated:** The research question, hypothesis, pre-registered rules and decisions to amend them were made by the human authors.
+
+[AUTHOR TO CONFIRM OR EDIT this statement in their own words before submission.]
 
 ---
 
