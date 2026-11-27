@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Step 23 (Amendment O): independent literature-attention measures from PubMed / NCBI Gene.
+"""Step 26 (Amendment P): independent literature-attention measures from PubMed / NCBI Gene.
 Reads data/processed/obs_table_v1.csv and chemicals_tiered_all_clean.csv; writes
   data/processed/pubmed_chem_counts_v1.csv   chemical name query, count, retrieved
   data/processed/pubmed_gene_counts_v1.csv   gene2pubmed count per NCBI Gene ID
   data/processed/pubmed_attention_v1.csv     per chemical-gene pair: chem_n, gene_n, pair_n
   data/processed/pubmed_fetch_meta_v1.json   run date and settings
 Resumable: caches in the cache directory given as argv[1] (default: ./pubmed_cache, not committed).
-Usage: python3 scripts/23_pubmed_attention_fetch.py <cache_dir>
+Usage: python3 scripts/26_pubmed_attention_fetch.py <cache_dir>
 """
 import sys, os, json, time, pathlib, datetime
 import pandas as pd, requests

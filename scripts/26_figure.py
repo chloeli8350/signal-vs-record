@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Step 23 figure (Amendment O): Figure 4 from results/step23_descriptive.csv and results/step23_auc.csv (no new analysis).
-Run from the project root: python3 scripts/23_figure.py     Writes figures/fig4_attention.(png|pdf)"""
+"""Step 26 figure (Amendment P): Figure 4 from results/step26_descriptive.csv and results/step26_auc.csv (no new analysis).
+Run from the project root: python3 scripts/26_figure.py     Writes figures/fig4_attention.(png|pdf)"""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -9,7 +9,7 @@ BLUE, ORANGE, GREY, INK, INK2, GRID = "#257de0", "#f47230", "#c9c9c9", "#191919"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecolor": INK2, "axes.labelcolor": INK,
                      "xtick.color": INK2, "ytick.color": INK, "axes.spines.top": False, "axes.spines.right": False,
                      "figure.dpi": 150, "savefig.dpi": 300, "savefig.bbox": "tight"})
-d = pd.read_csv("results/step23_descriptive.csv"); a = pd.read_csv("results/step23_auc.csv")
+d = pd.read_csv("results/step26_descriptive.csv"); a = pd.read_csv("results/step26_auc.csv")
 bands = d[d.group.str.startswith("pair_n")].copy()
 fig, ax = plt.subplots(1, 2, figsize=(9.0, 3.5), gridspec_kw={"width_ratios": [1, 1.1]})
 x = range(len(bands)); labels = ["None", "1-4", "5 or more"]

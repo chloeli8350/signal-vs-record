@@ -1,10 +1,10 @@
 #!/usr/bin/env Rscript
-# Step 23 (Amendment O, post hoc, exploratory): does ToxCast activity add anything once INDEPENDENT literature
+# Step 26 (Amendment P, post hoc, exploratory): does ToxCast activity add anything once INDEPENDENT literature
 # attention (PubMed / NCBI Gene counts, not CTD records) is accounted for?  Plan frozen in docs/decision_log.md
-# (Amendment O, commit 3acf8d4) before any counts were fetched.
-# Run from the project root:  Rscript scripts/23_attention_models.R
-# Inputs : data/processed/obs_table_v1.csv, data/processed/pubmed_attention_v1.csv (from 23_pubmed_attention_fetch.py)
-# Outputs: results/step23_models.csv, step23_diagnostics.csv, step23_descriptive.csv, step23_auc.csv, step23_repro_check.csv
+# (Amendment P, commit 3acf8d4) before any counts were fetched.
+# Run from the project root:  Rscript scripts/26_attention_models.R
+# Inputs : data/processed/obs_table_v1.csv, data/processed/pubmed_attention_v1.csv (from 26_pubmed_attention_fetch.py)
+# Outputs: results/step26_models.csv, step26_diagnostics.csv, step26_descriptive.csv, step26_auc.csv, step26_repro_check.csv
 suppressPackageStartupMessages({library(lme4)})
 set.seed(20261127)
 obs <- read.csv("data/processed/obs_table_v1.csv", stringsAsFactors = FALSE, colClasses = c(gid = "character"))
@@ -76,7 +76,7 @@ s2 <- droplevels(subset(d, identifier_confirmed %in% c(TRUE, "True", "TRUE", 1))
 S2 <- fit_models(s2, sens_specs, "S2_identifier_confirmed_only")
 models <- rbind(main$models, S1$models, S2$models); dg <- rbind(main$diag, S1$diag, S2$diag)
 dir.create("results", showWarnings = FALSE)
-write.csv(models, "results/step23_models.csv", row.names = FALSE); write.csv(dg, "results/step23_diagnostics.csv", row.names = FALSE)
+write.csv(models, "results/step26_models.csv", row.names = FALSE); write.csv(dg, "results/step26_diagnostics.csv", row.names = FALSE)
 
 # ---- reproduction check against step 14 (R version here differs from the original run) ----
 s14 <- read.csv("results/step14_models.csv", stringsAsFactors = FALSE)
@@ -86,10 +86,10 @@ for (pair in list(c("A_main | mixed (chemical + gene random intercepts)", "M0_ac
                   c("B_plus_literature | mixed (chemical + gene random intercepts)", "B_ctd_literature | mixed"),
                   c("B_plus_literature | logistic, chemical-clustered SE", "B_ctd_literature | clustered logistic"))) {
   a <- subset(s14, model == pair[1] & term %in% c("A_within", "A_chem_mean")); b <- subset(models, set == "main" & model == pair[2] & term %in% c("A_within", "A_chem_mean"))
-  m <- merge(a[, c("term", "OR")], b[, c("term", "OR")], by = "term", suffixes = c("_step14", "_step23"))
-  m$step14_model <- pair[1]; m$abs_diff <- abs(m$OR_step14 - m$OR_step23); chk[[length(chk) + 1]] <- m
+  m <- merge(a[, c("term", "OR")], b[, c("term", "OR")], by = "term", suffixes = c("_step14", "_step26"))
+  m$step14_model <- pair[1]; m$abs_diff <- abs(m$OR_step14 - m$OR_step26); chk[[length(chk) + 1]] <- m
 }
-chk <- do.call(rbind, chk); write.csv(chk, "results/step23_repro_check.csv", row.names = FALSE)
+chk <- do.call(rbind, chk); write.csv(chk, "results/step26_repro_check.csv", row.names = FALSE)
 cat("\nReproduction check vs step 14 (OR):\n"); print(chk, row.names = FALSE)
 
 # ---- O1 descriptive ----
@@ -101,7 +101,7 @@ gap <- data.frame(group = c("active, no same-relationship CTD record: all", "  p
                             "  of those: identifier-only CTD record (other relationship)"),
                   observations = c(nrow(act), sum(act$pair_n == 0), sum(act$pair_n > 0), sum(act$pair_n > 0 & act$identifier_only %in% c(TRUE, "True", "TRUE", 1))),
                   ctd_same_relationship = NA, rate = NA, active_obs = NA, stringsAsFactors = FALSE)
-rownames(desc) <- NULL; desc <- rbind(desc, gap); write.csv(desc, "results/step23_descriptive.csv", row.names = FALSE)
+rownames(desc) <- NULL; desc <- rbind(desc, gap); write.csv(desc, "results/step26_descriptive.csv", row.names = FALSE)
 cat("\nDescriptive:\n"); print(desc, row.names = FALSE)
 
 # ---- O2(c) grouped cross-validated AUC ----
@@ -121,9 +121,9 @@ for (b in 1:B) { pick <- sample(names(idx_by_chem), replace = TRUE); ii <- unlis
 ci <- apply(bs, 2, quantile, c(0.025, 0.975), na.rm = TRUE)
 auc_out <- data.frame(model = colnames(bs), auc = c(a_hat, a_hat["both"] - a_hat["attention_only"]), lo = ci[1, ], hi = ci[2, ],
                       note = c("", "", "", "difference in AUC"), row.names = NULL)
-write.csv(auc_out, "results/step23_auc.csv", row.names = FALSE)
+write.csv(auc_out, "results/step26_auc.csv", row.names = FALSE)
 cat("\nGrouped 10-fold CV AUC (chemical-cluster bootstrap 95% CI):\n"); print(transform(auc_out, auc = round(auc, 3), lo = round(lo, 3), hi = round(hi, 3)), row.names = FALSE)
 key <- subset(models, set == "main" & term %in% c("A_within", "A_chem_mean", "chem_z", "gene_z", "pair_z", "lit"))
 key[, c("OR", "OR_lo", "OR_hi")] <- round(key[, c("OR", "OR_lo", "OR_hi")], 3); options(width = 200)
 cat("\nKey odds ratios (main):\n"); print(key[, c("model", "term", "OR", "OR_lo", "OR_hi")], row.names = FALSE)
-cat("\nWrote results/step23_*.csv\n")
+cat("\nWrote results/step26_*.csv\n")
