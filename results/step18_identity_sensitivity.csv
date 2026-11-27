@@ -1,0 +1,8 @@
+analysis,scope,n,chemicals,active,y1_active,y1_notactive,risk_diff,ci_lo,ci_hi
+Tier 1 (primary population),primary,454,123,104,6,0.0,0.0577,0.0,0.1304
+Tier 1 excluding FDA-flagged (PROHIBITED/NLFG/DELISTED),primary,437,117,100,4,0.0,0.04,0.0,0.0682
+"Tier 1, identifier-confirmed CTD links only",primary,409,114,96,4,0.0,0.0417,0.0,0.0769
+Tier 1 (primary population),primary_related,6115,523,222,17,59.0,0.0666,0.0349,0.1139
+Tier 1 excluding FDA-flagged (PROHIBITED/NLFG/DELISTED),primary_related,5955,510,209,14,58.0,0.0569,0.0288,0.0962
+"Tier 1, identifier-confirmed CTD links only",primary_related,5034,428,199,13,51.0,0.0548,0.0257,0.0999
+Tier 2 feasibility (not an effect estimate),n/a,221,221,74,0,,,,
