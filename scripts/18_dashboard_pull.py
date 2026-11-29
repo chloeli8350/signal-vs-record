@@ -63,8 +63,9 @@ for r in rows:
         "dtxsid": r["dtxsid"], "our_cas": r["cas_number"], "our_name": r["canonical_name"],
         "dashboard_url": url, "http_status": status, "retrieved_utc": stamp,
         "dashboard_preferred_name": name, "dashboard_iupac_name": iupac, "dashboard_casrn": cas,
-        "cas_agrees": ("yes" if cas == r["cas_number"] else "no") if cas else "",
-        "name_agrees_exact": ("yes" if norm(name) == norm(r["canonical_name"]) else "no") if name else "",
+        "cas_agrees": ("yes" if cas == r["cas_number"] else "no") if cas else "not independently reviewed",
+        "name_agrees_exact": ("yes" if norm(name) == norm(r["canonical_name"]) else "no") if name else "not independently reviewed",
+        "review_status": "not independently reviewed",
     })
     time.sleep(1)
 with open(OUT, "w", newline="") as f:
