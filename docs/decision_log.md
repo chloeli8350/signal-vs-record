@@ -400,3 +400,12 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - **Structure:** four exploratory questions, ER/AR check and activity variants moved to new Supplementary S1; new section 5 (AI assistance and which identity decisions were independently checked); figure alt text shortened (the duplicate captions were hidden alt text, not visible text).
 - **Not done:** the public release tag and DOI do not exist yet; the availability statement holds marked placeholders. The statistician review of the AUC intervals is not done.
 - AI involvement: edits made by Claude at the user's request.
+
+## 2026-11-29 - Second review round: wording and AUC check (AI-assisted)
+
+- **Viewed before this entry:** all results through step 27. No result, tier or rule changed.
+- **Wording changes accepted:** abstract evidence-gap paragraph rewritten (75% "no identifiable co-mention", search limits stated; the ranked-list sentence was kept); "never studied" removed from 4.2 and 4.4 (the two-part model's "studied" means any CTD record, so it is now described that way and kept distinct from the PubMed co-mention split); 3.8 and 4.5 now call the activity-beyond-attention result modest, exploratory and not robust to use-class adjustment; "substantially" dropped.
+- **AUC check (post hoc):** read `scripts/26_attention_models.R` (tag `step27_results_v1`). The AUC formula, chemical-grouped folds and paired bootstrap are correct as written; limits are as already stated (one fold assignment, no refit inside the bootstrap, genes not held out). Independent Python re-implementation (`scripts/28_auc_replication_check.py`): point estimates reproduced (attention 0.688 vs 0.687, both 0.729 vs 0.730; activity-only 0.728 vs 0.710 is fold-dependent); gain over 100 fold assignments mean 0.041, range 0.024-0.061, always positive; bootstrap with CV repeated inside each of 300 resamples gave 0.007 to 0.135. Not repeated for the use-class-adjusted comparison. Reported in Limitations as a check, not a replacement for the original numbers.
+- **Availability statement:** the DOI/tag placeholders were replaced with the existing tag `step27_results_v1` and a statement that no DOI has been issued. The statement still says the repository is public; this is only true if the authors make it public.
+- **Branch note:** steps 26-27 (the manuscript's sections 3.8-3.9) are on `claude/bold-hawking-m7a751` and `claude/determined-cray-2f7r78`, not in `main` or this branch.
+- AI involvement: edits and check by Claude at the user's request.
