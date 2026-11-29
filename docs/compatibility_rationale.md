@@ -2,7 +2,7 @@
 
 ## Who labeled what
 - Reviewer 1: Chloe Li. Labeled the 19 assay classes first.
-- Reviewer 2: Vivek Mav. Labeled the 19 classes before any AI-written labels existed. He labeled blind, without seeing Chloe's labels. 
+- Reviewer 2: Vivek Mav. Labeled the 19 classes before any draft labels existed. He labeled blind, without seeing Chloe's labels. 
 - Adjudicator: Vivek Mav. Final decisions were made from the ToxCast assay documentation.
 
 ## Agreement between reviewers
