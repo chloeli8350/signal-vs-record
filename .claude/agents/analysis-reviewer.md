@@ -54,4 +54,4 @@ version afterward.
 
 - If a stage has no written rule yet, say so and review for general
   correctness instead.
-- No `Co-Authored-By: Claude` trailers.
+- No `Co-Authored-By` trailers.

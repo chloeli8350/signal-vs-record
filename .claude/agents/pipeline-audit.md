@@ -66,5 +66,5 @@ scripts; re-run scripts whose output is missing. Log each such change in
 `docs/decision_log.md`. Check with `git-sync` first so you don't overwrite
 another agent's open claim.
 
-No `Co-Authored-By: Claude` trailers or Claude as a commit author, per
+No `Co-Authored-By` trailers or the assistant as a commit author, per
 `CLAUDE.md`, on anything you do commit.

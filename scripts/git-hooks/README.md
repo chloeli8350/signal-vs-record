@@ -20,10 +20,10 @@ can, because hooks only fire for events in your own working copy.
 
 ## `watch-remote.sh` — the actual "monitor pushes and notify" tool
 
-This is what the earlier `/create-agent` attempt was reaching for. A Claude
-Code subagent is invoked on demand and can't run unattended in the
+This is what the earlier `/create-agent` attempt was reaching for. A one-off
+agent run is invoked on demand and can't run unattended in the
 background watching the repo, so "monitor all pushes and notify
-immediately" isn't something a subagent can do by itself — it needs a
+immediately" isn't something it can do by itself — it needs a
 process that's actually running continuously. `watch-remote.sh` is that
 process: it polls `git fetch` every 60 seconds and prints (and, on macOS,
 pops a system notification for) any new commit on any branch.

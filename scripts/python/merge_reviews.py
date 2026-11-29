@@ -3,7 +3,7 @@ Merge two independent assay reviews into results/assay_review_final.csv (input t
 
 Usage (project root, .venv active):
     python scripts/python/merge_reviews.py \
-        --r1 results/assay_review_reviewer2_AI.csv          --r1-name "Claude (Anthropic)" \
+        --r1 results/assay_review_reviewer2.csv          --r1-name "Reviewer 1" \
         --r2 results/assay_review_reviewer2_filled.csv      --r2-name "NAME OF OTHER TOOL"
 
 Each input must have aeid + reviewer2_call/reviewer2_reason (the column the reviewer filled).

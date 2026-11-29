@@ -611,5 +611,5 @@ Sensitivity analysis scripts.
 Random seeds for stochastic procedures.
 Figures, tables, and data dictionaries.
 All exclusions, changes to the analysis plan, and methodological decisions will be documented.
-The student researcher will retain responsibility for understanding, verifying, and explaining every analytical step. Research mentorship and any permitted computational or AI-assisted support will be acknowledged in accordance with competition requirements.
+The student researcher will retain responsibility for understanding, verifying, and explaining every analytical step. Research mentorship and any permitted computational support (see docs/AI_USAGE.md) will be acknowledged in accordance with competition requirements.
 

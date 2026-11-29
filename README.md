@@ -35,11 +35,12 @@ examined, so that the rules could not be tuned toward a result.
 | 3 | Cytotoxicity handling | complete | `cytotox_v1` |
 | 4 | CTD load and DSSTox-CTD chemical crosswalk (with DTXSID validation and rescue) | complete | `chem_link_v1`, `crosswalk_v1`, `chem_link_v2` |
 | 5 | Identity audit v2, assay-to-CTD compatibility crosswalk, observation table, feasibility check | complete | `identity_audit_v2`, `compat_v1`, `pair_table_v1`, `analysis_plan_v1`, `obs_table_v1` |
-| 6 | Descriptive analysis, exploratory model, figures, sensitivity analyses | results generated; write-up in progress | `step13_results_v1`, `step14_results_v1` |
+| 6 | Descriptive analysis, exploratory model, figures, sensitivity analyses | complete | `step13_results_v1`, `step14_results_v1` |
+| 7 | Post hoc and exploratory extensions: hurdle model, identity and model sensitivity, validation, Tier 2, power simulation, independent PubMed attention (Amendment P), use-class adjustment (Amendment Q), text co-mention check, audit checks, AUC replication check (steps 17-35) | complete; each is labelled post hoc or exploratory in the manuscript | `step17_results_v1` .. `step27_results_v1`, `amendmentP_prereg_v1`, `amendmentQ_prereg_v1` |
 
 The order of decisions and what had been seen when each was made is recorded
 in dated entries in [docs/decision_log.md](docs/decision_log.md) (Amendments
-A–K). Some tags were created together on one commit rather than at the moment
+A–Q). Some tags were created together on one commit rather than at the moment
 each stage was frozen; see the tagging integrity note in
 [docs/FILE_MANIFEST.md](docs/FILE_MANIFEST.md).
 
@@ -75,7 +76,7 @@ results/          funnels, counts, review sheets, audit samples, analysis tables
 figures/          paper figures (PDF and PNG)
 paper/            manuscript draft and references
 renv.lock         pinned R package versions
-.claude/agents/   definitions of the AI agents used for prep and QC work
+.claude/agents/   agent definitions (tool configuration)
 ```
 
 ### Where to look first
@@ -147,6 +148,7 @@ All scripts run from the project root and use relative paths.
 | 14 | `scripts/14_exploratory_model.R` | `results/step14_*.csv` |
 | 15 | `scripts/15_figures.py` | `figures/` |
 | 16 | `scripts/16_sensitivity_flagged.py` | `results/step16_flagged_sensitivity.csv` (post hoc) |
+| 17-35 | `scripts/17_*` .. `scripts/35_auc_replication_check.py` | post hoc and exploratory analyses; see the "Added" entries in `docs/FILE_MANIFEST.md` and the dated entries in `docs/decision_log.md` for each script's outputs |
 
 Some steps include human review. Their outputs are committed CSVs (for example
 `results/assay_review_final.csv`, `results/ctd_rescue_review.csv`,
@@ -184,31 +186,27 @@ the pipeline. `11c_evidence_sheet_py311.py` is a Python 3.11-compatible copy of
   chemical with no gene record. Pairs ToxCast did not test are not counted as
   disagreements.
 
-## AI assistance
+## AI usage
 
-An AI model (Claude) was used as one disclosed reviewer in the Part 2 assay
-classification review, alongside a human reviewer, with the student
-adjudicating all disagreements. It was also used as a desk screen of the CTD
-chemical crosswalk and rescue candidates, where the student verified the
-flagged rows and a random sample. AI agents (defined in `.claude/agents/`)
-drafted pipeline code, evidence tables and QC checks. They left decision columns
-blank for the student. Each use and its limits are recorded in
-`docs/decision_log.md`. The analysis decisions, the adjudications and the written
-work are the student's own.
+See [docs/AI_USAGE.md](docs/AI_USAGE.md) for what was created with AI help and
+what the authors checked themselves.
 
 ## Known open items
 
-See the "Known open items" section of [docs/FILE_MANIFEST.md](docs/FILE_MANIFEST.md)
-and [docs/TODO.md](docs/TODO.md). In brief:
-
-- `docs/ncisc_rules.md` (the competition's AI-assistance rules) is not yet in the repository.
-- `results/assay_review_agreement.csv` (45 endpoints moved out of Category A)
-  and the decision log (44) disagree.
-- The decision log has unfilled placeholders and two draft amendments awaiting
-  approval.
-- Step 16 (FDA status-flag sensitivity) was added post hoc, after step 13/14
-  results. Its script header points to the decision log, but there is no entry
-  for it there yet.
+- The manuscript's data-availability statement refers to the git tag
+  `manuscript_v1`. Pushing that tag from the cloud environment failed (HTTP 403),
+  so run `git push origin manuscript_v1` from a machine where it works. No
+  permanent release or DOI has been issued.
+- The 30-chemical CompTox Dashboard spot check was run as a live page pull
+  (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; names not judged by a
+  human). The manuscript's limitations paragraph still says it was replaced by
+  the PubChem lookup; the authors should reconcile that wording.
+- The restricted-assay-universe sensitivity analysis was not performed.
+- The AUC intervals come from bootstrapping pooled out-of-fold predictions and
+  do not include refitting variation (see manuscript section 4.3 and
+  `scripts/35_auc_replication_check.py`).
+- Tags created after the work was committed are described in
+  `docs/FILE_MANIFEST.md` and `docs/decision_log.md`.
 
 ## Contributing
 

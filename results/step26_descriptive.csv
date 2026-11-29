@@ -1,0 +1,8 @@
+"group","observations","ctd_same_relationship","rate","active_obs"
+"pair_n 0",5885,57,0.0097,191
+"pair_n 1-4",195,14,0.0718,26
+"pair_n 5+",35,5,0.1429,5
+"active, no same-relationship CTD record: all",205,NA,NA,NA
+"  pair_n = 0 (literature-silent)",180,NA,NA,NA
+"  pair_n > 0 (co-mentioned, not curated as same relationship)",25,NA,NA,NA
+"  of those: identifier-only CTD record (other relationship)",8,NA,NA,NA

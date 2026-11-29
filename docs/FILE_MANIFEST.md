@@ -124,9 +124,8 @@ step13/14 results, so a full merge would roll back newer committed work).
 
 ## Known open items
 
-- `docs/competition_rules.md` is not in the repository. The competition's
-  AI-assistance rules have not been recorded or checked against the
-  disclosed AI review. Assigned to the `rules-checker` subagent.
+- `docs/competition_rules.md` records that the competition publishes no rules
+  beyond a research paper and an abstract.
 - `results/assay_review_agreement.csv` reports 45 endpoints moved out of
   Category A; `docs/decision_log.md` reports 44 of 65. One is wrong, not yet
   reconciled.
@@ -167,3 +166,20 @@ step13/14 results, so a full merge would roll back newer committed work).
 - Housekeeping 2026-11-27: `results/tier1_spotcheck.csv` is the seeded sample (seed 20261127) of 30 Tier 1 chemicals for the CompTox Dashboard spot check; result columns are empty until the lookups are done. Tags `step21a_results_v1` .. `step21d_results_v1` (annotated, created after the work was committed). See the decision log entry "2026-11-27 - Housekeeping".
 - Step 24: `scripts/24_power_simulation.py` -> `results/step24_power.csv` (post hoc detectable-effect simulation; decision log 2026-11-27).
 - Step 25: `scripts/25_activity_variants.py` -> `results/step25_activity_variants.csv` (decision log 2026-11-27).
+- Step 26 (Amendment P, post hoc): `scripts/26_pubmed_attention_fetch.py` -> `data/processed/pubmed_attention_v1.csv`, `pubmed_chem_counts_v1.csv`, `pubmed_gene_counts_v1.csv`, `pubmed_fetch_meta_v1.json`; `scripts/26_attention_models.R` -> `results/step26_models.csv`, `step26_diagnostics.csv`, `step26_descriptive.csv`, `step26_auc.csv`, `step26_repro_check.csv`; `scripts/26_figure.py` -> `figures/fig4_attention.(png|pdf)`; `scripts/22_paper_tables.py` writes manuscript Tables 1-4 and `paper/build_pdf.py` builds `paper/manuscript.pdf` (decision log 2026-11-27, Amendment P). Tag `amendmentP_prereg_v1` (plan, commit 3acf8d4) is local only; see the decision log.
+- Step 27 (Amendment Q, post hoc): `scripts/27_use_class.py` -> `results/step27_use_class.csv`; `scripts/27_class_adjusted.R` -> `results/step27_models.csv`, `step27_auc.csv`, `step27_class_counts.csv` (decision log 2026-11-27, Amendment Q). Tags `amendmentQ_prereg_v1` (plan, e2b7018) and `step27_results_v1` are local only.
+- Step 28 (post hoc validation): `scripts/28_text_comention_check.py` -> `results/step28_text_comention.csv` (direct PubMed title/abstract co-mention counts for the 205 active-uncurated observations; decision log 2026-11-27). Table 5 and the 75% figure use it. Tag `step28_results_v1` is local only.
+
+## Added 2026-11-29
+
+- Step 29 (exploratory, inconclusive): `scripts/29_target_overlap.py` -> `results/step29_target_overlap.csv` (decision log 2026-11-27). Not reported in the manuscript.
+- Step 30: `scripts/30_audit_sample_check.py` -> `results/step30_audit_sample_check.csv` (desk review of the 28 name disagreements; see `docs/AI_USAGE.md` in `results/tier1_audit_sample_50.csv`: 21 equivalent, 4 now Tier 3, 2 polymers, 1 unsure). The human Dashboard review of the 50 chemicals by C.L. is recorded in the `reviewer1` and `note` columns of that file (48 ok, 2 unsure) and in `results/audit_forms/identity_audit_reviewer1_completed.xlsx` (added 2026-11-29); `reviewer2` is empty because there was no second reviewer.
+- Step 31: `scripts/31_workflow_figure.py` -> `figures/fig0_workflow.*` (manuscript Figure 1).
+- Steps 32-33: `scripts/32_audit_forms.py` -> `results/audit_forms/` (optional human review forms, unfilled); `scripts/33_audit_agreement.py` (needs the filled forms; not run).
+- Step 34: `scripts/34_pubchem_lookup_check.py` -> `results/step34_pubchem_lookup.csv` (automated PubChem identity lookup of 80 chemicals: 70 confirmed, all 15 analysed chemicals). `scripts/34_dashboard_lookup.py` needs a CTX API key and was never run. `results/dashboard_fields_from_local_dsstox.csv` is an export from the study's own DSSTox dump, not a Dashboard lookup.
+- Step 35 (post hoc): `scripts/35_auc_replication_check.py` independently re-implements the unadjusted cross-validated AUC comparison of step 26 and repeats it over 100 fold assignments and with a bootstrap that repeats the cross-validation (output printed; summarised in the decision log 2026-11-29 and manuscript section 4.3).
+- Manuscript: `paper/manuscript.md` and `paper/abstract.md` are the sources (built by `paper/build_pdf.py` into `paper/manuscript.pdf` and `paper/manuscript.docx`). `paper/manuscript_revised.docx` is the authors' editable Word version after the 2026-11-29 review revision; the markdown source was regenerated from it on 2026-11-29 so the two have the same text.
+
+- 2026-11-29: `results/tier1_dashboard_pull.csv` is the live Dashboard capture (name, CAS) for the 30 spot-check chemicals, made by `scripts/18_dashboard_pull.py`.
+
+- Merged 2026-11-29 from branch `claude/wonderful-brown-alnhw6`: `scripts/18_dashboard_pull.py` (shares the number 18 with `scripts/18_identity_sensitivity.py`; it is the live Dashboard pull), `results/tier1_dashboard_pull.csv` (30-chemical spot check, CAS matched 30 of 30), `results/tier1_audit_sample_50_dashboard_pull.csv` and `results/tier1_audit_50_final.csv` (50-chemical sample: live Dashboard pull with CAS matched 50 of 50, combined with reviewer 1's labels: 48 ok, 2 unsure), `results/tier1_audit_sample_50_reviewer1.xlsx` (the completed form). `paper/manuscript_current_with_audit.md` and `paper/manuscript_current_editable.docx` are earlier copies of the paper from that branch; `paper/manuscript.md` and `paper/manuscript_revised.docx` are current.

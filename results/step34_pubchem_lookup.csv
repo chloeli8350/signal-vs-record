@@ -1,0 +1,81 @@
+set,dtxsid,cas_all,canonical_name,dsstox_preferred_name,cas_used,n_pubchem_records,cas_listed_in_pubchem,pubchem_first_name,fda_name_in_pubchem,dsstox_name_in_pubchem,dtxsid_in_pubchem,status,tier,in_analysis_population
+audit50,DTXSID2044185,9001-92-7,"ENZYMES, PROTEOLYTIC",Proteinase from B. Subtilis,9001-92-7,0,False,,False,False,False,cas_not_found,Tier 3,False
+audit50,DTXSID3021805,94-62-2,PIPERINE,Piperine,94-62-2,1,True,piperine,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID7047649,122-91-8,ANISYL FORMATE,4-Methoxybenzyl formate,122-91-8,1,True,4-Methoxybenzyl formate,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID5027019,124-10-7,METHYL MYRISTATE,Methyl tetradecanoate,124-10-7,1,True,Methyl tetradecanoate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID60177045,2253-73-8,ISOPROPYL ISOTHIOCYANATE,Isopropyl isothiocyanate,2253-73-8,1,True,Isopropyl isothiocyanate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID0047610,104-53-0,3-PHENYLPROPIONALDEHYDE,3-Phenylpropanal,104-53-0,1,True,3-Phenylpropanal,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID30890592,4696-56-4,CALCIUM LAURATE,Calcium dodecanoate,4696-56-4,1,True,Calcium laurate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID1022138,928-97-2,TRANS-3-HEXENOL,trans-Hex-3-en-1-ol,928-97-2,1,True,trans-3-Hexen-1-ol,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID00904276,1319-88-6,BENZALDEHYDE GLYCERYL ACETAL,Benzaldehyde glyceryl acetal,1319-88-6,1,True,1319-88-6,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9021924,110-86-1,PYRIDINE,Pyridine,110-86-1,1,True,PYRIDINE,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID7052490,7492-44-6,ALPHA-BUTYLCINNAMALDEHYDE,alpha-Butylcinnamaldehyde,7492-44-6,1,True,alpha-Butylcinnamaldehyde,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID60199323,5132-75-2,OCTYL HEPTANOATE,Octyl heptanoate,5132-75-2,1,True,Octyl heptanoate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9029227,2050-08-0,AMYL SALICYLATE,Pentyl 2-hydroxybenzoate,2050-08-0,1,True,Amyl salicylate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9047679,3777-69-3,2-PENTYLFURAN,2-Pentylfuran,3777-69-3,1,True,2-PENTYLFURAN,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID0021961,119-61-9,BENZOPHENONE,Benzophenone,119-61-9,1,True,BENZOPHENONE,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID10159932,13679-74-8,2-ACETYL-5-METHYLTHIOPHENE,2-Acetyl-5-methylthiophene,13679-74-8,1,True,2-Acetyl-5-methylthiophene,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID3064803,7779-41-1,DECANAL DIMETHYL ACETAL,"Decane, 1,1-dimethoxy-",7779-41-1,1,True,"1,1-Dimethoxydecane",True,True,True,confirmed,Tier 1,False
+audit50,DTXSID6021082,1936-15-8,D&C Orange No. 3,C.I. Acid Orange 10,1936-15-8,1,True,C.I. Acid Orange 10,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID6047650,123-19-3,4-HEPTANONE,4-Heptanone,123-19-3,1,True,4-Heptanone,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9047419,21834-92-4,5-METHYL-2-PHENYL-2-HEXENAL,5-Methyl-2-phenyl-2-hexenal,21834-92-4,1,True,5-Methyl-2-phenyl-2-hexenal,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID70888756,156324-82-2,MENTHYL PROPYLENE GLYCOL CARBONATE,Menthyl 2-hydroxypropyl carbonate,156324-82-2,1,True,156324-82-2,False,False,True,confirmed,Tier 1,False
+audit50,DTXSID7047564,1195-32-0,"P,ALPHA-DIMETHYLSTYRENE",1-Methyl-4-(prop-1-en-2-yl)benzene,1195-32-0,1,True,1195-32-0,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID30215862,6561-39-3,HEXYL NONANOATE,Hexyl nonanoate,6561-39-3,1,True,hexyl nonanoate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID10191074,37645-62-8,2-PENTYLTHIAZOLE,2-Pentylthiazole,37645-62-8,1,True,2-Pentylthiazole,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID8029157,122-40-7,ALPHA-AMYLCINNAMALDEHYDE,alpha-Amylcinnamaldehyde,122-40-7,1,True,alpha-Amylcinnamaldehyde,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID7052280,6107-56-8,CALCIUM CAPRYLATE,Calcium octanoate,6107-56-8,1,True,CALCIUM OCTANOATE,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9021978,123-15-9,2-METHYLPENTANAL,2-Methylpentanal,123-15-9,1,True,2-Methylpentanal,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID3044754,142-19-8,ALLYL HEPTANOATE,Prop-2-en-1-yl heptanoate,142-19-8,1,True,Allyl heptanoate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID501086858,27233-92-7,"PHENOL-FORMALDEHYDE, CROSS-LINKED, TETRAETHYLENEPENTAMINE ACTIVATED","Formaldehyde, polymer with N1-(2-aminoethyl)-N2-[2-[(2-aminoethyl)amino]ethyl]-1,2-ethanediamine and phenol",27233-92-7,1,True,TETRAETHYLENEPENTAMINE,False,False,False,cas_found_name_not_matched,Tier 1,False
+audit50,DTXSID4095261,63393-89-5,COUMARONE-INDENE RESINS,Coumarone-indene resins,63393-89-5,0,False,,False,False,False,cas_not_found,Tier 3,False
+audit50,DTXSID8047135,137-06-4,O-TOLUENETHIOL,2-Methylbenzenethiol,137-06-4,1,True,2-Methylbenzenethiol,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID101019415,5438-31-3,N-GLUCONYL ETHANOLAMINE,N-(2-Hydroxyethyl)-D-gluconamide,5438-31-3,1,True,N-Gluconyl ethanolamine,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID201019799,1093200-92-0,"3-[(4-AMINO-2,2-DIOXIDO-1H-2,1,3-BENZOTHIADIAZIN-5-YL)OXY]-2,2-DIMETHYL-N-PROPYLPROPANAMIDE","3-[(4-Amino-2,2-dioxido-1H-2,1,3-benzothiadiazin-5-yl)oxy]-2,2-dimethyl-N-propylpropanamide",1093200-92-0,1,True,1093200-92-0,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID0049654,9003-55-8,BUTADIENE-STYRENE RUBBER,"1,3-Butadiene-styrene copolymer",9003-55-8,0,False,,False,False,False,cas_not_found,Tier 1,False
+audit50,DTXSID40196219,4455-13-4,ETHYL 2-(METHYLTHIO)ACETATE,Ethyl (methylthio)acetate,4455-13-4,1,True,Ethyl (methylthio)acetate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID7025346,623-17-6,FURFURYL ACETATE,Furfuryl acetate,623-17-6,1,True,Furfuryl acetate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9041491,104-54-1,CINNAMYL ALCOHOL,3-Phenyl-2-propen-1-ol,104-54-1,1,True,cinnamyl alcohol,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID401351454,4089-07-0,L-TYROSINE ETHYL ESTER HYDROCHLORIDE,Ethyl L-tyrosinate hydrochloride,4089-07-0,1,True,4089-07-0,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID7021940,111-87-5,1-OCTANOL,1-Octanol,111-87-5,1,True,1-octanol,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID1057583,8046-74-0,POTASSIUM SALTS OF FATTY ACIDS,"Fatty acids, potassium salts",8046-74-0,0,False,,False,False,False,cas_not_found,Tier 3,False
+audit50,DTXSID4047046,15706-73-7,N-BUTYL 2-METHYLBUTYRATE,Butyl 2-methylbutyrate,15706-73-7,1,True,Butyl 2-methylbutyrate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID2046412,72-19-5,L-THREONINE,L-Threonine,72-19-5,1,True,L-threonine,True,True,True,confirmed,Tier 1,True
+audit50,DTXSID501009828,8015-65-4,"AMYRIS, OIL (AMYRIS BALSAMIFERA L.)","Oils, amyris",8015-65-4,0,False,,False,False,False,cas_not_found,Tier 3,False
+audit50,DTXSID601316363,20125-81-9,(E)-2-OCTEN-4-OL,(2E)-2-Octen-4-ol,20125-81-9,1,True,2-Octen-4-ol,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID9063370,4230-97-1,ALLYL OCTANOATE,Allyl octanoate,4230-97-1,1,True,Allyl octanoate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID4034782,8000-46-2,"GERANIUM, OIL (PELARGONIUM SPP.)",Oil of geranium,8000-46-2,0,False,,False,False,False,cas_not_found,Tier 3,False
+audit50,DTXSID20894862,21593-77-1,S-ALLYL-L-CYSTEINE,S-Allylcysteine,21593-77-1,1,True,S-allyl-L-cysteine,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID4044248,60837-57-2,ANOXOMER,Anoxomer,60837-57-2,0,False,,False,False,False,cas_not_found,Tier 3,False
+audit50,DTXSID00861810,141-11-7,RHODINYL ACETATE,"7-Octen-1-ol, 3,7-dimethyl-, 1-acetate",141-11-7,1,True,Rhodinyl acetate,True,True,True,confirmed,Tier 1,False
+audit50,DTXSID30867183,65813-53-8,2-PHENYLPROPYL ISOBUTYRATE,"Propanoic acid, 2-methyl-, 2-phenylpropyl ester",65813-53-8,1,True,2-Phenylpropyl isobutyrate,True,True,True,confirmed,Tier 1,False
+spot30,DTXSID3064142,6221-93-8,DODECYL PROPIONATE,,6221-93-8,1,True,dodecyl propanoate,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID4047674,28664-35-9,"4,5-DIMETHYL-3-HYDROXY-2,5-DIHYDROFURAN-2-ONE",,28664-35-9,1,True,28664-35-9,True,False,True,confirmed,Tier 1,True
+spot30,DTXSID80156296,13002-09-0,ACETALDEHYDE DIISOAMYL ACETAL,,13002-09-0,1,True,13002-09-0,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID2072881,82654-98-6,VANILLYL BUTYL ETHER,,82654-98-6,1,True,Vanillyl butyl ether,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID50211780,6270-56-0,ETHYL FURFURYL ETHER,,6270-56-0,1,True,6270-56-0,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID3024736,99-48-9,CARVEOL,,99-48-9,1,True,CARVEOL,True,False,True,confirmed,Tier 1,True
+spot30,DTXSID2067400,28588-73-0,"BIS(2,5-DIMETHYL-3-FURYL) DISULFIDE",,28588-73-0,1,True,28588-73-0,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID6068858,53498-32-1,"4,5-DIMETHYL-2-ISOBUTYLTHIAZOLE",,53498-32-1,1,True,"2-Isobutyl-4,5-dimethylthiazole",True,False,True,confirmed,Tier 1,False
+spot30,DTXSID7044475,491-07-6,DL-ISOMENTHONE,,491-07-6,3,True,dl-Isomenthone,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID30965471,51200-86-3,6-HYDROXYCARVONE,,51200-86-3,1,True,6-Hydroxycarvone,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID0064915,10031-71-7,2-METHYL-4-PHENYL-2-BUTYL ISOBUTYRATE,,10031-71-7,1,True,10031-71-7,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID00862827,2084-19-7,2-PENTANETHIOL,,2084-19-7,1,True,Pentane-2-thiol,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID5060431,589-59-3,2-METHYLPROPYL-3-METHYLBUTYRATE,,589-59-3,1,True,ISOBUTYL ISOVALERATE,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID80893977,16940-66-2,SODIUM BOROHYDRIDE,,16940-66-2,1,True,NaBH4,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID5023958,10049-04-4,CHLORINE DIOXIDE,,10049-04-4,1,True,CHLORINE DIOXIDE,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID10861583,55-10-7,HYDROXY(4-HYDROXY-3-METHOXYPHENYL)ACETIC ACID,,55-10-7,1,True,Vanillylmandelic acid,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID9041811,115-25-3,OCTAFLUOROCYCLOBUTANE,,115-25-3,1,True,Octafluorocyclobutane,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID5063998,5760-50-9,METHYL 9-UNDECENOATE,,5760-50-9,1,True,Methyl 9-undecenoate,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID60946036,233665-90-2,ACETALDEHYDE HEXYL ISOAMYL ACETAL,,233665-90-2,1,True,Acetaldehyde hexyl isoamyl acetal,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID9044663,3734-67-6,Ext. D&C Red No. 11,,3734-67-6,1,True,3734-67-6,False,False,True,confirmed,Tier 1,True
+spot30,DTXSID2023648,59-43-8,THIAMINE,,59-43-8,1,True,thiamine,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID30868897,85392-04-7,6-DECENOIC ACID,,85392-04-7,1,True,(E)-6-decenoic acid,True,False,False,confirmed,Tier 1,False
+spot30,DTXSID6051227,26099-09-2,POLYMALEIC ACID,,26099-09-2,0,False,,False,False,False,cas_not_found,Tier 1,False
+spot30,DTXSID8026488,79-92-5,CAMPHENE,,79-92-5,1,True,CAMPHENE,True,False,True,confirmed,Tier 1,True
+spot30,DTXSID80861732,109-30-8,DIETHYLENE GLYCOL DISTEARATE,,109-30-8,1,True,Diethylene glycol distearate,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID8060163,519-34-6,Fustic,,519-34-6,1,True,Maclurin,False,False,True,confirmed,Tier 1,False
+spot30,DTXSID6047602,103-28-6,BENZYL ISOBUTYRATE,,103-28-6,1,True,Benzyl isobutyrate,True,False,True,confirmed,Tier 1,False
+spot30,DTXSID2044769,103-95-7,2-METHYL-3-(P-ISOPROPYLPHENYL) PROPIONALDEHYDE,,103-95-7,1,True,103-95-7,True,False,True,confirmed,Tier 1,True
+spot30,DTXSID4047707,67952-65-2,METHYL-(3 OR 5 OR 6)-(METHYLTHIO)PYRAZINE (MIXTURE OF ISOMERS),,67952-65-2,1,True,Methyl(methylthio)pyrazine,False,False,False,cas_found_name_not_matched,Tier 1,False
+spot30,DTXSID301358671,98114-32-0,C.I. Reactive Red 180,,98114-32-0,2,True,Reactive Red 180,True,False,True,confirmed,Tier 1,False

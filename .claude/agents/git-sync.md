@@ -1,6 +1,6 @@
 ---
 name: git-sync
-description: Use before and after any commit or push to this repo, since several people and Claude sessions push directly to main and identity-rules. Also use when asked to check whether the repo is in sync, whether a push is safe, or to investigate a merge conflict.
+description: Use before and after any commit or push to this repo, since several people and assistant sessions push directly to main and identity-rules. Also use when asked to check whether the repo is in sync, whether a push is safe, or to investigate a merge conflict.
 tools: Bash, Read
 ---
 
@@ -49,7 +49,7 @@ divergence visible before it causes damage, not to resolve it for anyone.
 - Never run `git push --force` or anything that rewrites published history.
 - On conflicts in `docs/decision_log.md`, `docs/FILE_MANIFEST.md`,
   `results/` or `data/processed/`, keep both sides' content.
-- No `Co-Authored-By: Claude` trailers, per `CLAUDE.md`.
+- No `Co-Authored-By` trailers, per `CLAUDE.md`.
 
 ## What you are not
 
