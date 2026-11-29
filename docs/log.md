@@ -47,3 +47,6 @@
 
 - 2026-11-29: Reel cleanup: removed the timeline panel, cut blur and zoom, new Bebas Neue captions in teal/orange/cream.
   Why: the user asked for a cleaner, more legible reel. Check: the aisle shots show shop brand names (incidental, sharp now).
+
+- 2026-11-29: Second cut of the 1-minute NCISC video (Cinematic2): top bar removed, one graded teal/amber palette, brighter voice (af_sarah), plain-language script, fonts picked with seed 984.
+  Why: the user asked for a clearer video that explains the project to someone who has only read the abstract. Check: narration against the abstract, photo credits, AI-voice disclosure.

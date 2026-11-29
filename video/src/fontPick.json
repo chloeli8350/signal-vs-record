@@ -1,0 +1,25 @@
+{
+ "seed": 984,
+ "fonts": {
+  "display": {
+   "pkg": "bowlby-one",
+   "file": "bowlby-one-latin-400-normal.woff2",
+   "italic": false
+  },
+  "serif": {
+   "pkg": "bodoni-moda",
+   "file": "bodoni-moda-latin-400-italic.woff2",
+   "italic": true
+  },
+  "mono": {
+   "pkg": "space-mono",
+   "file": "space-mono-latin-400-normal.woff2",
+   "italic": false
+  },
+  "caption": {
+   "pkg": "paytone-one",
+   "file": "paytone-one-latin-400-normal.woff2",
+   "italic": false
+  }
+ }
+}
