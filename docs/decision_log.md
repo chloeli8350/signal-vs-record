@@ -630,3 +630,12 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - **Spot-checked against results files:** 6/104 and 0/350, risk difference 0.058 (0.000-0.127), permutation p-values, mixed-model odds ratios (1.10, 1.87, 1.39, chemical attention 1.62), attention strata (57/5,885, 14/195, 5/35), the 205/180/25/8 split, AUC values and gains (step 26/27 files). The co-mention file has 203 distinct pairs covering the 205 observations, so 154/205 and 51/205 are observation counts.
 - Not checked line by line: every other number in the paper (Tables 1-6, sensitivity estimates).
 - AI involvement: done by Claude at the user's request.
+
+## 2026-11-29 - Pre-publication checks and release tag (AI-assisted)
+
+- **Viewed before this entry:** all results through step 27 and later checks. No result changed.
+- **Checked against the saved results:** Tables 1-4 (all rows), the strict and Primary + Related estimates and sensitivity rows, permutation tests, hurdle model (3.7), use-class results and counts (3.9), Tier 2 and ER/AR (3.6), the attention strata and the 205/180/25/8 split. All matched. `results/funnel.csv` rows for steps 10-11 are empty (the numbers are in `results/funnel_ctd_link_v2.csv`); Table 1's "23 flagged, kept" row is intentionally different from the funnel's "23 excluded".
+- **Fixed:** the `TABLES:START/END` markers that `scripts/22_paper_tables.py` needs were lost when the paper source was regenerated from the Word file; restored. The script's Table 2-4 captions now match the authors' wording, so re-running it reproduces the paper's tables exactly.
+- **Scan before making the repo public:** no keys, tokens or passwords found; no raw data tracked; largest file 39 MB. Git history carries the two authors' personal email addresses in commit metadata (cannot be changed without rewriting history, which this project forbids). Names appear in the paper, decision log and review files.
+- **Release tag:** `manuscript_v1` was created locally on the final commit. Pushing it from this environment failed with HTTP 403 (same as earlier tag pushes), so it must be pushed from another machine. `step28`-`step34` have no tags.
+- AI involvement: done by Claude at the user's request.
