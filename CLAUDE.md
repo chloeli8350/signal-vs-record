@@ -100,8 +100,8 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 - Merge the working branches into `main` (steps 26-35 and the revised paper
   are not on `main`). Do not merge `backup-untracked` wholesale.
 - No release tag or DOI has been issued for the paper; the manuscript cites tag
-  `manuscript_v1`, which exists locally but could not be pushed from the cloud
-  environment (HTTP 403); push it from another machine.
+  `submission_v1`, to be created on the merged `main`. The remote tag
+  `manuscript_v1` points to an old commit and should be deleted.
 - Not done: the restricted-assay-universe sensitivity analysis and a
   statistician's check of the AUC intervals. The 30-chemical Dashboard spot check
   was run as a live pull (CAS only); the manuscript's limitations paragraph still

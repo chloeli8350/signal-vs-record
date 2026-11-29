@@ -194,9 +194,9 @@ what the authors checked themselves.
 ## Known open items
 
 - The manuscript's data-availability statement refers to the git tag
-  `manuscript_v1`. Pushing that tag from the cloud environment failed (HTTP 403),
-  so run `git push origin manuscript_v1` from a machine where it works. No
-  permanent release or DOI has been issued.
+  `submission_v1`, to be created on the merged `main`. The tag `manuscript_v1`
+  already on the remote points to an old commit (26 November) and should be
+  deleted. No permanent release or DOI has been issued.
 - The 30-chemical CompTox Dashboard spot check was run as a live page pull
   (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; names not judged by a
   human). The manuscript's limitations paragraph still says it was replaced by
