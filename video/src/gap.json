@@ -1,0 +1,50 @@
+[
+ {
+  "dtxsid": "DTXSID1034769",
+  "gid": 1559,
+  "pm": 0.0,
+  "ep": 2
+ },
+ {
+  "dtxsid": "DTXSID4040713",
+  "gid": 1557,
+  "pm": 3.0,
+  "ep": 2
+ },
+ {
+  "dtxsid": "DTXSID4040713",
+  "gid": 1559,
+  "pm": 3.0,
+  "ep": 2
+ },
+ {
+  "dtxsid": "DTXSID9020582",
+  "gid": 1557,
+  "pm": 5.0,
+  "ep": 2
+ },
+ {
+  "dtxsid": "DTXSID9020582",
+  "gid": 1565,
+  "pm": 5.0,
+  "ep": 2
+ },
+ {
+  "dtxsid": "DTXSID3020209",
+  "gid": 1544,
+  "pm": 32.0,
+  "ep": 2
+ },
+ {
+  "dtxsid": "DTXSID8031077",
+  "gid": 1557,
+  "pm": 262.0,
+  "ep": 3
+ },
+ {
+  "dtxsid": "DTXSID8031077",
+  "gid": 1559,
+  "pm": 262.0,
+  "ep": 2
+ }
+]

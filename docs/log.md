@@ -32,3 +32,6 @@
 
 - 2026-11-29: Added docs/video_concept.md (draft storyboard for the NCISC video).
   Why: planning the project demo video. Check: numbers match the final paper before filming.
+
+- 2026-11-29: Added video/ (Remotion project that renders the NCISC demo video from the real result files).
+  Why: the project demo video. Check: the on-screen numbers match the paper, and that the Remotion license suits a student competition entry.
