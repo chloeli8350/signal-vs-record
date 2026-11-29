@@ -41,3 +41,6 @@
 
 - 2026-11-29: Added video "Reel" (9:16, 17.5 s) that follows the structure of the supplied reference reel, plus scripts/reel_audio.py.
   Why: the user asked for a paper video in that exact format. Check: narration wording, the photo credits (two CC BY-SA photos), and that the voice being AI-generated is disclosed.
+
+- 2026-11-29: Layered the supplied music (from 7.0 s of the user-provided audio) onto the reel via video/scripts/reel_add_music.py.
+  Why: the user asked for the original music track in the reel. Check: the music is third-party, so confirm you may post it; the earlier mix is kept as public/reel_audio_v1.mp3.
