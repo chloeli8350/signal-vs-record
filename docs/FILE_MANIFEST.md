@@ -167,3 +167,4 @@ step13/14 results, so a full merge would roll back newer committed work).
 - Housekeeping 2026-11-27: `results/tier1_spotcheck.csv` is the seeded sample (seed 20261127) of 30 Tier 1 chemicals for the CompTox Dashboard spot check; result columns are empty until the lookups are done. Tags `step21a_results_v1` .. `step21d_results_v1` (annotated, created after the work was committed). See the decision log entry "2026-11-27 - Housekeeping".
 - Step 24: `scripts/24_power_simulation.py` -> `results/step24_power.csv` (post hoc detectable-effect simulation; decision log 2026-11-27).
 - Step 25: `scripts/25_activity_variants.py` -> `results/step25_activity_variants.csv` (decision log 2026-11-27).
+- 2026-11-29: `results/tier1_dashboard_pull.csv` is the live Dashboard capture (name, CAS) for the 30 spot-check chemicals, made by `scripts/18_dashboard_pull.py`.

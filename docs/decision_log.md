@@ -390,3 +390,9 @@ step 13/14 results were known, with the amendment text and implementing code dra
 ## 2026-11-27 - Abstract and Discussion wording tightened (AI-assisted)
 
 - At the user's request, `paper/abstract.md` and manuscript §4.1 and §4.3 now state that agreement beyond chance is weak (kappa 0.10), the within-chemical permutation test is not clearly significant (p = 0.14; 0.074 stratified by relationship), prediction accuracy was not evaluated, the extra post hoc analyses were null (29 tests), and the design's detectable effect is about 0.03-0.08. Wording only; no analysis or number changed.
+
+## 2026-11-29 - Live CompTox Dashboard pull for the Tier 1 spot check
+
+- Pulled the live Dashboard page for each of the 30 seeded Tier 1 spot-check chemicals (`scripts/18_dashboard_pull.py`) into `results/tier1_dashboard_pull.csv`, stamped with retrieval time. The seeded `results/tier1_spotcheck.csv` was left untouched.
+- Result: 30 of 30 pages loaded; CAS matches our record for 30 of 30. Names differ in wording for many rows (the Dashboard uses its own preferred/index names, e.g. "Lauryl propionate" vs "DODECYL PROPIONATE"); the `name_agrees_exact` column is a strict text match only, so name judgments still need a human read.
+- No ToxCast-vs-CTD results were viewed. AI involvement: Claude ran the pull and wrote the script.
