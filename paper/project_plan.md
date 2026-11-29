@@ -47,7 +47,7 @@ We asked whether chemical-gene pairs for U.S. Food and Drug Administration (FDA)
 | Data (FDA, EPA ToxCast and DSSTox, CTD, PubMed): public and free | $0 |
 | Software (Python, R, pandoc, git): open source | $0 |
 | Computing: the authors' own computers and free cloud tools | $0 |
-| AI assistant access (Claude) | [AUTHORS: enter the actual cost, or $0] |
+| AI assistant access | [AUTHORS: enter the actual cost, or $0] |
 | Printing, if a paper copy is requested | [AUTHORS: estimate] |
 | **Total** | [AUTHORS: sum] |
 
@@ -55,7 +55,7 @@ We asked whether chemical-gene pairs for U.S. Food and Drug Administration (FDA)
 
 - **Ethics and data:** Only public, aggregate data were used. No human or animal subjects, so no ethics review was needed [AUTHORS: confirm with the organizers].
 - **Pre-specification and honesty:** Analysis rules were written and time-stamped before results were examined wherever possible. Analyses added after results were seen are labeled post hoc in the paper, and errors found along the way were corrected and recorded.
-- **AI use:** Claude assisted with code, analysis plans and drafting; both authors made the assay and compatibility reviews. The paper's section 5 states exactly what was AI-assisted.
+- **AI use:** An AI assistant assisted with code, analysis plans and drafting; both authors made the assay and compatibility reviews. The paper's section 5 states exactly what was AI-assisted.
 - **Reproducibility:** Data versions and file checksums were recorded, code uses fixed random seeds, and automated tests reproduce the frozen results.
 - **Main limitations:** Small strict-level sample (6 matching records), CAS-based identity checks only, noisy literature counts, and exploratory models. These are stated in the Discussion.
 - **Mentorship:** Dr. Jayasundara [AUTHORS: add first name, affiliation and the guidance provided].

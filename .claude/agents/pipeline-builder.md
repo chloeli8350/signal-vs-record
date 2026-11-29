@@ -55,7 +55,7 @@ Read, in this order:
   `docs/FILE_MANIFEST.md`'s "Frozen points" table before proceeding.
 - Write scripts, run them, and commit the results. No human sign-off is
   needed first.
-- No `Co-Authored-By: Claude` trailers, per `CLAUDE.md`.
+- No `Co-Authored-By` trailers, per `CLAUDE.md`.
 - Never delete a file. A replaced script or output gets a `superseded_`
   prefix, per `docs/FILE_MANIFEST.md`'s existing convention, and the
   manifest gets updated to match.

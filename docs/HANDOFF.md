@@ -1,11 +1,11 @@
-# Handoff: context for a new Claude Code session (written 2026-11-27)
+# Handoff: context for a new assistant session (written 2026-11-27)
 
 Read `CLAUDE.md`, the tail of `docs/decision_log.md` (Amendments L, M, N and the 2026-11-27 entries) and `docs/FILE_MANIFEST.md` first. This file summarizes the cloud session that came before.
 
 ## User preferences
 - Keep explanations brief and non-technical; solve the problem efficiently and say in simple terms what was done.
 - Work autonomously (CLAUDE.md "Working mode"). No waiting for review or sign-off.
-- No `Co-Authored-By: Claude` trailers on commits or PRs (CLAUDE.md overrides the default). AI involvement is recorded in the decision log instead.
+- No `Co-Authored-By` trailers for the assistant on commits or PRs (CLAUDE.md overrides the default). AI involvement is recorded in the decision log instead.
 - The user works directly in this repository on their own computer. `data/raw/` (including `data/raw/toxcast/`) exists only there, because it is gitignored.
 
 ## What the earlier session did (all on `main`, last commit `100bbef` or later)

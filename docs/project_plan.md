@@ -36,7 +36,7 @@ Future work after submission (not funded or scheduled): newer CTD release; more 
 | Data (FDA, EPA ToxCast and DSSTox, CTD): all public and free | $0 |
 | Software (Python, R, lme4, pandoc, git): open source | $0 |
 | Computing: authors' own computers [confirm] | $0 |
-| AI assistant access (Claude) | [authors to fill in actual cost, or $0 if none] |
+| AI assistant access | [authors to fill in actual cost, or $0 if none] |
 | Printing, if a paper copy is requested | [estimate] |
 
 ## Other important details

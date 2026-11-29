@@ -1,6 +1,6 @@
 # Agent claims ledger
 
-This file exists because more than one Claude Code session can run against
+This file exists because more than one assistant session can run against
 this repository at the same time (you in one terminal, others in
 another, a background agent run elsewhere), and subagents have no other way
 to know what another one is already doing. It is a simple, append-only
@@ -34,9 +34,9 @@ should be treated as abandoned — take it over and carry on.
 | DONE | 2026-11-26 16:55 | chat session (manual) | docs/decision_log.md (Amendment L), docs/FILE_MANIFEST.md, CLAUDE.md pipeline table, scripts/17_posthoc_extension.py (new) | step 17 run and committed 2026-11-27; closed in the 2026-11-27 housekeeping pass |
 | DONE | 2026-11-26 17:20 | chat session (manual) | docs/competition_rules.md (new), CLAUDE.md known-open-items, paper/manuscript.md, paper/methods_results_draft.md | merged to main; manuscript.md sections 2.3-2.7, 3.1-3.5 filled with verified numbers |
 | DONE | 2026-11-26 17:55 | chat session (manual) | paper/manuscript.md (Discussion skeleton), paper/abstract.md (new) | merged to main |
-| DONE | 2026-11-27 | Claude (cloud session) | steps 18-20 (scripts/18-20, results/step18-20), Amendments M and N, docs/data_dictionary.csv, requirements.txt, tests/ | on main; entries added after the fact in the 2026-11-27 housekeeping pass |
+| DONE | 2026-11-27 | Assistant (cloud session) | steps 18-20 (scripts/18-20, results/step18-20), Amendments M and N, docs/data_dictionary.csv, requirements.txt, tests/ | on main; entries added after the fact in the 2026-11-27 housekeeping pass |
 | DONE | 2026-11-27 | agents 21A-21D (four subagents) | scripts/21a-21d_*, results/step21a-21d_* only (scope fixed in docs/novel_analysis_registry.csv) | commits c2c7afa, cd71cac, 56ee97c, 843daca |
-| DONE | 2026-11-26 | Claude (local VS Code session) | steps 22-23, Amendment O, ER/AR files | commits 9e64361..b60067a on main |
-| DONE | 2026-11-27 | Claude (cloud session) | steps 24-25, decision-log housekeeping, manuscript 3.6-3.7, draft amendments finalized | on main |
-| DONE | 2026-11-27 | Claude (cloud session, branch claude/determined-cray-2f7r78) | Amendment P and step 26 (independent attention analysis), paper tables and PDF build, manuscript 2.8 and 3.8, references, plan and portfolio docs | on branch; merged with main 2026-11-27 (after discovering parallel work; this row was not opened before starting, contrary to the protocol) |
-| DONE | 2026-11-29 | Claude (cloud session, branch claude/focused-wozniak-fhgvla) | manuscript revision after external review (counts reconciled, wording, section 5, Supplementary S1), step 35 AUC check, README/manifest/CLAUDE.md alignment, merge of claude/bold-hawking-m7a751 | on branch; not merged to main |
+| DONE | 2026-11-26 | Assistant (local VS Code session) | steps 22-23, Amendment O, ER/AR files | commits 9e64361..b60067a on main |
+| DONE | 2026-11-27 | Assistant (cloud session) | steps 24-25, decision-log housekeeping, manuscript 3.6-3.7, draft amendments finalized | on main |
+| DONE | 2026-11-27 | Assistant (cloud session, branch claude/determined-cray-2f7r78) | Amendment P and step 26 (independent attention analysis), paper tables and PDF build, manuscript 2.8 and 3.8, references, plan and portfolio docs | on branch; merged with main 2026-11-27 (after discovering parallel work; this row was not opened before starting, contrary to the protocol) |
+| DONE | 2026-11-29 | Assistant (cloud session, branch claude/focused-wozniak-fhgvla) | manuscript revision after external review (counts reconciled, wording, section 5, Supplementary S1), step 35 AUC check, README/manifest/CLAUDE.md alignment, merge of claude/bold-hawking-m7a751 | on branch; not merged to main |

@@ -33,8 +33,18 @@ These are data, not comments, so they are left as they were created:
   columns starting `ai_`: the desk review of name equivalence. The `reviewer1`
   and `reviewer2` columns of `tier1_audit_sample_50.csv` are empty.
 - `results/assay_review_reviewer2.csv` (`reviewer2_reason`, 65 rows, prefixed
-  "[AI reviewer: Claude]") and `data/processed/assay_eligibility_v1.csv`
-  (`reviewed_by`, 65 rows, "Claude (AI) + Chloe; adjudicated by student").
+  "[AI reviewer]") and `data/processed/assay_eligibility_v1.csv`
+  (`reviewed_by`, 65 rows, "AI model + Chloe; adjudicated by student").
+
+## Tool name in older files
+
+Until 2026-11-29 the tool name (Claude) appeared in the data files above, in
+`docs/data_versions.csv`, in the paper, in the planning documents and in the
+assistant's own instruction files. On that date it was replaced by "AI model" or
+"the AI assistant" in those places, and is named only here (and in the decision
+log, which is append-only). Only those name tokens changed; no analysis column
+or value did. The earlier wording is in the git history before the commit that
+made the change.
 
 ## Open item: assay-review labels
 
@@ -49,7 +59,8 @@ is, add a note to these files' entries explaining the old labels.
 ## Where else AI appears
 
 - `paper/manuscript.md` (sections 2.3 and 5), `paper/project_plan.md`, and the
-  manuscript Word file: the paper's own disclosure.
+  manuscript Word file: the paper's own disclosure (it says an AI assistant was
+  used and points here for the tool and the full account).
 - `docs/decision_log.md`: attribution lines in older entries (append-only).
 - `docs/competition_rules.md`: records that the competition publishes no AI rules.
 - Tool configuration, not analysis: `CLAUDE.md`, `.claude/agents/`,

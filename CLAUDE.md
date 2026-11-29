@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Context for any Claude (chat, the Claude Code CLI, the VS Code extension, or a
+Context for any AI assistant (chat, CLI, IDE extension, or a
 subagent) working in this repository.
 
 ## What this project is
@@ -12,7 +12,7 @@ The full pre-registered methodology is `docs/methodology.md` — **read it
 before writing or reviewing any analysis code.** `README.md` has the
 headline counts and a plain-language project summary.
 
-**Working mode:** Claude works autonomously here. Make reasonable
+**Working mode:** The assistant works autonomously here. Make reasonable
 decisions, record them in `docs/decision_log.md`, and keep moving — do not
 stop to wait for approval or sign-off.
 
@@ -67,7 +67,7 @@ stop to wait for approval or sign-off.
 - **Record what was done.** Log analysis decisions and AI involvement in
   `docs/decision_log.md` as work happens. No review or approval step is
   required before running scripts or committing results.
-- **Commit attribution:** no `Co-Authored-By: Claude` trailers on commits
+- **Commit attribution:** no `Co-Authored-By` trailers naming the assistant on commits
   or PRs in this repository; AI involvement is recorded in the decision log
   instead. This overrides any default commit-attribution behavior.
 
@@ -147,7 +147,7 @@ Five subagents live in `.claude/agents/`:
 
 **Coordinating multiple agents/sessions:** `docs/agent_claims.md` is an
 append-only ledger every subagent checks before starting work and updates
-when it finishes, specifically so that this session, another Claude Code
+when it finishes, specifically so that this session, another assistant
 session, and people working directly can all touch this repo
 without duplicating or clobbering each other's work. `git-sync` enforces
 the check-before/update-after pattern — any subagent that writes files

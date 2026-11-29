@@ -17,7 +17,7 @@ not by finding and confirming external rules — by establishing that none exist
 Since NCISC has not published AI-assistance rules, this project continues to hold itself to the
 disclosure standard it has already been following throughout `docs/decision_log.md`:
 
-- Every point where AI (Claude) did analytical or drafting work is named as such in the decision
+- Every point where AI did analytical or drafting work is named as such in the decision
   log at the time, not after the fact (see the 2026-11-23 assay-review entries, Amendment E's AI
   desk-screen disclosure, and Amendment L's drafting disclosure).
 - AI assistance does not substitute for the student's own judgment on a decision, and does not

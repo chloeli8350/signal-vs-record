@@ -30,7 +30,7 @@ for k,v in POLY.items(): lab[k]=('not a single defined chemical',v)
 for k,v in UNS.items(): lab[k]=('unsure',v)
 d['ai_desk_label'] = [lab.get(i,('exact normalized name match',''))[0] for i in d.index]
 d['ai_desk_note'] = [lab.get(i,('',''))[1] for i in d.index]
-d['ai_reviewer'] = 'Claude desk check (not independent human audit)'
+d['ai_reviewer'] = 'AI desk check (not independent human audit)'
 print(d.ai_desk_label.value_counts().to_dict())
 d.drop(columns=['tier']).to_csv('results/step30_audit_sample_check.csv', index=False)
 print(len(d), d.tier_after_cleanup.value_counts(dropna=False).to_dict())

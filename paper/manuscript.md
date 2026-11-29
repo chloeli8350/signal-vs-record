@@ -62,7 +62,7 @@ FDA-source records were linked to DSSTox substances by exact CAS Registry Number
 
 Tier 1 substances were linked to CTD chemical identifiers (Medical Subject Headings, MeSH, identifiers) by exact CAS match. Chemicals without a CAS match were rescued only by exact, case-normalized name or synonym match to CTD, with no fuzzy matching; the 133 candidates were reviewed and accepted, excluded, or marked ambiguous (97 accepted, 33 excluded, 3 ambiguous).
 
-An artificial intelligence (AI) model (Claude, Anthropic) screened candidate links using the file text only, in two steps. (i) Of the 128 CAS-matched chemicals whose names differed between the FDA or DSSTox record and CTD, the AI screen flagged 9 rows (126 were accepted, 1 excluded and 1 ambiguous). V.M. checked all 9 flagged rows and a random 10 of the other 119 against the CTD website (10 of 10 matched); the remaining 109 rows were screened by the AI only. (ii) For the 105 name-only rescue candidates, the rule set in advance was that the AI screen read the names, and C.L. verified every flagged row plus a random 10 of the rest; unflagged rows were screened by the AI only.
+An artificial intelligence (AI) model screened candidate links using the file text only, in two steps. (i) Of the 128 CAS-matched chemicals whose names differed between the FDA or DSSTox record and CTD, the AI screen flagged 9 rows (126 were accepted, 1 excluded and 1 ambiguous). V.M. checked all 9 flagged rows and a random 10 of the other 119 against the CTD website (10 of 10 matched); the remaining 109 rows were screened by the AI only. (ii) For the 105 name-only rescue candidates, the rule set in advance was that the AI screen read the names, and C.L. verified every flagged row plus a random 10 of the rest; unflagged rows were screened by the AI only.
 
 A random audit of 60 linked chemicals was reviewed independently by two reviewers; no identity errors were found (0/60; exact 95% CI 0% to 6.0%), and six rows with an initial "unsure" label from both reviewers were resolved against identifier chains (Unique Ingredient Identifier \[UNII\], CAS, DTXSID, MeSH) to a final "ok" label. A second sample of 50 Tier 1 chemicals, drawn before the identity cleanup described below, was checked by one reviewer (C.L.) against the live EPA CompTox Chemicals Dashboard; there was no second reviewer (section 3.2). Separately, a residual Dashboard check of 5 chemicals flagged during review led to 4 identity exclusions (three polymers or UVCB mixtures with a generic structure and one entry whose DSSTox record was a different substance). These 4 exclusions are a different group from the 6 chemicals the cleanup moved to Tier 3 (below): none of the 4 was in the 50-chemical sample, and they were excluded from the analysis population, not re-tiered. The analysis population is the 523 chemicals with an accepted CTD link, at least one eligible ToxCast result, and no identity exclusion.
 
@@ -242,7 +242,7 @@ The second analysis (section 3.8) replaced that measure with independent PubMed 
 
 # 5. Use of AI assistance and human verification
 
-Claude (Anthropic) was used as an AI assistant in this project. Each use was logged when it happened in the project\'s dated decision log. The authors are responsible for the content. In summary:
+An AI assistant was used in this project; the tool and a fuller account are in the repository file docs/AI_USAGE.md. Each use was logged when it happened in the project\'s dated decision log. The authors are responsible for the content. In summary:
 
 *Identity screening, CAS-matched names (128 rows).* The AI screened the file text only and flagged 9 rows. V.M. checked all 9 and a random 10 of the other 119 against the CTD website (10 of 10 matched). The remaining 109 rows were screened by the AI only, with no independent human check of each row.
 
@@ -250,19 +250,19 @@ Claude (Anthropic) was used as an AI assistant in this project. Each use was log
 
 *Random identity audit (60 chemicals).* Two human reviewers labeled the 60 linked chemicals independently (0 errors; six initial \"unsure\" labels resolved against identifier chains). No AI model acted as a reviewer. Because the sample was drawn from the final analysis population, this is the main sample-based check on the AI-screened rows.
 
-*50-chemical identity sample.* Claude prepared the sample by script and ran an AI desk review of name equivalence for the 28 rows whose names differ, recorded in a column labeled as AI and not counted as an independent audit. One human reviewer (C.L.) then checked each chemical on the live CompTox Dashboard; there was no second reviewer, so no agreement statistic is reported. The 4 residual identity exclusions came from a Dashboard check by one author.
+*50-chemical identity sample.* The AI assistant prepared the sample by script and ran an AI desk review of name equivalence for the 28 rows whose names differ, recorded in a column labeled as AI and not counted as an independent audit. One human reviewer (C.L.) then checked each chemical on the live CompTox Dashboard; there was no second reviewer, so no agreement statistic is reported. The 4 residual identity exclusions came from a Dashboard check by one author.
 
-*Automated identity lookup.* Claude wrote and ran a script that searches PubChem by CAS number and compares names, for 80 chemicals. It involves no judgment by the AI and is reported as an automated check, not an audit.
+*Automated identity lookup.* The AI assistant wrote and ran a script that searches PubChem by CAS number and compares names, for 80 chemicals. It involves no judgment by the AI and is reported as an automated check, not an audit.
 
 *Assay review.* Both independent endpoint reviews (65 endpoints) and the 19 assay-class compatibility labels were made by the two human authors, and V.M. adjudicated disagreements (endpoint agreement 43 of 65, 66.2%). No AI model acted as a reviewer.
 
-*Code and analyses.* Claude helped draft and run the analysis scripts (including the post hoc analyses), the figures, tables and PDF build, and the validation checks. Correctness rests on the 11 internal checks and on rebuilding all endpoint states and observations from the raw files with no mismatches (section 3.6); no separate human line-by-line audit of all code is claimed.
+*Code and analyses.* The AI assistant helped draft and run the analysis scripts (including the post hoc analyses), the figures, tables and PDF build, and the validation checks. Correctness rests on the 11 internal checks and on rebuilding all endpoint states and observations from the raw files with no mismatches (section 3.6); no separate human line-by-line audit of all code is claimed.
 
-*Analysis plans.* Claude drafted several analysis plans and post hoc analyses (the studied-versus-confirmed analysis, the four exploratory questions, the independent-attention analysis and the use-class adjustment) at the authors\' direction or request; each is marked as AI-drafted in the decision log. The research question and hypothesis were set by the authors.
+*Analysis plans.* The AI assistant drafted several analysis plans and post hoc analyses (the studied-versus-confirmed analysis, the four exploratory questions, the independent-attention analysis and the use-class adjustment) at the authors\' direction or request; each is marked as AI-drafted in the decision log. The research question and hypothesis were set by the authors.
 
-*Literature.* Claude ran web searches to find prior work; the authors verified the references from PubMed.
+*Literature.* The AI assistant ran web searches to find prior work; the authors verified the references from PubMed.
 
-*Writing.* The first drafts of the abstract, the Discussion and this statement were written by Claude from the decision log and the saved results. The authors rewrote the Discussion (sections 4.1 to 4.5) in their own words. Later revisions that responded to external review comments, including wording changes to the abstract and Discussion, the reorganization into a main text and Supplementary Material S1, and this section, were made with Claude\'s assistance. All numbers are traceable to saved output files.
+*Writing.* The first drafts of the abstract, the Discussion and this statement were written by the AI assistant from the decision log and the saved results. The authors rewrote the Discussion (sections 4.1 to 4.5) in their own words. Later revisions that responded to external review comments, including wording changes to the abstract and Discussion, the reorganization into a main text and Supplementary Material S1, and this section, were made with the AI assistant\'s help. All numbers are traceable to saved output files.
 
 ---
 
