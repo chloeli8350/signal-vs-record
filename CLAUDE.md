@@ -103,7 +103,8 @@ Read Amendments F through K before touching anything in Part 5 or 6.
   Dashboard; `results/tier1_audit_sample_50.csv` reviewer columns are empty.
   Commit that record.
 - No release tag or DOI has been issued for the paper; the manuscript cites tag
-  `step27_results_v1`. Whether the repository is public is the authors' call.
+  `manuscript_v1`, which exists locally but could not be pushed from the cloud
+  environment (HTTP 403); push it from another machine.
 - Not done: the 30-chemical Dashboard spot check (replaced by the PubChem
   lookup), the restricted-assay-universe sensitivity analysis, a statistician's
   check of the AUC intervals.

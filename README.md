@@ -202,8 +202,9 @@ and which were not. Each use is recorded in `docs/decision_log.md`.
 ## Known open items
 
 - The manuscript's data-availability statement refers to the git tag
-  `step27_results_v1`. No permanent release or DOI has been issued, and the
-  repository's visibility is the authors' decision.
+  `manuscript_v1`. Pushing that tag from the cloud environment failed (HTTP 403),
+  so run `git push origin manuscript_v1` from a machine where it works. No
+  permanent release or DOI has been issued.
 - `results/tier1_audit_sample_50.csv` reviewer columns are empty. The authors
   report that C.L. checked the 50 chemicals on the CompTox Dashboard; that
   record has not been committed.
