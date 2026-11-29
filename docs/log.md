@@ -38,3 +38,6 @@
 
 - 2026-11-29: Added a narrated, scored cinematic version of the demo video (video/src/Cinematic.tsx, video/scripts/).
   Why: a one-minute walkthrough of the paper for the competition. Check: the narration numbers match the paper, the photo credits are right, and your own voice or wording replaces the AI voice if you prefer.
+
+- 2026-11-29: Added video "Reel" (9:16, 17.5 s) that follows the structure of the supplied reference reel, plus scripts/reel_audio.py.
+  Why: the user asked for a paper video in that exact format. Check: narration wording, the photo credits (two CC BY-SA photos), and that the voice being AI-generated is disclosed.

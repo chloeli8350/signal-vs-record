@@ -28,3 +28,18 @@ and shown on the end card. The 96-well plate photo is CC BY-SA 4.0, so keep its 
 The voice is the free offline Kokoro model and the workflow follows the
 [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) kit
 (offline voice, word-timed captions, music and effects synthesised in code).
+
+## The reel (9:16, 17.5 s)
+
+`Reel` mimics the structure of a reference edit-breakdown reel: a letterboxed footage band on top, staircase
+captions, flash cuts, whip transitions, and an annotated edit timeline underneath with a sweeping playhead.
+Every shot, caption time and sound event follows measurements taken from the reference frame by frame
+(`src/reel/data.ts`). The footage, voice and sound are all original to this project.
+
+```bash
+/home/user/voice/.venv/bin/python scripts/reel_audio.py     # voice, sound design, word times, waveform data
+npx remotion render src/index.ts Reel out/signal-vs-record-reel.mp4 --scale=1.5
+```
+
+Photo credits for anything you post with the reel: see `public/img/credits.json`
+(two photos are CC BY-SA 4.0 and need attribution).

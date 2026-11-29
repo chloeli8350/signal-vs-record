@@ -15,6 +15,9 @@ PHOTOS = [
     ("plate", "96-well plate.jpg", "File:96-well plate.jpg"),
     ("library", "Collecting books for readers in the reserve stacks 1964", "Collecting books for readers"),
     ("cdc", "CDC scientist transfers H7N9", "CDC scientist transfers H7N9"),
+    ("keyboard", "Laptop keyboard abstraction", "Laptop keyboard abstraction"),
+    ("dna", "DNA double helix model Berlin", "20251019 Replica DNA double helix model Berlin 04"),
+    ("microscope", "Man using microscope in laboratory LCCN2016882745", "Man using microscope in laboratory"),
 ]
 
 
@@ -28,7 +31,7 @@ def get(url):
         except urllib.error.HTTPError as e:
             if e.code != 429 or attempt == 5:
                 raise
-            time.sleep(8 * (attempt + 1))  # Wikimedia asks clients to back off
+            time.sleep(30 * (attempt + 1))  # Wikimedia asks clients to back off
     raise RuntimeError("unreachable")
 
 
@@ -46,10 +49,12 @@ def find(search, must):
 
 
 os.makedirs("public/img", exist_ok=True)
-credits = {}
+credits = json.load(open("public/img/credits.json")) if os.path.exists("public/img/credits.json") else {}
 import time
 for name, search, must in PHOTOS:
-    time.sleep(10)  # be polite: Wikimedia rate-limits quick bursts
+    if name in credits and os.path.exists(credits[name]["file"]):
+        continue  # already fetched
+    time.sleep(45)  # be polite: Wikimedia rate-limits quick bursts
     p = find(search, must)
     ii = p["imageinfo"][0]
     meta = ii["extmetadata"]
