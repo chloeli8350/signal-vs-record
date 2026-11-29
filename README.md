@@ -197,8 +197,10 @@ what the authors checked themselves.
   `manuscript_v1`. Pushing that tag from the cloud environment failed (HTTP 403),
   so run `git push origin manuscript_v1` from a machine where it works. No
   permanent release or DOI has been issued.
-- The 30-chemical CompTox Dashboard spot check was replaced by the automated
-  PubChem lookup (step 34); `scripts/34_dashboard_lookup.py` was never run.
+- The 30-chemical CompTox Dashboard spot check was run as a live page pull
+  (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; names not judged by a
+  human). The manuscript's limitations paragraph still says it was replaced by
+  the PubChem lookup; the authors should reconcile that wording.
 - The restricted-assay-universe sensitivity analysis was not performed.
 - The AUC intervals come from bootstrapping pooled out-of-fold predictions and
   do not include refitting variation (see manuscript section 4.3 and

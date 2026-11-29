@@ -102,9 +102,10 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 - No release tag or DOI has been issued for the paper; the manuscript cites tag
   `manuscript_v1`, which exists locally but could not be pushed from the cloud
   environment (HTTP 403); push it from another machine.
-- Not done: the 30-chemical Dashboard spot check (replaced by the PubChem
-  lookup), the restricted-assay-universe sensitivity analysis, a statistician's
-  check of the AUC intervals.
+- Not done: the restricted-assay-universe sensitivity analysis and a
+  statistician's check of the AUC intervals. The 30-chemical Dashboard spot check
+  was run as a live pull (CAS only); the manuscript's limitations paragraph still
+  says it was replaced by the PubChem lookup and needs reconciling.
 - Stray branches fully merged into `main` and safe to delete once everyone
   agrees: `cleanup-for-judging`, `merge-main-and-agent-work`, `ready-for-main`,
   `add-step11-scripts`, `compat-final-decisions`, `compat-final-file`,
