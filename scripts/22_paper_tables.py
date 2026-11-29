@@ -91,15 +91,15 @@ txt = f'''# Tables
 
 {md(t1)}
 
-**Table 2. Agreement between ToxCast activity and a compatible CTD record.** Cells show observations with a compatible CTD record over all observations in the group; confidence intervals are chemical-clustered bootstrap intervals.
+**Table 2. Agreement between ToxCast activity and a compatible CTD record.** Cells show observations with a compatible CTD record over all observations in the group; Obs. = observations; CI = confidence interval (chemical-clustered bootstrap); kappa = Cohen's kappa, agreement beyond chance (0 = none, 1 = perfect).
 
 {md(t2)}
 
-**Table 3. Exploratory models of CTD representation (Primary + Related level).** Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. Estimates are unstable; see Limitations.
+**Table 3. Exploratory models of CTD representation (Primary + Related level).** Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. OR = odds ratio; CI = confidence interval; SE = standard error; SD = standard deviation. Estimates are unstable; see Limitations.
 
 {md(t3)}
 
-**Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios of a compatible CTD record.\n\n{md(t4)}
+**Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios (OR) of a compatible CTD record, with 95% confidence intervals (CI); SE = standard error; SD = standard deviation.\n\n{md(t4)}
 
 **Table 5. Highest-ranked evidence-gap pairs at the strict level.** ToxCast-active chemical-gene observations with no CTD record of any kind, ranked by activity, number of endpoints and, for ties, little CTD literature. "PubMed papers mentioning both" counts PubMed titles and abstracts that contain both the chemical name and the gene symbol (0 means none found). The full ranked list is in the project repository.\n\n{md(t5)}
 

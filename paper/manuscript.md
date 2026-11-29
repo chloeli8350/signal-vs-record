@@ -266,6 +266,7 @@ Claude (Anthropic) was used as an AI assistant in this project. Each use was log
 
 ---
 
+<!-- TABLES:START -->
 # Tables
 
 **Table 1. Chemical identity and ToxCast funnel.** The 221 "excluded" at the tier split are Tier 2 (kept for sensitivity analysis), and the 23 regulatory-flagged chemicals are kept in the primary analysis. The final analysis population (523 chemicals) is described in section 3.1.
@@ -354,6 +355,7 @@ Claude (Anthropic) was used as an AI assistant in this project. Each use was log
 | 4-Methyl-7-Diethylaminocoumarin | 5 | 5 | unknown | none |
 | Ext. D&C Blue No. 1 | 4 | 4 | unknown | none |
 
+<!-- TABLES:END -->
 <!-- TABLES:END -->
 
 ---
