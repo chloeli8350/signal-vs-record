@@ -585,3 +585,9 @@ step 13/14 results were known, with the amendment text and implementing code dra
 ## 2026-11-29 - Competitiveness pass on the paper (presentation only; AI-assisted)
 - Added a workflow figure (`scripts/31_workflow_figure.py` -> `figures/fig0_workflow.*`) as Figure 1 from numbers already in Table 1 and the results; former Figures 1-4 are now 2-5 and all in-text references were renumbered.
 - Shortened section 2.2 and moved the file-by-file provenance (file names, dates, timestamps) verbatim into Appendix A, so Methods read faster; nothing was deleted. No analysis or number changed.
+
+## 2026-11-29 - Automated PubChem lookup check (step 34; post hoc, AI-written script, no AI judgment in the result)
+- The EPA CCTE API key was declined by the user and the CompTox Dashboard is blocked here, so the identity spot check used PubChem through NCBI E-utilities (host already allowed; `api-ccte.epa.gov` was also added to the environment allowlist but is unused). `scripts/34_pubchem_lookup_check.py` -> `results/step34_pubchem_lookup.csv`.
+- Rule: for each of 80 chemicals (the 50-chemical sample and the 30-chemical spot check), search PubChem by CAS; "confirmed" = a record lists that CAS and the FDA or DSSTox name equals one of its names after removing case and punctuation. Otherwise flagged.
+- Result: 67 of 80 confirmed. 13 not: 8 have no compound record (polymers, resins, oils, mixtures; 6 now Tier 3, 2 polymers still Tier 1), 5 have a record but no name match (menthyl propylene glycol carbonate, a phenol-formaldehyde polymer, Ext. D&C Red No. 11, Fustic, a methylthiopyrazine mixture). Only Ext. D&C Red No. 11 is in the 523-chemical analysis population (14 of 15 in-population chemicals confirmed); it needs a human check. D&C Orange No. 3 (earlier unsure) was confirmed through the DSSTox name.
+- Not a human audit and not the CompTox Dashboard check; reported as such. The human review forms (`results/audit_forms/`) remain optional and unfilled.
