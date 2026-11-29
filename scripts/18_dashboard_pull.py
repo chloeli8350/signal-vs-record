@@ -68,6 +68,12 @@ for r in rows:
         "review_status": "not independently reviewed",
     })
     time.sleep(1)
+def screen(o):  # rule-based desk screen, NOT a reviewer decision
+    if o["cas_agrees"] == "no": return "error"
+    if o["cas_agrees"] == "yes" and o["name_agrees_exact"] == "yes": return "ok"
+    return "unsure"
+for o in out:
+    o["desk_screen_label"] = screen(o); o["reviewer_label"] = ""  # reviewer_label is for humans
 with open(OUT, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
 print(len(out), "rows;", sum(1 for o in out if not o["dashboard_casrn"]), "without parsed CAS")
