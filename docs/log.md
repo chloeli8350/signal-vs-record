@@ -35,3 +35,6 @@
 
 - 2026-11-29: Added video/ (Remotion project that renders the NCISC demo video from the real result files).
   Why: the project demo video. Check: the on-screen numbers match the paper, and that the Remotion license suits a student competition entry.
+
+- 2026-11-29: Added a narrated, scored cinematic version of the demo video (video/src/Cinematic.tsx, video/scripts/).
+  Why: a one-minute walkthrough of the paper for the competition. Check: the narration numbers match the paper, the photo credits are right, and your own voice or wording replaces the AI voice if you prefer.

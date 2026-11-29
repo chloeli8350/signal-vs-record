@@ -1,0 +1,37 @@
+{
+ "aisle": {
+  "file": "public/img/aisle.jpg",
+  "title": "File:Drinks aisle of Smith's Food and Drug in Gillette, Wyoming.jpg",
+  "license": "CC0",
+  "author": "Mr. Satterly",
+  "page": "https://commons.wikimedia.org/wiki/File:Drinks_aisle_of_Smith%27s_Food_and_Drug_in_Gillette,_Wyoming.jpg"
+ },
+ "pipette": {
+  "file": "public/img/pipette.jpg",
+  "title": "File:Pipetting.jpg",
+  "license": "Public domain",
+  "author": "Diane A. Reid (Photographer)",
+  "page": "https://commons.wikimedia.org/wiki/File:Pipetting.jpg"
+ },
+ "plate": {
+  "file": "public/img/plate.jpg",
+  "title": "File:96-well plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jaime Neto",
+  "page": "https://commons.wikimedia.org/wiki/File:96-well_plate.jpg"
+ },
+ "library": {
+  "file": "public/img/library.jpg",
+  "title": "File:Collecting books for readers in the reserve stacks, 1964 (3925726691).jpg",
+  "license": "No restrictions",
+  "author": "unknown",
+  "page": "https://commons.wikimedia.org/wiki/File:Collecting_books_for_readers_in_the_reserve_stacks,_1964_(3925726691).jpg"
+ },
+ "cdc": {
+  "file": "public/img/cdc.png",
+  "title": "File:CDC scientist transfers H7N9.png",
+  "license": "Public domain",
+  "author": "Photo Credit: James Gathany\nContent Providers: CDC/ Douglas E. Jordan",
+  "page": "https://commons.wikimedia.org/wiki/File:CDC_scientist_transfers_H7N9.png"
+ }
+}
