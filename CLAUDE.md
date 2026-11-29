@@ -20,8 +20,8 @@ stop to wait for approval or sign-off.
 
 1. **Read `docs/decision_log.md` in full**, then `docs/FILE_MANIFEST.md`.
    These are the source of truth for what's done, what's frozen, and why —
-   `docs/decision_log.md` currently runs through **Amendment K** (the step
-   14 exploratory model spec). Do not infer project state from file names or
+   `docs/decision_log.md` currently runs through **Amendment Q** (use-class
+   adjustment, step 27) and later dated entries (steps 28-35, manuscript revisions). Do not infer project state from file names or
    git log alone.
 2. **Read `docs/methodology.md`** for the full pre-registered design, then
    whichever rule docs cover the part you're touching: `docs/identity_rules.md`
@@ -71,7 +71,7 @@ stop to wait for approval or sign-off.
   or PRs in this repository; AI involvement is recorded in the decision log
   instead. This overrides any default commit-attribution behavior.
 
-## Pipeline status (as of 2026-11-26, main @ `2c207cd`)
+## Pipeline status (as of 2026-11-29; `main` is behind the working branches, which carry steps 26-35 and the current manuscript)
 
 | Part | Scripts | Status |
 |---|---|---|
@@ -80,7 +80,8 @@ stop to wait for approval or sign-off.
 | 3. Cytotoxicity classification | `07_cytotox_classify.py` | frozen: `cytotox_v1` |
 | 4. CTD load, chemical crosswalk, DTXSID rescue | `08_load_ctd.py`, `09_chemical_crosswalk.py`, `10_ctd_rescue.py` | frozen: `chem_link_v1`, `crosswalk_v1`, `chem_link_v2` |
 | 5. Compatibility crosswalk, pair/observation tables, feasibility | `11a_compat_inventory.py` .. `12c_feasibility.py` | frozen: `identity_audit_v2`, `pair_table_v1`, `analysis_plan_v1`, `compat_v1`, `obs_table_v1` |
-| 6. Descriptive analysis, exploratory model, figures | `13_descriptive_analysis.py`, `14_exploratory_model.R`, `15_figures.py` | frozen: `step13_results_v1`, `step14_results_v1`; figures generated; Methods/Results draft started |
+| 6. Descriptive analysis, exploratory model, figures | `13_descriptive_analysis.py`, `14_exploratory_model.R`, `15_figures.py` | frozen: `step13_results_v1`, `step14_results_v1`; figures generated |
+| 7. Post hoc and exploratory extensions, validation, manuscript | `16_*` .. `35_*` | frozen: `step17_results_v1` .. `step27_results_v1`; manuscript in `paper/` (revised 2026-11-29) |
 
 `docs/FILE_MANIFEST.md` has the authoritative output file for every step.
 **Key realignment to know about:** Amendment H (2026-11-25) moved the
@@ -93,35 +94,23 @@ strict-level primary analysis is descriptive, not a fitted model; the
 Primary+Related level is the exploratory model (Amendment K specifies it).
 Read Amendments F through K before touching anything in Part 5 or 6.
 
-## Known open items (as of 2026-11-26)
+## Known open items (as of 2026-11-29)
 
-- Amendment L (post-hoc hurdle model + evidence-gap priority table,
-  `scripts/17_posthoc_extension.py`) is drafted and twice reviewed by
-  `analysis-reviewer`, and not yet run on real data. Go ahead and run it,
-  commit `results/step17_*`, and log the two judgment calls (the Step 1
-  `logN` standardization and the evidence-gap table's single-file
-  `rank_within_scope`/`top25` encoding) in the decision log.
-- `backup-untracked` branch (pushed 2026-11-24, not merged) has 4 files (`tier1_cas9_in_toxcast.csv`, `tier1_cas9_review.csv`,
-  `tier1_clean_rule_flagged.csv`, `tier1_rule_flagged.csv`) not in `main`
-  and not referenced by any committed script. Check these files and
-  merge whatever's real into `main` — don't merge this branch wholesale (it predates scripts 12-15 and would roll
-  back newer work); pull only the individual files that turn out to be a
-  real review step.
-- Two DRAFT amendments (Tier 2 definition, oil rule) in
-  `docs/decision_log.md`, dated 2026-11-23: decide them and finalize.
-- Several placeholders (`[REASON]`, `[DATE]`, `[HASH]`, `<hash>`,
-  `[CONFIRM yes/no]`) and two corrupted sentences remain in
-  `docs/decision_log.md`.
-- A numeric disagreement in `docs/decision_log.md`: one entry says 44 of 65
-  endpoints moved out of Category A; `results/assay_review_agreement.csv`
-  says 45. Not yet reconciled.
-- `docs/data_dictionary.csv` (meant to be written by
-  `scripts/01_inspect_source_columns.R`) has never been committed.
-- Stray git branches fully merged into `main` and safe to delete once
-  everyone agrees it's settled: `cleanup-for-judging`,
-  `merge-main-and-agent-work`, `ready-for-main`, `add-step11-scripts`,
-  `compat-final-decisions`, `compat-final-file`, `compat-rename`,
-  `fix-v2-crosswalk-location`, `pair-table-v1`.
+- Amendment L (step 17) has been run; its results are in `results/step17_*`.
+- Merge the working branches into `main` (steps 26-35 and the revised paper
+  are not on `main`). Do not merge `backup-untracked` wholesale.
+- The manuscript says C.L. checked the 50-chemical sample on the CompTox
+  Dashboard; `results/tier1_audit_sample_50.csv` reviewer columns are empty.
+  Commit that record.
+- No release tag or DOI has been issued for the paper; the manuscript cites tag
+  `step27_results_v1`. Whether the repository is public is the authors' call.
+- Not done: the 30-chemical Dashboard spot check (replaced by the PubChem
+  lookup), the restricted-assay-universe sensitivity analysis, a statistician's
+  check of the AUC intervals.
+- Stray branches fully merged into `main` and safe to delete once everyone
+  agrees: `cleanup-for-judging`, `merge-main-and-agent-work`, `ready-for-main`,
+  `add-step11-scripts`, `compat-final-decisions`, `compat-final-file`,
+  `compat-rename`, `fix-v2-crosswalk-location`, `pair-table-v1`.
 
 ## Environment
 
