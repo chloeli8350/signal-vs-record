@@ -39,58 +39,21 @@ This study uses a computational observational design integrating FDA food-use ch
 
 The primary analysis examined chemical–gene relationships rather than treating individual assay records as independent observations. Chemical identity, assay coverage, gene coverage, and interaction compatibility were evaluated before statistical modeling.
 
+Figure 1 gives an overview of the workflow.
+
 *How the methods test the hypothesis.* The hypothesis predicts that chemical–gene pairs with more ToxCast activity are more likely to have a compatible CTD record. Testing it needs four things, each described below: (1) a set of chemicals whose identity is reliable (section 2.3); (2) a measure of ToxCast activity for each chemical–gene pair, restricted to assays that measure one human gene (section 2.4); (3) a CTD outcome (record present or absent) that counts only records describing the same kind of relationship as the assay, either binding or activity (sections 2.5 and 2.6); and (4) statistical comparisons of the outcome between active and not-active pairs, with sensitivity checks and an association-blind feasibility check (section 2.7). The comparison group is the not-active pairs, and the checks that play the role of repeated trials are listed in section 2.7.
 
 ## 2.2 Data sources
 
-### FDA food-use chemical records
+*FDA chemicals.* The study population came from three U.S. Food and Drug Administration (FDA) inventories: *Substances Added to Food*, formerly the Everything Added to Food in the United States database (EAFUS; U.S. Food and Drug Administration, 2026), the Select Committee on Generally Recognized as Safe (GRAS) Substances (SCOGS) inventory, and the Color Additives inventory. Records with a Chemical Abstracts Service (CAS) Registry Number numbered 3,277, 347 and 261 in these three files, respectively (Table 1). The files were downloaded on November 5, 2026. A fourth file, GRAS Notices, was kept for identity review only.
 
-The study population was drawn from three U.S. Food and Drug Administration (FDA) inventories: *Substances Added to Food*, formerly known as the Everything Added to Food in the United States database (EAFUS; U.S. Food and Drug Administration, 2026), the Select Committee on Generally Recognized as Safe (GRAS) Substances (SCOGS) inventory, and the Color Additives inventory. Records with a Chemical Abstracts Service (CAS) Registry Number numbered 3,277, 347 and 261 in these three files, respectively (Table 1). The main file, `FoodSubstances.csv`, was downloaded on November 5, 2026; its header gives September 8, 2026, as the source's last-updated date.
+*Chemical identifiers.* CAS Registry Numbers were linked to DSSTox substance identifiers (DTXSIDs) using the EPA FDAFOODSUBS chemical list exported on November 21, 2026; DSSTox is described by Grulke et al. (2019). A separate DSSTox reference dump was used only for identity review and was not treated as independent validation of the first mapping.
 
-The files used or retained for identity review were:
+*ToxCast.* Activity calls came from EPA invitroDB version 4.3, multiple-concentration level 5-6 (MC5-6; U.S. Environmental Protection Agency, 2025). The activity file carries an August 2024 designation and the supporting annotation, target-mapping, cytotoxicity and quality-control files an August 2025 designation. All 1,583 assay endpoint identifiers (*aeid*) in the activity file were present in both the annotation workbook (1,647 endpoints) and the target-mapping workbook, with matching endpoint names. This shows that identifiers and names are consistent, not that processing is identical across versions. The program and its chemical library are described by Richard et al. (2016) and the processing framework by Filer et al. (2017).
 
-- `GRASNotices.csv` — source last updated November 2, 2026.
-- `SCOGS.csv` — source last updated February 13, 2025.
-- `ColorAdditives.csv` — source last updated August 14, 2026.
+*CTD.* Curated chemical–gene interactions came from the Comparative Toxicogenomics Database (CTD) release whose files report a generation date of October 29, 2026 (Davis et al., 2025, 2026). Each record has chemical and gene identifiers, organism, interaction text, interaction actions and PubMed identifiers.
 
-All four files were downloaded on November 5, 2026. These inventories represent distinct FDA information sources and are not assumed to describe equivalent regulatory statuses. The GRAS Notices file was retained for identity review only.
-
-### Chemical identity mapping and DSSTox
-
-Chemical identifiers were harmonized using the EPA FDAFOODSUBS chemical list, `Chemical List FDAFOODSUBS-2026-11-21.csv`, exported November 21, 2026. This file was used to associate CAS Registry Numbers with DSSTox substance identifiers (DTXSIDs); DSSTox is described by Grulke et al. (2019).
-
-A separate DSSTox chemical-characterization reference dump was retained locally for chemical identity review and cross-reference. The EPA FDAFOODSUBS mapping file and DSSTox reference dump were treated as distinct resources. A mapping obtained from the former was not considered independent validation by the latter.
-
-### EPA ToxCast
-
-The primary ToxCast activity file was `mc5-6_winning_model_fits-flags_invitrodbv4_3_AUG2024.csv` (file designation: August 2024). Supporting assay annotation, target mapping, cytotoxicity, and analytical quality-control files carry August 2025 designations. Before integration, assay identifiers were compared across files. All 1,583 assay endpoint identifiers (*aeid*) in the hit-call file were present in both the annotation workbook (1,647 endpoints) and the target-mapping workbook, and the endpoint names agreed for all 1,583 endpoints matched by *aeid*. This establishes consistency of identifiers and names, not that data processing is identical across versions. Individual file designations were recorded.
-
-Supplementary assay metadata were obtained from the supporting files listed below. Their individual file designations and dates were recorded:
-
-- `assay_annotations_invitrodb_v4_3_AUG2025.xlsx`
-- `assay_target_mappings_invitrodb_v4_3_AUG2025.xlsx`
-- `cytotox_invitrodb_v4_3_AUG2025.xlsx`
-- `analytical_qc_invitrodb_v4_3_AUG2025.xlsx`
-- `invitrodb_v4_3_release_note_21AUG2025.html`
-
-The primary MC5–6 file and the supplementary metadata files have different file designations and dates; the identifier and name checks above were run before integration, and the version designation and provenance of each file were recorded.
-
-The ToxCast program and its chemical library are described by Richard et al. (2016), and the data-processing framework by Filer et al. (2017).
-
-### Comparative Toxicogenomics Database
-
-Curated chemical–gene interaction records were obtained from the Comparative Toxicogenomics Database (CTD). The downloaded files were:
-
-- `CTD_chem_gene_ixns.tsv.gz`
-- `CTD_chemicals.tsv.gz`
-
-The interaction file contains chemical identifiers, gene identifiers, organism information, interaction descriptions, interaction actions, and PubMed identifiers. The chemical catalog contains chemical identifiers and cross-reference fields, including CAS Registry Numbers and DTXSIDs.
-
-The CTD chemical–gene interaction file (`CTD_chem_gene_ixns.tsv.gz`) reports a generation date of October 29, 2026, at 12:43:06 EDT. The CTD chemical catalog (`CTD_chemicals.tsv.gz`) reports a generation date of October 29, 2026, at 12:27:38 EDT. These timestamps represent report-generation dates rather than independently verified download dates. The two files were retained as separate resources, and their respective generation dates were recorded in the project provenance documentation. CTD database update publications by Davis et al. (2025, 2026) provide background on the database and its curation.
-
-### Data provenance and file integrity
-
-The original downloaded files were retained in their source directories. A SHA-256 checksum log was maintained with the project files to record file hashes and support subsequent verification of file integrity. Source-reported update dates, download or export dates, file-version designations, and original file locations are retained separately.
+*Provenance.* Every raw file's name, source-reported date, download date and SHA-256 checksum were recorded so that file integrity can be verified. The full file list is in Appendix A.
 
 ## 2.3 Chemical identity harmonization
 
@@ -168,17 +131,17 @@ The analysis used 292 Category A endpoints on 198 genes, classified into 19 assa
 
 ## 3.4 CTD curated interaction coverage
 
-Among the 523 chemicals, 250 have at least one curated human gene interaction in CTD. CTD records of the same relationship were rare at the observation level: 6 of 454 strict-level observations (1.3%) and 76 of 6,115 Primary + Related observations (1.2%). Some further observations had identifier-only correspondence (17 at the strict level, 88 Primary + Related). Figure 1 shows coverage by activity status. Among ToxCast-active strict-level observations, 6 of 104 (5.8%) had a compatible CTD record, 10 (9.6%) had only a record of another relationship type, and 88 (84.6%) had no CTD record for the chemical-gene pair. At the Primary + Related level the corresponding counts were 17 of 222 (7.7%), 14 (6.3%) and 191 (86.0%).
+Among the 523 chemicals, 250 have at least one curated human gene interaction in CTD. CTD records of the same relationship were rare at the observation level: 6 of 454 strict-level observations (1.3%) and 76 of 6,115 Primary + Related observations (1.2%). Some further observations had identifier-only correspondence (17 at the strict level, 88 Primary + Related). Figure 2 shows coverage by activity status. Among ToxCast-active strict-level observations, 6 of 104 (5.8%) had a compatible CTD record, 10 (9.6%) had only a record of another relationship type, and 88 (84.6%) had no CTD record for the chemical-gene pair. At the Primary + Related level the corresponding counts were 17 of 222 (7.7%), 14 (6.3%) and 191 (86.0%).
 
 ## 3.5 Association between ToxCast activity and CTD evidence
 
 *Feasibility.* At the strict level only 3 chemicals and 3 genes showed both CTD outcomes, so no mixed model was estimated and the strict-level analysis is descriptive. The Primary + Related level had 47 chemicals and 15 genes with both outcomes.
 
-*Descriptive agreement.* At the strict level, a CTD record was present for 6 of 104 active observations (5.8%; exact 95% CI 2.1%-12.1%) and for 0 of 350 not-active observations (exact 95% CI 0.0%-1.0%); risk difference 0.058 (95% bootstrap CI 0.000 to 0.127); kappa 0.086 (0.000 to 0.203); raw agreement 78.4% (62.1% to 92.0%). The within-chemical permutation test did not distinguish this from chance (p = 0.26, 3 informative chemicals; the companion test that also stratifies by relationship gives p = 0.21). At the Primary + Related level, 17 of 222 active observations (7.7%) had a compatible record, compared with 59 of 5,893 not-active observations (1.0%): risk difference 0.067 (0.033 to 0.115), kappa 0.097 (0.049 to 0.154). Restricting the permutation to within-chemical shuffling gave a permutation p = 0.14 (47 informative chemicals), falling to 0.074 when also stratified by relationship (52 informative strata), indicating that much of the marginal difference reflects differences between chemicals rather than between genes within a chemical (Table 2, Figure 2).
+*Descriptive agreement.* At the strict level, a CTD record was present for 6 of 104 active observations (5.8%; exact 95% CI 2.1%-12.1%) and for 0 of 350 not-active observations (exact 95% CI 0.0%-1.0%); risk difference 0.058 (95% bootstrap CI 0.000 to 0.127); kappa 0.086 (0.000 to 0.203); raw agreement 78.4% (62.1% to 92.0%). The within-chemical permutation test did not distinguish this from chance (p = 0.26, 3 informative chemicals; the companion test that also stratifies by relationship gives p = 0.21). At the Primary + Related level, 17 of 222 active observations (7.7%) had a compatible record, compared with 59 of 5,893 not-active observations (1.0%): risk difference 0.067 (0.033 to 0.115), kappa 0.097 (0.049 to 0.154). Restricting the permutation to within-chemical shuffling gave a permutation p = 0.14 (47 informative chemicals), falling to 0.074 when also stratified by relationship (52 informative strata), indicating that much of the marginal difference reflects differences between chemicals rather than between genes within a chemical (Table 2, Figure 3).
 
 *Relationship and sensitivity.* The difference was present for the activity relationship (risk difference 0.085; 0.030 to 0.132; n = 5,773) and absent for binding (-0.009; -0.057 to 0.084; n = 342). Broader activity definitions reduced it (lenient 0.023, 0.010 to 0.036, n = 6,867; unfiltered 0.027, 0.013 to 0.042, n = 7,213). The estimate was similar when restricted to chemicals with any curated gene record (S1: 0.066, 0.032 to 0.132, n = 3,151), to identifier-confirmed links (S2: 0.055, 0.024 to 0.094, n = 5,034), and excluding compound CTD interactions (0.064, 0.032 to 0.115, n = 6,115). Requiring at least two evaluable endpoints gave a larger but very imprecise estimate (0.114; -0.015 to 0.282; n = 545). Among assay families, only the Attagene (ATG) inducible-reporter family remained significant after Benjamini-Hochberg adjustment (ATG inducible reporter: 4 of 23 active observations CTD-positive, 17.4%, versus 32 of 3,253 not-active, 1.0%; risk difference 0.164; Fisher p = 9e-05, BH-adjusted p = 0.0016; Tox21 inducible reporter, BH-adjusted p = 0.083, did not reach significance); this rests on a small number of CTD-positive observations within that one family.
 
-*Exploratory models.* The within-chemical association between activity and CTD representation was not clearly different from no association (odds ratio per 0.10 increase in A: 1.10, 95% CI 0.97 to 1.23 in the mixed model; 1.04, 0.91 to 1.18 with clustered standard errors) and did not change meaningfully when literature volume was added (Model B: 1.10, 0.98 to 1.24 mixed; same clustered estimate). The between-chemical association was positive without literature volume (mixed 1.87, 1.48 to 2.37; clustered 1.32, 1.20 to 1.45) but weakened with it (Model B mixed 1.39, 1.12 to 1.74). Literature volume was strongly associated with CTD representation (Model D, binary active flag: odds ratio per SD 3.52, 2.44 to 5.08 in the mixed model; 2.02, 1.73 to 2.36 clustered), whereas the number of curated genes added little (Model C clustered: 0.90, 0.51 to 1.56). The two model types disagreed most on the binary active indicator (Model D mixed: active OR 3.64, 1.28 to 10.36; clustered: 1.08, 0.30 to 3.85); the mixed models' gene random-effect variance is very large relative to the chemical random effect across all four model specifications (a separation-like pattern that motivated the post hoc extension in section 3.7), so these estimates are treated as unstable (Table 3, Figure 3). Because this literature measure is counted from CTD's own records, it is partly circular; section 3.8 repeats the analysis with independent attention measures. All model results are exploratory.
+*Exploratory models.* The within-chemical association between activity and CTD representation was not clearly different from no association (odds ratio per 0.10 increase in A: 1.10, 95% CI 0.97 to 1.23 in the mixed model; 1.04, 0.91 to 1.18 with clustered standard errors) and did not change meaningfully when literature volume was added (Model B: 1.10, 0.98 to 1.24 mixed; same clustered estimate). The between-chemical association was positive without literature volume (mixed 1.87, 1.48 to 2.37; clustered 1.32, 1.20 to 1.45) but weakened with it (Model B mixed 1.39, 1.12 to 1.74). Literature volume was strongly associated with CTD representation (Model D, binary active flag: odds ratio per SD 3.52, 2.44 to 5.08 in the mixed model; 2.02, 1.73 to 2.36 clustered), whereas the number of curated genes added little (Model C clustered: 0.90, 0.51 to 1.56). The two model types disagreed most on the binary active indicator (Model D mixed: active OR 3.64, 1.28 to 10.36; clustered: 1.08, 0.30 to 3.85); the mixed models' gene random-effect variance is very large relative to the chemical random effect across all four model specifications (a separation-like pattern that motivated the post hoc extension in section 3.7), so these estimates are treated as unstable (Table 3, Figure 4). Because this literature measure is counted from CTD's own records, it is partly circular; section 3.8 repeats the analysis with independent attention measures. All model results are exploratory.
 
 ## 3.6 Sensitivity and validation analyses (post hoc)
 
@@ -204,9 +167,9 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 The attention measures taken from PubMed and NCBI Gene (section 2.8) covered all 523 chemicals and 183 genes (6,069 chemical-gene pairs). Chemical-name queries matched no records for 32 of the 523 chemicals (6%), and gene literature counts ranged from 38 to 20,322 records. Co-mention was rare: only 3.7% of pairs had at least one paper mentioning both the chemical and the gene. The models reproduced the earlier estimates to within 0.00002.
 
-Independent attention predicted a CTD record, but it did not remove the activity association. Observations with no co-mention had a CTD record in 57 of 5,885 cases (1.0%), compared with 14 of 195 (7.2%) with one to four papers and 5 of 35 (14.3%) with five or more (Figure 4A). In the mixed models, chemical attention (M1) had an odds ratio of 1.62 per SD (95% CI 1.09 to 2.40); this fell to 1.31 (0.87 to 1.98) once pair-level attention was added, and pair-level attention had an odds ratio of 1.34 per SD (1.11 to 1.61; chemical-clustered 1.25, 1.13 to 1.37) (Table 4). The between-chemical activity odds ratio was 1.87 (1.48 to 2.37) without attention, 1.90 (1.48 to 2.45) with chemical attention and 1.84 (1.42 to 2.38) with all three attention terms (clustered: 1.32, 1.30 and 1.32). This differs from the earlier model with the CTD-derived literature measure, where it fell to 1.39. The within-chemical activity odds ratio stayed close to 1 throughout (1.10, 0.97 to 1.23 without attention; 1.08, 0.96 to 1.21 with all three). Results were similar after dropping the two chemicals with more than 50,000 records and when restricted to identifier-confirmed links.
+Independent attention predicted a CTD record, but it did not remove the activity association. Observations with no co-mention had a CTD record in 57 of 5,885 cases (1.0%), compared with 14 of 195 (7.2%) with one to four papers and 5 of 35 (14.3%) with five or more (Figure 5A). In the mixed models, chemical attention (M1) had an odds ratio of 1.62 per SD (95% CI 1.09 to 2.40); this fell to 1.31 (0.87 to 1.98) once pair-level attention was added, and pair-level attention had an odds ratio of 1.34 per SD (1.11 to 1.61; chemical-clustered 1.25, 1.13 to 1.37) (Table 4). The between-chemical activity odds ratio was 1.87 (1.48 to 2.37) without attention, 1.90 (1.48 to 2.45) with chemical attention and 1.84 (1.42 to 2.38) with all three attention terms (clustered: 1.32, 1.30 and 1.32). This differs from the earlier model with the CTD-derived literature measure, where it fell to 1.39. The within-chemical activity odds ratio stayed close to 1 throughout (1.10, 0.97 to 1.23 without attention; 1.08, 0.96 to 1.21 with all three). Results were similar after dropping the two chemicals with more than 50,000 records and when restricted to identifier-confirmed links.
 
-In cross-validated discrimination, with folds assigned by chemical, activity alone gave an AUC of 0.710 (95% CI 0.623 to 0.781), attention alone 0.687 (0.595 to 0.771) and both 0.730 (0.643 to 0.808). Adding activity to attention raised the AUC by 0.043 (0.009 to 0.077) (Figure 4B). By the decision rule written in advance (section 2.8), activity therefore adds information beyond independent attention at the chemical level, although the gain is modest and the intervals overlap.
+In cross-validated discrimination, with folds assigned by chemical, activity alone gave an AUC of 0.710 (95% CI 0.623 to 0.781), attention alone 0.687 (0.595 to 0.771) and both 0.730 (0.643 to 0.808). Adding activity to attention raised the AUC by 0.043 (0.009 to 0.077) (Figure 5B). By the decision rule written in advance (section 2.8), activity therefore adds information beyond independent attention at the chemical level, although the gain is modest and the intervals overlap.
 
 Of the 205 ToxCast-active observations without a same-relationship CTD record, 180 (88%) had no gene-linked paper that also mentioned the chemical, and 25 (12%) had at least one; 8 of those 25 had a CTD record of another relationship type. This gene-linked count undercounts. A direct search of PubMed titles and abstracts for the chemical name and the gene symbol found no co-mention for 154 of the 205 observations (75%), and at least one for 51 (25%), 18 of them with five or more (for example curcumin with PTEN, 117 papers, and rutin with ACHE, 144). So most uncurated active pairs have no co-mention in the literature, but about a quarter do, and those are studied but not curated as the same relationship.
 
@@ -369,13 +332,70 @@ The second analysis (section 3.8) replaced that measure with independent PubMed 
 
 # Figures
 
-![**Figure 1. Most ToxCast-active chemical-gene observations have no compatible CTD record.** Share of observations with a CTD record for the same relationship (blue), a CTD record for the pair but a different relationship only (orange), or no CTD record for the pair (grey), for ToxCast-active and not-active observations at the strict level (n = 104 and 350) and the Primary + Related level (n = 222 and 5,893).](../figures/fig1_coverage.png){width=100%}
+![**Figure 1. Study workflow.** (A) The chemical population narrows from 3,885 FDA records to the 523 chemicals analyzed. (B) For each chemical–gene pair, ToxCast activity (active or not) is compared with whether CTD holds a record of the same relationship type, binding or activity. (C) The comparison is followed by permutation, bootstrap, sensitivity and validation checks and a post hoc test with independent literature counts.](../figures/fig0_workflow.png){width=100%}
 
-![**Figure 2. Risk difference (active minus not active) in having a compatible CTD record, with sensitivity analyses.** Points are risk differences with 95% chemical-clustered bootstrap confidence intervals, at the strict level (top, descriptive) and the Primary + Related level (bottom, exploratory). Rows show the primary definition and variations in relationship type, chemical subset, identity confirmation, and cytotoxicity filtering.](../figures/fig2_risk_difference.png){width=100%}
+![**Figure 2. Most ToxCast-active chemical-gene observations have no compatible CTD record.** Share of observations with a CTD record for the same relationship (blue), a CTD record for the pair but a different relationship only (orange), or no CTD record for the pair (grey), for ToxCast-active and not-active observations at the strict level (n = 104 and 350) and the Primary + Related level (n = 222 and 5,893).](../figures/fig1_coverage.png){width=100%}
 
-![**Figure 3. Exploratory models of CTD representation.** Odds ratios (95% CI, log scale) from mixed models (blue) and logistic models with chemical-clustered standard errors (orange). Within-chemical activity shows no clear association; the between-chemical association weakens once literature volume is included, and literature volume has the strongest association. Model D uses binary activity; its estimates are unstable.](../figures/fig3_models.png){width=100%}
+![**Figure 3. Risk difference (active minus not active) in having a compatible CTD record, with sensitivity analyses.** Points are risk differences with 95% chemical-clustered bootstrap confidence intervals, at the strict level (top, descriptive) and the Primary + Related level (bottom, exploratory). Rows show the primary definition and variations in relationship type, chemical subset, identity confirmation, and cytotoxicity filtering.](../figures/fig2_risk_difference.png){width=100%}
 
-![**Figure 4. Independent literature attention and CTD records.** (A) Share of Primary + Related observations with a compatible CTD record, by the number of PubMed papers that are about the gene and mention the chemical (none, 1-4, 5 or more). (B) Cross-validated AUC (folds assigned by chemical; 95% chemical-cluster bootstrap intervals) for predicting a CTD record from activity alone, independent attention alone, and both. Adding activity to attention raised the AUC by 0.043 (95% CI 0.009 to 0.077).](../figures/fig4_attention.png){width=100%}
+![**Figure 4. Exploratory models of CTD representation.** Odds ratios (95% CI, log scale) from mixed models (blue) and logistic models with chemical-clustered standard errors (orange). Within-chemical activity shows no clear association; the between-chemical association weakens once literature volume is included, and literature volume has the strongest association. Model D uses binary activity; its estimates are unstable.](../figures/fig3_models.png){width=100%}
+
+![**Figure 5. Independent literature attention and CTD records.** (A) Share of Primary + Related observations with a compatible CTD record, by the number of PubMed papers that are about the gene and mention the chemical (none, 1-4, 5 or more). (B) Cross-validated AUC (folds assigned by chemical; 95% chemical-cluster bootstrap intervals) for predicting a CTD record from activity alone, independent attention alone, and both. Adding activity to attention raised the AUC by 0.043 (95% CI 0.009 to 0.077).](../figures/fig4_attention.png){width=100%}
+
+---
+
+# Appendix A. Data provenance details
+
+This appendix gives the full file-level detail summarized in section 2.2.
+
+**FDA food-use chemical records**
+
+The study population was drawn from three U.S. Food and Drug Administration (FDA) inventories: *Substances Added to Food*, formerly known as the Everything Added to Food in the United States database (EAFUS; U.S. Food and Drug Administration, 2026), the Select Committee on Generally Recognized as Safe (GRAS) Substances (SCOGS) inventory, and the Color Additives inventory. Records with a Chemical Abstracts Service (CAS) Registry Number numbered 3,277, 347 and 261 in these three files, respectively (Table 1). The main file, `FoodSubstances.csv`, was downloaded on November 5, 2026; its header gives September 8, 2026, as the source's last-updated date.
+
+The files used or retained for identity review were:
+
+- `GRASNotices.csv` — source last updated November 2, 2026.
+- `SCOGS.csv` — source last updated February 13, 2025.
+- `ColorAdditives.csv` — source last updated August 14, 2026.
+
+All four files were downloaded on November 5, 2026. These inventories represent distinct FDA information sources and are not assumed to describe equivalent regulatory statuses. The GRAS Notices file was retained for identity review only.
+
+**Chemical identity mapping and DSSTox**
+
+Chemical identifiers were harmonized using the EPA FDAFOODSUBS chemical list, `Chemical List FDAFOODSUBS-2026-11-21.csv`, exported November 21, 2026. This file was used to associate CAS Registry Numbers with DSSTox substance identifiers (DTXSIDs); DSSTox is described by Grulke et al. (2019).
+
+A separate DSSTox chemical-characterization reference dump was retained locally for chemical identity review and cross-reference. The EPA FDAFOODSUBS mapping file and DSSTox reference dump were treated as distinct resources. A mapping obtained from the former was not considered independent validation by the latter.
+
+**EPA ToxCast**
+
+The primary ToxCast activity file was `mc5-6_winning_model_fits-flags_invitrodbv4_3_AUG2024.csv` (file designation: August 2024). Supporting assay annotation, target mapping, cytotoxicity, and analytical quality-control files carry August 2025 designations. Before integration, assay identifiers were compared across files. All 1,583 assay endpoint identifiers (*aeid*) in the hit-call file were present in both the annotation workbook (1,647 endpoints) and the target-mapping workbook, and the endpoint names agreed for all 1,583 endpoints matched by *aeid*. This establishes consistency of identifiers and names, not that data processing is identical across versions. Individual file designations were recorded.
+
+Supplementary assay metadata were obtained from the supporting files listed below. Their individual file designations and dates were recorded:
+
+- `assay_annotations_invitrodb_v4_3_AUG2025.xlsx`
+- `assay_target_mappings_invitrodb_v4_3_AUG2025.xlsx`
+- `cytotox_invitrodb_v4_3_AUG2025.xlsx`
+- `analytical_qc_invitrodb_v4_3_AUG2025.xlsx`
+- `invitrodb_v4_3_release_note_21AUG2025.html`
+
+The primary MC5–6 file and the supplementary metadata files have different file designations and dates; the identifier and name checks above were run before integration, and the version designation and provenance of each file were recorded.
+
+The ToxCast program and its chemical library are described by Richard et al. (2016), and the data-processing framework by Filer et al. (2017).
+
+**Comparative Toxicogenomics Database**
+
+Curated chemical–gene interaction records were obtained from the Comparative Toxicogenomics Database (CTD). The downloaded files were:
+
+- `CTD_chem_gene_ixns.tsv.gz`
+- `CTD_chemicals.tsv.gz`
+
+The interaction file contains chemical identifiers, gene identifiers, organism information, interaction descriptions, interaction actions, and PubMed identifiers. The chemical catalog contains chemical identifiers and cross-reference fields, including CAS Registry Numbers and DTXSIDs.
+
+The CTD chemical–gene interaction file (`CTD_chem_gene_ixns.tsv.gz`) reports a generation date of October 29, 2026, at 12:43:06 EDT. The CTD chemical catalog (`CTD_chemicals.tsv.gz`) reports a generation date of October 29, 2026, at 12:27:38 EDT. These timestamps represent report-generation dates rather than independently verified download dates. The two files were retained as separate resources, and their respective generation dates were recorded in the project provenance documentation. CTD database update publications by Davis et al. (2025, 2026) provide background on the database and its curation.
+
+**Data provenance and file integrity**
+
+The original downloaded files were retained in their source directories. A SHA-256 checksum log was maintained with the project files to record file hashes and support subsequent verification of file integrity. Source-reported update dates, download or export dates, file-version designations, and original file locations are retained separately.
 
 ---
 
