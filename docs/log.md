@@ -29,3 +29,6 @@
 - What: rewrote README.md: Parts 5-6 status and tags, v2 crosswalk counts (705 linked, 523 analysis population, 250 with human genes, 454/6,115 observations), full script run order 01-16, a "where to look first" table, open items.
 - Why: the old README said Parts 5-6 were not started, that no association had been viewed, and used the superseded v1 population (426); none of that matched the repo.
 - Check: every count in the README against results/funnel.csv, funnel_ctd_link_v2.csv and obs_table_counts.csv; that the step 16 post hoc note matches the decision log.
+
+- 2026-11-29: Added docs/video_concept.md (draft storyboard for the NCISC video).
+  Why: planning the project demo video. Check: numbers match the final paper before filming.
