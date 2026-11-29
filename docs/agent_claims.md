@@ -38,3 +38,4 @@ should be treated as abandoned — take it over and carry on.
 | DONE | 2026-11-27 | agents 21A-21D (four subagents) | scripts/21a-21d_*, results/step21a-21d_* only (scope fixed in docs/novel_analysis_registry.csv) | commits c2c7afa, cd71cac, 56ee97c, 843daca |
 | DONE | 2026-11-26 | Claude (local VS Code session) | steps 22-23, Amendment O, ER/AR files | commits 9e64361..b60067a on main |
 | DONE | 2026-11-27 | Claude (cloud session) | steps 24-25, decision-log housekeeping, manuscript 3.6-3.7, draft amendments finalized | on main |
+| DONE | 2026-11-27 | Claude (cloud session, branch claude/determined-cray-2f7r78) | Amendment P and step 26 (independent attention analysis), paper tables and PDF build, manuscript 2.8 and 3.8, references, plan and portfolio docs | on branch; merged with main 2026-11-27 (after discovering parallel work; this row was not opened before starting, contrary to the protocol) |

@@ -1,0 +1,9 @@
+"term","OR_step14","OR_step26","step14_model","abs_diff"
+"A_chem_mean",1.87288500056997,1.87287367728891,"A_main | mixed (chemical + gene random intercepts)",1.13232810605712e-05
+"A_within",1.09515754899813,1.09515589900361,"A_main | mixed (chemical + gene random intercepts)",1.64999451746084e-06
+"A_chem_mean",1.31890153821022,1.31890153821022,"A_main | logistic, chemical-clustered SE",4.21884749357559e-15
+"A_within",1.03721587385542,1.03721587385542,"A_main | logistic, chemical-clustered SE",8.88178419700125e-16
+"A_chem_mean",1.39379509421047,1.39378497511274,"B_plus_literature | mixed (chemical + gene random intercepts)",1.01190977346288e-05
+"A_within",1.10147881967729,1.10147680238826,"B_plus_literature | mixed (chemical + gene random intercepts)",2.01728902626819e-06
+"A_chem_mean",0.956315709615789,0.956315709615793,"B_plus_literature | logistic, chemical-clustered SE",3.99680288865056e-15
+"A_within",1.05466800285161,1.05466800285162,"B_plus_literature | logistic, chemical-clustered SE",8.88178419700125e-15
