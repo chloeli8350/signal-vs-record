@@ -34,7 +34,7 @@ Each ToxCast endpoint belongs to one of 19 assay classes defined by assay source
 
 ## 3.2 Chemical identity validation
 
-The identity audit of 60 randomly selected linked chemicals found no errors (0/60; 95% CI 0% to 6.0%). [VERIFY: results/identity_audit_v2_final.csv for the number of initially unsure rows and their resolution.] Name-only rescue links ([VERIFY: n] of the 523 population chemicals) are analysed separately in sensitivity analysis S2.
+The identity audit of 60 randomly selected linked chemicals found no errors (0/60; 95% CI 0% to 6.0%). Six rows were initially labeled "unsure" by both reviewers and all six were resolved to "ok" through documented identifier chains (results/identity_audit_v2_final.csv). Name-only rescue links ([VERIFY: n] of the 523 population chemicals) are analysed separately in sensitivity analysis S2.
 
 ## 3.3 ToxCast assay coverage and bioactivity
 
