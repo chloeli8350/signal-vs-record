@@ -2,8 +2,9 @@
 Output: results/tier1_dashboard_pull.csv (raw capture; does not modify tier1_spotcheck.csv)."""
 import csv, re, json, time, datetime, urllib.request
 
-SRC = "results/tier1_spotcheck.csv"
-OUT = "results/tier1_dashboard_pull.csv"
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else "results/tier1_spotcheck.csv"
+OUT = sys.argv[2] if len(sys.argv) > 2 else "results/tier1_dashboard_pull.csv"
 
 def grab(field, seg):
     m = re.search(field + r':"((?:[^"\\]|\\.)*)"', seg)
@@ -60,10 +61,10 @@ for r in rows:
     name, cas = grab_var("preferredName", seg, V), grab_var("casrn", seg, V)
     iupac = grab_var("acdIupacName", seg, V)
     out.append({
-        "dtxsid": r["dtxsid"], "our_cas": r["cas_number"], "our_name": r["canonical_name"],
+        "dtxsid": r["dtxsid"], "our_cas": r.get("cas_number") or r["cas_all"], "our_dsstox_preferred_name": r.get("dsstox_preferred_name", ""), "our_name": r["canonical_name"],
         "dashboard_url": url, "http_status": status, "retrieved_utc": stamp,
         "dashboard_preferred_name": name, "dashboard_iupac_name": iupac, "dashboard_casrn": cas,
-        "cas_agrees": ("yes" if cas == r["cas_number"] else "no") if cas else "not independently reviewed",
+        "cas_agrees": ("yes" if cas in re.split(r"[;|,\s]+", (r.get("cas_number") or r["cas_all"])) else "no") if cas else "not independently reviewed",
         "name_agrees_exact": ("yes" if norm(name) == norm(r["canonical_name"]) else "no") if name else "not independently reviewed",
         "review_status": "not independently reviewed",
     })
