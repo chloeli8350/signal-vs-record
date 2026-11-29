@@ -12,8 +12,10 @@ import {
 export const REEL_FRAMES = TOTAL;
 
 loadFont({family: 'Fredericka the Great', url: staticFile('fonts/fredericka-the-great-latin-400-normal.woff2'), weight: '400'});
+loadFont({family: 'Bebas Neue', url: staticFile('fonts/bebas-neue-latin-400-normal.woff2'), weight: '400'});
 loadFont({family: 'IBM Plex Mono', url: staticFile('fonts/ibm-plex-mono-latin-400-normal.woff2'), weight: '400'});
 
+const BEBAS = '"Bebas Neue", Impact, sans-serif';
 const SANS = '"DejaVu Sans", Verdana, "Segoe UI", Arial, sans-serif';
 const MONO = '"IBM Plex Mono", Menlo, monospace';
 const HAND = '"Fredericka the Great", "Cormorant Garamond", serif';
@@ -24,12 +26,12 @@ const ease = Easing.bezier(0.22, 1, 0.36, 1);
 
 const LOOK: Record<Look, string> = {
   bw: 'grayscale(1) contrast(1.25) brightness(0.92)',
-  bwd: 'grayscale(1) contrast(1.45) brightness(0.55)',
+  bwd: 'grayscale(1) contrast(1.3) brightness(0.82)',
   warm: 'sepia(0.55) saturate(1.8) hue-rotate(-12deg) contrast(1.1) brightness(1.02)',
   blue: 'sepia(0.4) hue-rotate(172deg) saturate(2.1) brightness(0.72) contrast(1.15)',
   frost: 'grayscale(0.7) brightness(1.3) contrast(0.95) hue-rotate(150deg) saturate(1.3)',
   color: 'saturate(1.2) contrast(1.1)',
-  dark: 'grayscale(0.4) brightness(0.45) contrast(1.3)',
+  dark: 'grayscale(0.4) brightness(0.72) contrast(1.2)',
   red: 'sepia(0.5) saturate(2.4) hue-rotate(-35deg) contrast(1.15) brightness(0.9)',
 };
 
@@ -43,9 +45,9 @@ const Photo: React.FC<{img: string; a: [number, number, number]; b: [number, num
   const [iw, ih, ext] = SZ[img];
   const lerp = (i: number) => a[i] + (b[i] - a[i]) * p;
   const s0 = Math.max(BAND.w / iw, BAND.h / ih);
-  const soft = img === 'aisle' ? 2.6 : 0;
+  const soft = 0;
   const mk = (extra: number) => {
-    const sc = s0 * lerp(2) * extra;
+    const sc = s0 * (1 + (lerp(2) - 1) * 0.42) * extra;
     const w = iw * sc, h = ih * sc;
     return {w, h, left: BAND.w / 2 - lerp(0) * w, top: BAND.h / 2 - lerp(1) * h};
   };
@@ -298,11 +300,17 @@ const ShotView: React.FC<{shot: Shot; f: number}> = ({shot, f}) => {
 /* ------------------------------------------------------------ captions in the band */
 const cap: React.CSSProperties = {position: 'absolute', fontFamily: SANS, fontWeight: 700, fontSize: 34, color: '#fff', textShadow: '0 2px 7px rgba(0,0,0,0.55)', whiteSpace: 'nowrap', lineHeight: 1};
 
+const TEAL = '#35d6c8', ORANGE = '#ff7a2b', CREAM = '#f6ecd9';
+const WORD_COLOR: Record<string, string> = {ACTIVE: TEAL, 'NOTHING?': ORANGE, RECORD: CREAM};
+const bz: React.CSSProperties = {position: 'absolute', fontFamily: BEBAS, whiteSpace: 'nowrap', lineHeight: 1, letterSpacing: 2};
+
+/* big captions in the open space under the footage: legible on pure black, in Bebas Neue */
 const Captions: React.FC<{t: number; f: number}> = ({t, f}) => {
   const ph = PHRASES.find((x) => t >= x.start && t < x.end);
   const kwShow = t >= KEYWORD.t && f < 224;
-  const single = f === 224;
-  const split = f >= 216 && f <= 223;
+  const single = f >= 224 && f < 232;
+  let minX = 9999, minY = 9999;
+  ph?.lines.forEach((l) => { minX = Math.min(minX, l.x); minY = Math.min(minY, l.y); });
   return (
     <>
       {ph && ph.lines.map((ln, i) => {
@@ -311,35 +319,38 @@ const Captions: React.FC<{t: number; f: number}> = ({t, f}) => {
         const first = ln.words[0].t;
         const pop = interpolate(t, [first, first + 0.07], [0, 1], clampX);
         return (
-          <div key={i} style={{...cap, left: ln.x, top: ln.y - BAND.y - 7 - (ln.big ? 14 : 0), fontSize: ln.big ? 64 : 34, color: ln.color ?? '#fff', opacity: pop, textShadow: ln.big ? 'none' : cap.textShadow}}>
-            {vis.map((w) => w.txt).join(' ')}
+          <div key={i} style={{...bz, left: 56 + (ln.x - minX) * 1.2, top: 735 + (ln.y - minY) * 2.2 - (ln.big ? 40 : 0), fontSize: ln.big ? 150 : 84, opacity: pop, transform: `translateY(${(1 - pop) * 14}px)`}}>
+            {vis.map((w, k) => <span key={k} style={{color: WORD_COLOR[w.txt] ?? CREAM, marginRight: 18}}>{w.txt}</span>)}
           </div>
         );
       })}
       {kwShow && (
         <>
-          <div style={{...cap, left: 238, top: 190, fontSize: 36, color: '#33d6e2', textShadow: 'none', opacity: split ? 1 : 0.95}}>{KEYWORD.txt}</div>
-          {split && <div style={{...cap, left: 242, top: 190, fontSize: 36, color: '#b0121a', textShadow: 'none', opacity: 0.8, mixBlendMode: 'multiply'}}>{KEYWORD.txt}</div>}
+          <div style={{...bz, left: 60, top: 800, fontSize: 168, color: ORANGE, opacity: f >= 216 ? 0.9 : 0}}>{KEYWORD.txt}</div>
+          <div style={{...bz, left: f >= 216 ? 54 : 60, top: 800, fontSize: 168, color: TEAL}}>{KEYWORD.txt}</div>
         </>
       )}
-      {single && <div style={{...cap, left: 238, top: 190, fontSize: 36, color: '#8c0b10', textShadow: 'none'}}>{KEYWORD.txt}</div>}
-      {STATS.filter((s) => f >= s.s && f <= s.e).map((s, i) => (
-        <div key={i} style={{...cap, left: s.x, top: s.y - BAND.y - 4, fontSize: 34, lineHeight: 1.18, color: '#fff'}}>
-          {s.lines.map((l, k) => <div key={k}>{l}</div>)}
+      {single && <div style={{...bz, left: 60, top: 800, fontSize: 168, color: ORANGE}}>{KEYWORD.txt}</div>}
+      {STATS.filter((x) => f >= x.s && f <= x.e).map((x, i) => (
+        <div key={i} style={{...bz, left: 56, top: 735, fontSize: 120, lineHeight: 1.02}}>
+          {x.lines.map((l, k) => <div key={k} style={{color: k === 0 ? ORANGE : CREAM}}>{l}</div>)}
         </div>
       ))}
-      {/* the big red mirrored glyph that flips round, as in the reference's "OK" moment */}
-      {f >= 289 && f <= 303 && (
-        <div style={{position: 'absolute', left: 150, top: 120, fontFamily: SANS, fontWeight: 700, fontSize: 150, color: '#b0121a', opacity: 0.88, transform: f < 298 ? `scaleX(${-1 + Math.min(1, (f - 289) / 9) * 0})` : 'none', lineHeight: 1}}>
-          85%
-        </div>
-      )}
-      {f >= 289 && f <= 297 && (
-        <div style={{position: 'absolute', left: 250, top: 150, width: 150, height: 24, background: '#35d4e8', opacity: 0.8, transform: `rotate(-14deg) scaleX(${Math.min(1, (f - 289) / 6)})`, transformOrigin: 'left center', filter: 'blur(1px)'}} />
-      )}
     </>
   );
 };
+
+/* the mirrored red glyph and cyan stroke that sit on the footage */
+const BandGlyph: React.FC<{f: number}> = ({f}) => (
+  <>
+    {f >= 289 && f <= 303 && (
+      <div style={{position: 'absolute', left: 150, top: 120, fontFamily: BEBAS, fontSize: 200, color: ORANGE, opacity: 0.95, transform: f < 298 ? 'scaleX(-1)' : 'none', lineHeight: 1}}>85%</div>
+    )}
+    {f >= 289 && f <= 297 && (
+      <div style={{position: 'absolute', left: 250, top: 150, width: 150, height: 24, background: TEAL, opacity: 0.85, transform: `rotate(-14deg) scaleX(${Math.min(1, (f - 289) / 6)})`, transformOrigin: 'left center'}} />
+    )}
+  </>
+);
 
 /* ------------------------------------------------------------ timeline panel */
 const SHOT_CLIP = (sh: Shot) => (sh.t === 'gfx' || sh.t === 'tiled' ? '#8fd11d' : sh.t === 'white' || sh.t === 'flash' ? '#9ab6c8' : '#3c83b3');
@@ -445,16 +456,17 @@ export const Reel: React.FC = () => {
   const frame = useCurrentFrame();
   const f = frame + 1;
   const t = frame / 30;
-  const shot = SHOTS.find((s) => f >= s.s && f <= s.e) ?? SHOTS[SHOTS.length - 1];
+  const shot = SHOTS.find((x) => f >= x.s && f <= x.e) ?? SHOTS[SHOTS.length - 1];
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <Audio src={staticFile('reel_audio.mp3')} />
-      <div style={{position: 'absolute', left: 0, top: BAND.y, width: BAND.w, height: BAND.h, overflow: 'hidden', background: '#000'}}>
+      <div style={{...bz, left: 56, top: 120, fontSize: 40, letterSpacing: 7, color: TEAL}}>SIGNAL <span style={{color: CREAM}}>VS</span> <span style={{color: ORANGE}}>RECORD</span></div>
+      <div style={{position: 'absolute', left: 0, top: 262, width: BAND.w, height: BAND.h, overflow: 'hidden', background: '#000'}}>
         <ShotView shot={shot} f={f} />
-        <Captions t={t} f={f} />
+        <BandGlyph f={f} />
       </div>
-      <Timeline f={f} />
-      <Annotations />
+      <Captions t={t} f={f} />
+      <div style={{position: 'absolute', left: 0, top: 1250, height: 5, width: (f / TOTAL) * BAND.w, background: ORANGE}} />
     </AbsoluteFill>
   );
 };

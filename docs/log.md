@@ -44,3 +44,6 @@
 
 - 2026-11-29: Layered the supplied music (from 7.0 s of the user-provided audio) onto the reel via video/scripts/reel_add_music.py.
   Why: the user asked for the original music track in the reel. Check: the music is third-party, so confirm you may post it; the earlier mix is kept as public/reel_audio_v1.mp3.
+
+- 2026-11-29: Reel cleanup: removed the timeline panel, cut blur and zoom, new Bebas Neue captions in teal/orange/cream.
+  Why: the user asked for a cleaner, more legible reel. Check: the aisle shots show shop brand names (incidental, sharp now).
