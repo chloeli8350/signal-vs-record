@@ -133,7 +133,7 @@ def build():
     print(f"CTD vocabulary rows: {len(ctd):,}; with valid CAS: {int(ctd.cas_valid.sum()):,}; "
           f"share of ixns ChemicalIDs found in vocabulary: {overlap:.1%}")
     if overlap < 0.9:
-        print("WARNING: ID formats may not line up between CTD_chemicals and the interactions file. Tell Claude.")
+        print("WARNING: ID formats may not line up between CTD_chemicals and the interactions file. Check the input files.")
     by_cas = {k: g for k, g in ctd[ctd.cas_valid].groupby("cas_clean")}
 
     in_analysis = set()

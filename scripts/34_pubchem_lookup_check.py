@@ -1,4 +1,4 @@
-"""Automated identity lookup check (no AI judgment): for each chemical, search PubChem (via NCBI E-utilities) by its CAS number,
+"""Automated identity lookup check (the result involves no manual judgment): for each chemical, search PubChem (via NCBI E-utilities) by its CAS number,
 and test whether (a) PubChem has a record that lists that CAS and (b) the FDA name or the DSSTox preferred name equals
 (after removing case and punctuation) one of that record's names. Rule 2 (added after the first run, post hoc): confirmed also if PubChem's record lists our DTXSID. Anything else is flagged for a human.
 This is a PubChem lookup, NOT the EPA CompTox Dashboard. Output: results/step34_pubchem_lookup.csv"""

@@ -1,4 +1,4 @@
-"""Automated lookup check (no AI judgment): for each chemical in the 50-chemical identity sample and the 30-chemical
+"""Automated lookup check (the result involves no manual judgment): for each chemical in the 50-chemical identity sample and the 30-chemical
 spot check, fetch the EPA CompTox record by DTXSID and compare its preferred name and CAS with our table.
 Needs a free EPA CTX API key in the environment variable CTX_API_KEY. Usage: CTX_API_KEY=... python3 scripts/34_dashboard_lookup.py
 Output: results/step34_dashboard_lookup.csv. Rows with status 'review' need a human look; the rest are decided by rule."""

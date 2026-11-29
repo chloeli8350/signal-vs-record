@@ -639,3 +639,9 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - **Scan before making the repo public:** no keys, tokens or passwords found; no raw data tracked; largest file 39 MB. Git history carries the two authors' personal email addresses in commit metadata (cannot be changed without rewriting history, which this project forbids). Names appear in the paper, decision log and review files.
 - **Release tag:** `manuscript_v1` was created locally on the final commit. Pushing it from this environment failed with HTTP 403 (same as earlier tag pushes), so it must be pushed from another machine. `step28`-`step34` have no tags.
 - AI involvement: done by Claude at the user's request.
+
+## 2026-11-29 - Scattered AI notes consolidated into docs/AI_USAGE.md (no analysis changes)
+
+- At the authors' request, comments and notes about AI in scripts, README, FILE_MANIFEST, methodology and planning docs were removed or neutralized, and `docs/AI_USAGE.md` was added as the single description of what was created with AI help and what the authors checked.
+- Deliberately not changed: this log (append-only), data and result files (their `ai_*` columns and reviewer labels are data), the paper's own disclosure (section 5), `CLAUDE.md`, `.claude/`, `docs/agent_claims.md`, `docs/HANDOFF.md`, `docs/competition_rules.md`, and the usage examples in `scripts/python/merge_reviews.py` and `scripts/05b_finalize_eligibility.py`. Each is listed in `docs/AI_USAGE.md`.
+- Open: the assay-review data files still label an AI reviewer while the paper says both reviewers were human; see `docs/AI_USAGE.md`.

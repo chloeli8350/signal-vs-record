@@ -1,6 +1,6 @@
 # Project plan, timeline and budget (draft for the application)
 
-Draft prepared 2026-11-27 by Claude from the repository record. The authors should check every line and edit it into their own words. Items in [brackets] need the authors.
+Draft prepared 2026-11-27 from the repository record. The authors should check every line and edit it into their own words. Items in [brackets] need the authors.
 
 ## Title and question
 **Do High-Throughput Screening Hits Agree With Curated Literature?** A coverage-aware comparison of EPA ToxCast and the Comparative Toxicogenomics Database (CTD) for FDA-listed food-use chemicals.

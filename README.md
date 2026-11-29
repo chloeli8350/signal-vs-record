@@ -76,7 +76,7 @@ results/          funnels, counts, review sheets, audit samples, analysis tables
 figures/          paper figures (PDF and PNG)
 paper/            manuscript draft and references
 renv.lock         pinned R package versions
-.claude/agents/   definitions of the AI agents used for prep and QC work
+.claude/agents/   agent definitions (tool configuration)
 ```
 
 ### Where to look first
@@ -186,18 +186,10 @@ the pipeline. `11c_evidence_sheet_py311.py` is a Python 3.11-compatible copy of
   chemical with no gene record. Pairs ToxCast did not test are not counted as
   disagreements.
 
-## AI assistance
+## AI usage
 
-An AI model (Claude, Anthropic) was used throughout. It acted as a desk screen
-of the CTD chemical crosswalk and rescue candidates (humans verified the
-flagged rows and a random sample, and the remaining rows were AI-screened
-only), drafted and ran pipeline code, evidence tables, figures and QC checks,
-drafted analysis plans and post hoc analyses at the authors' direction, and
-helped draft and revise the manuscript text. It did not act as a reviewer in the
-assay classification review, the compatibility labels or the 60-chemical
-identity audit, which were done by the two human authors. Section 5 of the
-manuscript lists which identity decisions were independently checked by a human
-and which were not. Each use is recorded in `docs/decision_log.md`.
+See [docs/AI_USAGE.md](docs/AI_USAGE.md) for what was created with AI help and
+what the authors checked themselves.
 
 ## Known open items
 

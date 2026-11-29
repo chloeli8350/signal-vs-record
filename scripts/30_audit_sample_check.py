@@ -1,7 +1,7 @@
 """Objective checks on results/tier1_audit_sample_50.csv (drawn from the PRE-cleanup Tier 1 list).
 Adds: tier after the 2026-11-22 cleanup, membership in the final analysis population,
 and a normalized exact name match between FDA name and DSSTox preferred name.
-Writes results/step30_audit_sample_check.csv. No human or AI judgment is recorded here."""
+Writes results/step30_audit_sample_check.csv. No human judgment is recorded here."""
 import pandas as pd, re
 s = pd.read_csv('results/tier1_audit_sample_50.csv', dtype=str)
 t = pd.read_csv('data/processed/chemicals_tiered_all_clean.csv', dtype=str)[['dtxsid','tier','tier_reason','cleanup_note']]
@@ -12,7 +12,7 @@ d = s.merge(t.drop_duplicates('dtxsid'), on='dtxsid', how='left')
 d['tier_after_cleanup'] = d['tier']
 d['in_analysis_population'] = d.dtxsid.isin(pop)
 d['exact_name_match'] = [norm(a)==norm(b) for a,b in zip(d.canonical_name, d.dsstox_preferred_name)]
-# AI desk check (Claude): name equivalence for the 28 rows whose names differ. NOT an independent human audit;
+# Desk check of name equivalence for the 28 rows whose names differ (see docs/AI_USAGE.md). NOT an independent human audit;
 # reviewer1/reviewer2 columns are left untouched. Judged from chemical naming only (no web lookup was possible).
 EQ = {2:'4-methoxybenzyl = anisyl',3:'tetradecanoate = myristate',5:'3-phenylpropanal = 3-phenylpropionaldehyde',6:'dodecanoate = laurate',
  7:'same compound, IUPAC name',12:'pentyl 2-hydroxybenzoate = amyl salicylate',16:'1,1-dimethoxydecane = decanal dimethyl acetal',

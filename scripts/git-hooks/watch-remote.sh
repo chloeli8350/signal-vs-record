@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Polls the remote every 60s and notifies on any new commit on any branch.
 # This is the real "monitor git pushes and notify immediately" tool -
-# see scripts/git-hooks/README.md for why a Claude Code subagent can't do
+# see scripts/git-hooks/README.md for why an on-demand agent run can't do
 # this by itself. Run it in its own terminal tab and leave it open:
 #   bash scripts/git-hooks/watch-remote.sh
 # Stop with Ctrl+C. Read-only: never pushes, merges, or changes anything.

@@ -8,7 +8,7 @@ This is the full, pre-registered methodology document as provided by the
 student and mentor. It is the authoritative specification for the pipeline:
 `docs/decision_log.md` records amendments to it (dated, with what had and had
 not been viewed at the time), and `CLAUDE.md` / `docs/FILE_MANIFEST.md`
-summarize where the pipeline currently stands against it. Any AI assistant
+summarize where the pipeline currently stands against it. Anyone
 drafting or reviewing scripts for this project should read this document in
 full before writing code for a part of the pipeline it has not already
 implemented, and should treat a conflict between this document and a script
@@ -1044,6 +1044,5 @@ analysis scripts; random seeds for stochastic procedures; figures, tables,
 and data dictionaries. All exclusions, changes to the analysis plan, and
 methodological decisions are documented. The student researcher retains
 responsibility for understanding, verifying, and explaining every
-analytical step. Research mentorship and any permitted computational or
-AI-assisted support are acknowledged in accordance with competition
+analytical step. Research mentorship and any permitted computational support (see docs/AI_USAGE.md) are acknowledged in accordance with competition
 requirements.

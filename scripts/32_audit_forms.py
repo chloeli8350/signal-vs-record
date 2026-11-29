@@ -1,5 +1,5 @@
 """Build blind reviewer forms (xlsx with dropdowns) for the 50-chemical identity audit and the 30-chemical spot check.
-Forms contain NO AI labels. Usage: python3 scripts/32_audit_forms.py"""
+Forms contain no pre-filled labels. Usage: python3 scripts/32_audit_forms.py"""
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.worksheet.datavalidation import DataValidation

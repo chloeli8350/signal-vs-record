@@ -56,7 +56,7 @@ def find_catA_set(tier, xw):
         print(f"  {k}: {len(v)} chemicals; contains all {len(flagged)} flagged rows: {flagged <= v}")
     ok = [k for k, v in cands.items() if len(v) == EXPECTED_CATA and flagged <= v]
     if not ok:
-        sys.exit("No candidate definition gives exactly 786 chemicals. Stop and paste this output to Claude.")
+        sys.exit("No candidate definition gives exactly 786 chemicals. Stop and check the candidate definitions.")
     print(f"Using: {ok[0]}")
     return cands[ok[0]]
 
