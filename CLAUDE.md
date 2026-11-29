@@ -99,9 +99,6 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 - Amendment L (step 17) has been run; its results are in `results/step17_*`.
 - Merge the working branches into `main` (steps 26-35 and the revised paper
   are not on `main`). Do not merge `backup-untracked` wholesale.
-- The manuscript says C.L. checked the 50-chemical sample on the CompTox
-  Dashboard; `results/tier1_audit_sample_50.csv` reviewer columns are empty.
-  Commit that record.
 - No release tag or DOI has been issued for the paper; the manuscript cites tag
   `manuscript_v1`, which exists locally but could not be pushed from the cloud
   environment (HTTP 403); push it from another machine.

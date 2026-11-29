@@ -30,8 +30,9 @@ These are data, not comments, so they are left as they were created:
   `data/processed/dsstox_ctd_chem_crosswalk_v2.csv` (`evidence`): 109 rows marked
   as desk-screened only and not individually verified by a student.
 - `results/step30_audit_sample_check.csv` and `results/tier1_audit_sample_50.csv`
-  columns starting `ai_`: the desk review of name equivalence. The `reviewer1`
-  and `reviewer2` columns of `tier1_audit_sample_50.csv` are empty.
+  columns starting `ai_`: the desk review of name equivalence. The human Dashboard
+  review is in the `reviewer1` and `note` columns of the same file (48 ok, 2
+  unsure) and in `results/audit_forms/identity_audit_reviewer1_completed.xlsx`.
 
 ## Tool name in older files
 

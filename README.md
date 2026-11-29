@@ -197,9 +197,6 @@ what the authors checked themselves.
   `manuscript_v1`. Pushing that tag from the cloud environment failed (HTTP 403),
   so run `git push origin manuscript_v1` from a machine where it works. No
   permanent release or DOI has been issued.
-- `results/tier1_audit_sample_50.csv` reviewer columns are empty. The authors
-  report that C.L. checked the 50 chemicals on the CompTox Dashboard; that
-  record has not been committed.
 - The 30-chemical CompTox Dashboard spot check was replaced by the automated
   PubChem lookup (step 34); `scripts/34_dashboard_lookup.py` was never run.
 - The restricted-assay-universe sensitivity analysis was not performed.
