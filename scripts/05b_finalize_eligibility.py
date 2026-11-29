@@ -2,7 +2,7 @@
 Steps 2.5 (final) + 2.6 + 2.7 - Apply reviewed final calls, assign assay families, write the frozen table.
 
 Usage (from project root, .venv active):
-    python scripts/05b_finalize_eligibility.py --review results/assay_review_final.csv --reviewed-by "Student initials; AI reviewer"
+    python scripts/05b_finalize_eligibility.py --review results/assay_review_final.csv --reviewed-by "Reviewer 1; Reviewer 2"
 
 Inputs
     data/processed/assay_eligibility_draft.csv   (Step 2.5 rules output)

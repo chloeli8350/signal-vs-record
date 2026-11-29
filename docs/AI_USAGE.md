@@ -32,9 +32,6 @@ These are data, not comments, so they are left as they were created:
 - `results/step30_audit_sample_check.csv` and `results/tier1_audit_sample_50.csv`
   columns starting `ai_`: the desk review of name equivalence. The `reviewer1`
   and `reviewer2` columns of `tier1_audit_sample_50.csv` are empty.
-- `results/assay_review_reviewer2.csv` (`reviewer2_reason`, 65 rows, prefixed
-  "[AI reviewer]") and `data/processed/assay_eligibility_v1.csv`
-  (`reviewed_by`, 65 rows, "AI model + Chloe; adjudicated by student").
 
 ## Tool name in older files
 
@@ -46,15 +43,16 @@ log, which is append-only). Only those name tokens changed; no analysis column
 or value did. The earlier wording is in the git history before the commit that
 made the change.
 
-## Open item: assay-review labels
+## Assay review labels
 
-The three assay-review files named above still say an AI model was one of the two
-reviewers of the 65 endpoints. The authors state that both reviewers were human
-(Vivek and Chloe), and the paper says so; `docs/decision_log.md` (2026-11-27
-entries) records the correction, and an unreconciled difference about which
-author reviewed first. The old labels were left in the frozen files rather than
-edited. The authors should confirm which statement is right and, if the paper's
-is, add a note to these files' entries explaining the old labels.
+The assay review of the 65 endpoints was done by two human reviewers. Some older
+files had labelled one of the two reviewers as an AI model. On 2026-11-29, at the
+authors' direction, `results/assay_review_reviewer2.csv` (`[Reviewer 1]` prefix),
+`data/processed/assay_eligibility_v1.csv` (`reviewed_by`) and the usage examples
+in `scripts/05b_finalize_eligibility.py` and `scripts/python/merge_reviews.py`
+were changed to say Reviewer 1 and Reviewer 2. The earlier labels are in the git
+history and in the older entries of `docs/decision_log.md`, which also record the
+correction.
 
 ## Where else AI appears
 
@@ -65,5 +63,3 @@ is, add a note to these files' entries explaining the old labels.
 - `docs/competition_rules.md`: records that the competition publishes no AI rules.
 - Tool configuration, not analysis: `CLAUDE.md`, `.claude/agents/`,
   `docs/agent_claims.md`, `docs/HANDOFF.md`, `scripts/git-hooks/`.
-- Usage examples inside `scripts/python/merge_reviews.py` and
-  `scripts/05b_finalize_eligibility.py` still show the original reviewer labels.
