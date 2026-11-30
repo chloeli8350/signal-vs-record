@@ -183,3 +183,5 @@ step13/14 results, so a full merge would roll back newer committed work).
 - 2026-11-29: `results/tier1_dashboard_pull.csv` is the live Dashboard capture (name, CAS) for the 30 spot-check chemicals, made by `scripts/18_dashboard_pull.py`.
 
 - Merged 2026-11-29 from branch `claude/wonderful-brown-alnhw6`: `scripts/18_dashboard_pull.py` (shares the number 18 with `scripts/18_identity_sensitivity.py`; it is the live Dashboard pull), `results/tier1_dashboard_pull.csv` (30-chemical spot check, CAS matched 30 of 30), `results/tier1_audit_sample_50_dashboard_pull.csv` and `results/tier1_audit_50_final.csv` (50-chemical sample: live Dashboard pull with CAS matched 50 of 50, combined with reviewer 1's labels: 48 ok, 2 unsure), `results/tier1_audit_sample_50_reviewer1.xlsx` (the completed form). `paper/manuscript_current_with_audit.md` and `paper/manuscript_current_editable.docx` are earlier copies of the paper from that branch; `paper/manuscript.md` and `paper/manuscript_revised.docx` are current.
+
+- `docs/STATISTICAL_REVIEW_PACKET.md` (2026-11-30): one-page guide, questions and message for an independent statistical review. No review has been done.
