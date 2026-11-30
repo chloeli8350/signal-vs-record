@@ -43,7 +43,7 @@ for (mod, term), g in m.groupby([m.model.str.split(' | ').str[0], 'term'], sort=
         k = 'Mixed' if 'mixed' in r.model else 'Clustered'
         cell[k] = f'{r.OR:.2f} ({r.OR_lo:.2f}-{r.OR_hi:.2f})'
     rows.append({'Model': {'A_main': 'A: activity only', 'B_plus_literature': 'B: + CTD literature volume', 'C_plus_lit_genes': 'C: + literature volume and gene count', 'D_binary_active': 'D: binary activity + literature volume'}.get(mod, mod), 'Term': names[term], 'Mixed model OR (95% CI)': cell.get('Mixed', ''),
-                 'Logistic, clustered SE OR (95% CI)': cell.get('Clustered', '')})
+                 'Logistic regression OR (95% CI; chemical-clustered SE)': cell.get('Clustered', '')})
 t3 = pd.DataFrame(rows)
 
 
@@ -58,7 +58,7 @@ for mod in lab4:
         g = m4[m4.model.str.startswith(mod) & (m4.term == term)]
         if g.empty: continue
         cell = {('Mixed' if 'mixed' in r.model else 'Clustered'): f'{r.OR:.2f} ({r.OR_lo:.2f}-{r.OR_hi:.2f})' for r in g.itertuples()}
-        rows4.append({'Model': lab4[mod], 'Term': nm4[term], 'Mixed model OR (95% CI)': cell.get('Mixed', ''), 'Logistic, clustered SE OR (95% CI)': cell.get('Clustered', '')})
+        rows4.append({'Model': lab4[mod], 'Term': nm4[term], 'Mixed model OR (95% CI)': cell.get('Mixed', ''), 'Logistic regression OR (95% CI; chemical-clustered SE)': cell.get('Clustered', '')})
 t4 = pd.DataFrame(rows4)
 
 # Table 5: top-ranked evidence-gap pairs (strict scope) with names and independent co-mention counts
