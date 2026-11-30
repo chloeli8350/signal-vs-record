@@ -750,3 +750,5 @@ step 13/14 results were known, with the amendment text and implementing code dra
 ## 2026-11-30 - Independent reproduction acknowledged in the paper (no analysis changes)
 
 - With the reviewer's agreement (no name to be given), the paper now says in section 3.6 that an independent graduate student in statistics re-ran the mixed-model and cross-validation scripts on a different R installation and reproduced the reported estimates, and the Acknowledgments thank a graduate student in statistics at the University of North Carolina at Chapel Hill for re-running the code. Both sentences state that this confirms reproducibility, not the adequacy of the model choices. His name is deliberately not recorded in this repository.
+
+- Correction (same day): the commit that carried the entry above ("Independent reproduction acknowledged in the paper") did not yet contain the two sentences. An edit failed on a non-breaking space in "Dr. Jayasundara" and the files were rebuilt and logged without it. The sentences were added in the next commit and checked in the Word file, the markdown source and the PDF. Only the commit that follows this note has the text described above.

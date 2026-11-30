@@ -154,7 +154,7 @@ Among the 523 chemicals, 250 have at least one curated human gene interaction in
 
 *Model specification.* The within-chemical odds ratio per 0.10 increase in A was 1.10 (crossed mixed model), 1.04 (conditional logistic by chemical with gene-clustered errors) and 1.04 (two-way clustered logistic); all intervals included 1.
 
-*Computational validation.* All 11 internal checks passed. Rerunning the processing code on the ToxCast file reproduced all 133,662 Tier 1 endpoint states and all 12,151 observations with no mismatches in activity, endpoint counts or CTD outcome.
+*Computational validation.* All 11 internal checks passed. Rerunning the processing code on the ToxCast file reproduced all 133,662 Tier 1 endpoint states and all 12,151 observations with no mismatches in activity, endpoint counts or CTD outcome. An independent graduate student in statistics re-ran the mixed-model and cross-validation scripts from the archived release on a different R installation and reproduced the reported estimates (including the AUC gains of 0.043 and 0.037); this confirms that the results can be reproduced, not that the model choices are adequate.
 
 *Further checks.* An estrogen/androgen receptor reference comparison and activity-definition variants (endpoint weighting, a two-active-endpoint requirement, redundancy groups) are in Supplementary Material S1; neither changed the conclusions.
 
@@ -461,7 +461,7 @@ C.L. and V.M. set the research question and hypothesis. Both authors independent
 
 # Acknowledgments
 
-We thank our mentor, Dr. Jayasundara, for guidance on this project. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox) and the Comparative Toxicogenomics Database.
+We thank our mentor, Dr. Jayasundara, for guidance on this project, and a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running our model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox) and the Comparative Toxicogenomics Database.
 
 ---
 
