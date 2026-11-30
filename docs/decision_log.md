@@ -727,3 +727,9 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 - The authors published GitHub release `v1.0` (tag `v1.0`, commit `c1c12ac`, identical to `main` at that time) and Zenodo issued the DOI 10.5281/zenodo.24667058, supplied by the authors. The data and code availability statement in `paper/manuscript.md` and `paper/manuscript_revised.docx` now cites release v1.0 and the DOI; the README and `CLAUDE.md` open items were updated. The archived snapshot does not contain this DOI text.
 - Not verified from this environment: that the DOI resolves, and whether it is the "all versions" DOI or the DOI of the single version (the Zenodo API could not be reached). Either works; the authors should open `https://doi.org/10.5281/zenodo.24667058` once.
+
+## 2026-11-30 - Table layout and final consistency checks (no analysis changes; figures not touched)
+
+- Reviewer comment: tables split across pages, captions separated from data, dense columns. In `paper/manuscript_revised.docx`: all six tables now span the full text width with fixed, proportional column widths (header words no longer break mid-word), caption paragraphs and table rows are kept together (keep-with-next, rows cannot split), and header rows repeat. In `paper/build_pdf.py`: each caption and its table are wrapped in an unsplittable block, tables are full width, and header rows repeat; `paper/manuscript.pdf` was rebuilt and every caption now sits on the same page as its table (checked page by page).
+- Checks run: every table and figure is cited in the text; every number in the abstract appears verbatim in the body (30 of 30); the conclusion's numbers match Results. No number in any table changed (`scripts/22_paper_tables.py` still reproduces them).
+- Not done: Figures 1, 4 and 5 were not redesigned (excluded by the authors for now); the independent statistical review has not taken place.
