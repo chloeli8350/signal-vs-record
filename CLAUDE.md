@@ -99,9 +99,8 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 - Amendment L (step 17) has been run; its results are in `results/step17_*`.
 - Merge the working branches into `main` (steps 26-35 and the revised paper
   are not on `main`). Do not merge `backup-untracked` wholesale.
-- No release tag or DOI has been issued for the paper; the manuscript cites tag
-  `submission_v1`, to be created on the merged `main`. The remote tag
-  `manuscript_v1` points to an old commit and should be deleted.
+- The paper cites release `v1.0` (tag `v1.0`, Zenodo DOI 10.5281/zenodo.24667058).
+  The tags `submission_v1` and `manuscript_v1` are not used by the paper.
 - Not done: the restricted-assay-universe sensitivity analysis and a
   statistician's check of the AUC intervals. The 30-chemical Dashboard spot check
   was run as a live pull (CAS only); the manuscript's limitations paragraph still
