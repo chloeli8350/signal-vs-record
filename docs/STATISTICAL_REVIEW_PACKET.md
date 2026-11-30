@@ -97,6 +97,30 @@ log first.
 Five lines or fewer: for each of the six questions above, whether they agree
 with the analysis and the wording, and anything they would change.
 
+## Reproduction result from an independent run (2026-11-30)
+
+An independent person re-ran steps 2 to 6 from a copy of the `v1.0` archive and
+reported the following. This confirms that the numbers can be reproduced. It is
+not a review of whether the models are appropriate.
+
+| Step | Reported value | Reproduced |
+|---|---|---|
+| 2 | within 1.10, between 1.87, clustered 1.32; gene variance about 58, chemical about 2.6 | 1.095, 1.873, 1.319; gene variance 58.2, chemical variance 2.62 |
+| 3 | conditional logistic and two-way clustered logistic, within-chemical 1.04 | 1.04 and 1.04 (between-chemical 1.32), consistent with step 2 |
+| 4 | AUC 0.710, 0.687, 0.730; gain 0.043 (0.009 to 0.077) | identical |
+| 5 | gain 0.037 (-0.003 to 0.078) | identical |
+| 6 | average gain about 0.041 | 0.041, positive in all 100 fold assignments |
+
+Conditions: the archive has no git history, so results were compared against a
+backup copy of `results/`; the R scripts were run without the project's renv
+setup on system R 4.3.3 with lme4 1.1.35, survival 3.5.8 and sandwich 3.1.0,
+which are not the versions pinned in `renv.lock`. Three files changed on re-run
+(`results/step14_models.csv`, `step14_diagnostics.csv` and
+`step26_repro_check.csv`), by at most about 0.1%, which is optimizer or version
+noise; no reported number moves.
+
+Still to obtain from a person: a judgment on the six questions above.
+
 ## What was already checked (so the reviewer does not repeat it)
 
 - All endpoint states and observations were rebuilt from the raw files with no
