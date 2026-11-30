@@ -722,3 +722,8 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 - Reviewer comment: the abstract, Discussion and conclusion paired 523 chemicals with 3,970 records, but 3,970 is the FoodSubstances file alone while Table 1 starts from 3,885 CAS-bearing records across the three FDA inventories. The paper now gives 13.5% (523/3,885) for the three inventories combined, and 15.0% (523/3,495) of unique CAS numbers in the limitation; 3,970 appears only where it refers to FoodSubstances (section 3.1). Changed in the abstract, section 4.3 and section 4.6.
 - Added `docs/STATISTICAL_REVIEW_PACKET.md` for the recommended independent statistical review (mixed model and gene variance, clustered logistic, cross-validation, bootstrap). No review has taken place; the paper still discloses that.
+
+## 2026-11-30 - Archived release and DOI added to the availability statement (no analysis changes)
+
+- The authors published GitHub release `v1.0` (tag `v1.0`, commit `c1c12ac`, identical to `main` at that time) and Zenodo issued the DOI 10.5281/zenodo.24667058, supplied by the authors. The data and code availability statement in `paper/manuscript.md` and `paper/manuscript_revised.docx` now cites release v1.0 and the DOI; the README and `CLAUDE.md` open items were updated. The archived snapshot does not contain this DOI text.
+- Not verified from this environment: that the DOI resolves, and whether it is the "all versions" DOI or the DOI of the single version (the Zenodo API could not be reached). Either works; the authors should open `https://doi.org/10.5281/zenodo.24667058` once.

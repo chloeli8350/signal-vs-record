@@ -193,10 +193,9 @@ what the authors checked themselves.
 
 ## Known open items
 
-- The manuscript's data-availability statement refers to the git tag
-  `submission_v1`, to be created on the merged `main`. The tag `manuscript_v1`
-  already on the remote points to an old commit (26 November) and should be
-  deleted. No permanent release or DOI has been issued.
+- The paper cites release `v1.0` (tag `v1.0`, archived on Zenodo, DOI
+  10.5281/zenodo.24667058). The older tags `submission_v1` and `manuscript_v1`
+  are not used by the paper.
 - The 30-chemical CompTox Dashboard spot check was run as a live page pull
   (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; names not judged by a
   human). The manuscript's limitations paragraph still says it was replaced by
