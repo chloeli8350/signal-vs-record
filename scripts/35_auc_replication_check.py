@@ -1,5 +1,5 @@
 # Post hoc check of the step 26 cross-validated AUC (unadjusted comparison). Independent Python re-implementation.
-# Needs data/processed/obs_table_v1.csv and data/processed/pubmed_attention_v1.csv (the latter is on the step 26/27 branches, tag step27_results_v1).
+# Needs data/processed/obs_table_v1.csv and data/processed/pubmed_attention_v1.csv (both are in the repository).
 import numpy as np,pandas as pd
 rankdata=lambda v: pd.Series(v).rank().values
 S='data/processed/'

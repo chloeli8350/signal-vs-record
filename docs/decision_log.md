@@ -737,3 +737,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 ## 2026-11-30 - Table 3 and 4 column renamed (no analysis changes)
 
 - Reviewer comment: the column "Logistic, clustered SE OR" could be read as the mixed model with different standard errors. Renamed to "Logistic regression OR (95% CI; chemical-clustered SE)" in `scripts/22_paper_tables.py`, `paper/manuscript.md`, `paper/manuscript_revised.docx` and the PDF. No value changed.
+
+## 2026-11-30 - Step-by-step run instructions added to the statistical review packet (no analysis changes)
+
+- `docs/STATISTICAL_REVIEW_PACKET.md` now lists the exact commands a reviewer should run (steps 14, 19, 26, 27 and 35), the values to expect, optional extra checks and what to send back. `scripts/35_auc_replication_check.py` was run again from the repository root and gave the same output as before; the R scripts could not be run in this environment (no R) and are listed with the values recorded in the committed results files.

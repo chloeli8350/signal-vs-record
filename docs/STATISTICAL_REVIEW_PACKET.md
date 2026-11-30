@@ -46,6 +46,57 @@ result because of a comment without writing a dated entry in
    power only for a true risk difference of about 0.035 to 0.08. Is the framing
    in the Limitations fair?
 
+## Steps for the person running the review (about one hour)
+
+Use a fresh copy of the repository. The scripts overwrite files in `results/`, so
+after running them, `git diff --stat results/` shows whether anything changed
+(there should be no differences, or only the last decimals).
+
+1. Set up. Clone the repository and check out the paper release:
+   `git clone https://github.com/chloeli8350/signal-vs-record && cd signal-vs-record && git checkout v1.0`.
+   Needs R 4.3 or newer with `lme4`, `survival` and `sandwich`
+   (`renv::restore()` installs them), and Python 3 with `numpy` and `pandas`.
+   Run every command from the project root.
+2. Main models: `Rscript scripts/14_exploratory_model.R`.
+   Expect: within-chemical OR 1.10 (0.97 to 1.23), between-chemical OR 1.87
+   (1.48 to 2.37) in the mixed model, 1.32 (1.20 to 1.45) in the clustered
+   logistic, and gene variance about 58 against about 2.6 for chemicals.
+   Look at `results/step14_models.csv` and `results/step14_diagnostics.csv`.
+3. Alternative specifications: `Rscript scripts/19_model_spec_sensitivity.R`.
+   Expect within-chemical OR 1.10 (crossed mixed), 1.04 (conditional logistic) and
+   1.04 (two-way clustered); output `results/step19_model_spec.csv`.
+4. Attention models and cross-validated AUC: `Rscript scripts/26_attention_models.R`.
+   Expect AUC 0.710 (activity), 0.687 (attention), 0.730 (both), gain 0.043
+   (0.009 to 0.077); output `results/step26_auc.csv`.
+5. Use-class adjustment: `Rscript scripts/27_class_adjusted.R`.
+   Expect gain 0.037 (-0.003 to 0.078); output `results/step27_auc.csv`.
+6. Independent re-implementation: `python3 scripts/35_auc_replication_check.py`.
+   Expect an average gain of about 0.041 over 100 fold assignments (range 0.024
+   to 0.061) and a refit-bootstrap interval of about 0.007 to 0.135 (it uses
+   random numbers, so the last digits vary).
+
+### Optional extra checks to suggest
+
+Report any result next to the original, and do not pick a model because of its
+result. Anything that changes an analysis is post hoc and goes in the decision
+log first.
+
+- Fit the mixed model with another optimizer or more quadrature points and
+  check for convergence warnings and singular fits.
+- Fit a penalized or bias-reduced logistic model (for example Firth) and a
+  Bayesian model with a weakly informative prior on the gene variance.
+- Drop the gene random effect, or drop genes with very few observations, and see
+  whether the between-chemical odds ratio moves.
+- Repeat the cross-validation with the whole procedure inside each bootstrap
+  resample (or nested cross-validation), and look at calibration.
+- Leave out the most active chemical (curcumin) and refit (see
+  `results/step20_influence.csv`).
+
+### What to ask them to send back
+
+Five lines or fewer: for each of the six questions above, whether they agree
+with the analysis and the wording, and anything they would change.
+
 ## What was already checked (so the reviewer does not repeat it)
 
 - All endpoint states and observations were rebuilt from the raw files with no
