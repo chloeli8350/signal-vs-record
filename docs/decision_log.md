@@ -695,3 +695,16 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Changes: the limitations paragraph on incomplete quality-control steps now says one planned check was not performed (restricted-assay-universe sensitivity analysis), that the 30-chemical Dashboard spot check was run only as an automated page pull (CAS matched 30 of 30, names not judged by a person) and that the 50-chemical review had a single reviewer; section 3.2 and section 5 now mention the live Dashboard pull of the same 80 chemicals (CAS matched 80 of 80; `results/tier1_dashboard_pull.csv`, `results/tier1_audit_sample_50_dashboard_pull.csv`); Discussion sections 4.4 and 4.5 were condensed to remove repeated caveats; "adds almost nothing" for gene-specific activity became "adds little that we could detect".
 - Release tag: the `manuscript_v1` tag on the remote points to `ec3d87c` (26 November), not the final state, so the paper now cites `submission_v1`, to be created on the merged `main`.
 - `paper/manuscript.md` and `paper/manuscript_revised.docx` were compared paragraph by paragraph after the edits; they differ only in quotation-mark style, the abstract (kept in `paper/abstract.md`) and the reference list (built from `references.bib`).
+
+## 2026-11-30 - Rescue-candidate counts reconciled in the paper (no analysis changes)
+
+- Reviewer comment: section 2.3 reported 133 rescue candidates (97 accepted, 33 excluded, 3 ambiguous) while the AI-use section reported 105 name-only candidates, with no explanation of the 28 difference. Resolved from `results/ctd_rescue_review.csv` and Amendment E (2026-11-24): 133 = 26 (rule 1: CTD record lists a conflicting CAS or DTXSID, excluded automatically) + 2 (rule 2: matched on DTXSID and name) + 105 (rule 3: exact name only, no identifier in the CTD record; the group the AI desk screen read). Decisions: accepted 97 = 2 + 95; excluded 33 = 26 + 7; ambiguous 3 (all rule 3).
+- Related imprecision corrected: the paper called all 97 accepted rescues "name-only". Only 95 are; the 2 DTXSID-matched rescues are identifier-confirmed. Sensitivity analysis S2 drops exactly the 95 (6,115 - 1,081 = 5,034 observations; the 97 would drop 1,101). All 97 are in the 523-chemical population. The text now says 97 rescued, 95 name-only (18.2% of 523), and that S2 keeps the 2 DTXSID-matched links.
+- Sections changed: 2.3, 3.1, 3.2, 4.3 and 5, in `paper/manuscript.md` and `paper/manuscript_revised.docx`; `docs/AI_USAGE.md`.
+
+## 2026-11-30 - Three final wording edits from the external reviewer (no analysis changes)
+
+- Section 4.4: "separates research attention from biology" became "examine research attention alongside experimental screening evidence" (the attention measures are imperfect and residual confounding is possible).
+- Section 4.5: "both seem to contribute" replaced by a sentence that leaves open that chemical-level activity adds information but says the association is exploratory and not robust to use-class adjustment.
+- Figure 5 caption: now states that the unadjusted AUC gain (0.043) was not robust to use-class adjustment (0.037; -0.003 to 0.078; `results/step27_auc.csv`).
+- Applied to `paper/manuscript.md` and `paper/manuscript_revised.docx`. The reviewer's `manuscript_revised3.docx` was not received; the edits were made from the quoted wording.
