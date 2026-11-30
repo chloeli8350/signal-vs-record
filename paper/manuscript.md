@@ -299,7 +299,7 @@ An AI assistant was used in this project; the tool and a fuller account are in t
 
 **Table 3. Exploratory models of CTD representation (Primary + Related level).** Odds ratios of a compatible CTD record. Model A: activity only; B adds literature volume; C adds literature volume and curated gene count; D uses binary activity. OR = odds ratio; CI = confidence interval; SE = standard error; SD = standard deviation. Estimates are unstable; see Limitations.
 
-| Model | Term | Mixed model OR (95% CI) | Logistic, clustered SE OR (95% CI) |
+| Model | Term | Mixed model OR (95% CI) | Logistic regression OR (95% CI; chemical-clustered SE) |
 |---|---|---|---|
 | A: activity only | Within-chemical activity (per 0.10) | 1.10 (0.97-1.23) | 1.04 (0.91-1.18) |
 | A: activity only | Between-chemical activity (per 0.10) | 1.87 (1.48-2.37) | 1.32 (1.20-1.45) |
@@ -314,7 +314,7 @@ An AI assistant was used in this project; the tool and a fuller account are in t
 
 **Table 4. Models with attention measured independently of CTD (Primary + Related level; post hoc).** Attention terms are log(1 + PubMed count), standardized: chemical (papers mentioning the chemical name), gene (papers linked to the gene) and pair (papers in both). Odds ratios (OR) of a compatible CTD record, with 95% confidence intervals (CI); SE = standard error; SD = standard deviation.
 
-| Model | Term | Mixed model OR (95% CI) | Logistic, clustered SE OR (95% CI) |
+| Model | Term | Mixed model OR (95% CI) | Logistic regression OR (95% CI; chemical-clustered SE) |
 |---|---|---|---|
 | M0: activity only | Within-chemical activity (per 0.10) | 1.10 (0.97-1.23) | 1.04 (0.91-1.18) |
 | M0: activity only | Between-chemical activity (per 0.10) | 1.87 (1.48-2.37) | 1.32 (1.20-1.45) |

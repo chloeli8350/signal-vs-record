@@ -733,3 +733,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Reviewer comment: tables split across pages, captions separated from data, dense columns. In `paper/manuscript_revised.docx`: all six tables now span the full text width with fixed, proportional column widths (header words no longer break mid-word), caption paragraphs and table rows are kept together (keep-with-next, rows cannot split), and header rows repeat. In `paper/build_pdf.py`: each caption and its table are wrapped in an unsplittable block, tables are full width, and header rows repeat; `paper/manuscript.pdf` was rebuilt and every caption now sits on the same page as its table (checked page by page).
 - Checks run: every table and figure is cited in the text; every number in the abstract appears verbatim in the body (30 of 30); the conclusion's numbers match Results. No number in any table changed (`scripts/22_paper_tables.py` still reproduces them).
 - Not done: Figures 1, 4 and 5 were not redesigned (excluded by the authors for now); the independent statistical review has not taken place.
+
+## 2026-11-30 - Table 3 and 4 column renamed (no analysis changes)
+
+- Reviewer comment: the column "Logistic, clustered SE OR" could be read as the mixed model with different standard errors. Renamed to "Logistic regression OR (95% CI; chemical-clustered SE)" in `scripts/22_paper_tables.py`, `paper/manuscript.md`, `paper/manuscript_revised.docx` and the PDF. No value changed.
