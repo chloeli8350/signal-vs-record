@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this analysis, code or derived data, please cite it as below."
+type: software
+title: "signal-vs-record: ToxCast bioactivity versus CTD curated evidence for FDA-listed food-use chemicals"
+abstract: >-
+  Reproducible analysis comparing EPA ToxCast in vitro bioactivity with curated
+  chemical-gene interactions in the Comparative Toxicogenomics Database (CTD) for
+  chemicals on three FDA food-use inventories, with attention-adjusted models and
+  a ranked list of screening-active but uncurated chemical-gene pairs.
+authors:
+  - family-names: Li
+    given-names: Chloe
+    affiliation: "Green Level High School, Cary, North Carolina, USA"
+  - family-names: Mav
+    given-names: Vivek
+    affiliation: "Green Level High School, Cary, North Carolina, USA"
+version: "1.0"
+doi: 10.5281/zenodo.24667058
+repository-code: "https://github.com/chloeli8350/signal-vs-record"
+keywords:
+  - ToxCast
+  - Comparative Toxicogenomics Database
+  - food chemicals
+  - evidence coverage
+  - research attention
+  - reproducibility
