@@ -251,20 +251,18 @@ para("Code and derived data: https://github.com/chloeli8350/signal-vs-record (re
 
 ABSTRACT = (
     "Curated databases such as the Comparative Toxicogenomics Database (CTD) are widely used to judge whether a chemical's effect on a gene is "
-    "“known,” but for many food-use chemicals published research is sparse, so a missing record may reflect missing literature rather than absence of effect. "
-    "We benchmarked agreement between two evidence types, high-throughput in vitro screening (U.S. EPA ToxCast) and curated literature (CTD), for individual "
-    "chemical–gene relationships of chemicals on three U.S. FDA food-use inventories (3,885 CAS-bearing records), and quantified how much of the agreement is explained "
-    "by research attention. A total of 523 chemicals present in both resources (ToxCast invitroDB v4.3; CTD October 2026 release) yielded 6,115 "
-    "chemical–gene–relationship observations. Activity was restricted to single-gene assays and filtered for cytotoxicity; agreement required a CTD record of the same "
-    "relationship type (binding or activity). Inference used within-chemical permutation and a chemical-clustered bootstrap under a pre-specified plan with a descriptive fallback. "
-    "Agreement was weak. At the strictest level, 6 of 104 active observations had a compatible CTD record versus 0 of 350 not-active (risk difference 0.058, 95% CI 0.000–0.127); "
-    "only three chemicals were informative, so this level is descriptive. At the broader level, the rates were 17/222 versus 59/5,893 (risk difference 0.067, 0.033–0.115). "
-    "The association was chemical-level, not gene-specific: within-chemical activity was not associated with a record (OR 1.10 per 0.10 activity, 0.97–1.23), whereas "
-    "between-chemical activity was (OR 1.32–1.87 across models) and persisted with independent attention measures. Adding activity to attention raised chemical-held-out "
-    "cross-validated AUC from 0.687 to 0.730 (gain 0.043, 0.009–0.077), a suggestive exploratory result. The central finding is an evidence-coverage gap: 87% of active pairs "
-    "lacked a compatible CTD record, and 75% of those had no identifiable chemical–gene co-mention in PubMed titles and abstracts, so database silence tracks missing "
-    "literature, not demonstrated absence of effect. We provide a ranked list of 88 strict and 191 broader screening-active pairs as curation candidates and a fully "
-    "scripted, decision-logged pipeline."
+    "“known,” yet for many food-use chemicals published research is sparse, so a missing record may reflect missing literature rather than absence of effect. "
+    "We compared high-throughput in vitro screening (U.S. EPA ToxCast) with curated literature (CTD), chemical–gene relationship by relationship, for chemicals on three "
+    "U.S. FDA food-use inventories (3,885 CAS-bearing records), and asked how much of the agreement and disagreement is explained by research attention. The 523 chemicals present in "
+    "both resources (ToxCast invitroDB v4.3; CTD October 2026 release) yielded 6,115 chemical–gene–relationship observations; agreement required a CTD record of the same "
+    "relationship type (binding or activity). Our main finding is an evidence-coverage gap: of 236 screening-active chemical–gene pairs, 87% had no compatible CTD record, and 75% of "
+    "those had no identifiable chemical–gene co-mention in PubMed titles and abstracts, so database silence mostly tracks missing literature, not demonstrated absence of effect. "
+    "Agreement beyond this gap was weak and chemical-level rather than gene-specific. At the strictest level, 6 of 104 active observations had a compatible record versus 0 of 350 "
+    "not-active (risk difference 0.058, 95% CI 0.000–0.127); only three chemicals were informative, so this pre-specified level is descriptive. At the broader level the rates were "
+    "17/222 versus 59/5,893 (0.067, 0.033–0.115). Within a chemical, activity was not associated with a record (OR 1.10 per 0.10 activity, 0.97–1.23); between chemicals it was "
+    "(OR 1.32–1.87 across models) and persisted with independent PubMed attention measures. Adding activity to attention raised chemical-held-out cross-validated AUC from 0.687 to "
+    "0.730 (gain 0.043, 0.009–0.077), a suggestive exploratory result. We provide a ranked list of 88 strict and 191 broader screening-active, uncurated pairs as curation candidates, "
+    "and a fully scripted, decision-logged pipeline."
 )
 para("**Abstract—**" + ABSTRACT, size=8.7, indent=0.35, after=3)
 p = para("**Keywords—**toxicology; ToxCast; Comparative Toxicogenomics Database; evidence coverage; research attention; food chemicals; curation; reproducibility",
@@ -292,21 +290,23 @@ body("Earlier work has combined the two resources for other purposes. Hu et al. 
      "(2016, 2017) identified and curated food-relevant chemicals in ToxCast. None of these asked, relationship by relationship, whether a ToxCast-active chemical–gene pair "
      "is more likely to carry a compatible curated CTD record (one describing the same kind of relationship, binding or activity), or how much of any agreement is explained by how "
      "much has been published about each chemical. To our knowledge this is the first such comparison for FDA-listed food-use chemicals (PubMed and web searches, 27 November 2026).")
-h2("1.1 Concept, research question and hypothesis")
+h2("1.1 Concept, research questions and hypothesis")
 body0("The concept is concordance with attention adjustment. If a chemical genuinely acts on a gene, two independent processes should register it: an assay for that gene should "
       "detect activity, and researchers studying the chemical should report the interaction, which CTD curators then record. Curation cannot record what was never published, so "
       "research attention (the volume of literature about a chemical, a gene, and the pair) is a confounder that must be measured and adjusted for before disagreement between the "
       "two evidence types can be read as biological rather than as a coverage artifact.")
-body("*Research question.* To what extent is ToxCast bioactivity associated with the presence of a compatible curated CTD chemical–gene record for FDA-listed food-use chemicals, "
-     "within and between chemicals, after accounting for research attention, and among screening-active pairs that lack a compatible record, how much of the gap is attributable "
-     "to identifiable missing literature?")
-body("*Hypothesis.* Chemical–gene pairs with stronger ToxCast bioactivity have a higher probability of a compatible curated CTD record, after accounting for differences in chemical "
-     "and gene coverage. The study is hypothesis-generating: ToxCast activity is not interpreted as proof of human toxicity, and the absence of a CTD record is never interpreted "
-     "as evidence of safety.")
+body("*Research questions.* (1) Among ToxCast-active chemical–gene pairs for FDA-listed food-use chemicals, what share lacks a compatible curated CTD record, and how much of that gap "
+     "is attributable to identifiable missing literature? (2) Where screening and curation do agree, is the agreement gene-specific (within chemicals) or chemical-level (between "
+     "chemicals), after accounting for research attention?")
+body("*Hypothesis.* The pre-specified hypothesis was that chemical–gene pairs with stronger ToxCast bioactivity have a higher probability of a compatible curated CTD record, after "
+     "accounting for chemical and gene coverage. It could be evaluated only descriptively at the strictest level (Section 3.3), so the descriptive gap analysis and the exploratory "
+     "attention-adjusted models carry most of what the study can say. The study is hypothesis-generating: ToxCast activity is not proof of human toxicity, and the absence of a CTD "
+     "record is never evidence of safety.")
 h2("1.2 Contributions")
 bullets([
+    "• A relationship-level benchmark of the evidence gap: 87% of 236 screening-active pairs have no compatible curated record, and three-quarters of those have no identifiable PubMed co-mention.",
     "• A relationship-level compatibility criterion: the CTD record must describe the same relationship type (binding or activity) as the assay, defined by dual human review with adjudication, rather than counting any chemical–gene co-occurrence as agreement.",
-    "• A pre-specified, dated analysis plan, including an association-blind feasibility rule with a descriptive fallback, and a quantified separation of within-chemical from between-chemical agreement using attention measured independently of CTD.",
+    "• A separation of within-chemical from between-chemical agreement using attention measured independently of CTD, under a pre-specified, dated plan with an association-blind feasibility rule and a descriptive fallback.",
     "• A reusable product: a ranked list of screening-active but uncurated pairs for curators, and a scripted, checksum-verified pipeline that can be rerun as ToxCast and CTD evolve.",
 ])
 
@@ -314,7 +314,7 @@ bullets([
 # 2 Methods
 # ----------------------------------------------------------------------------------------
 h1("2. Methods")
-body0("Each methodological choice maps onto one element of the hypothesis: reliable chemical identity (2.2), a valid gene-specific activity measure (2.3), a valid compatible-record "
+body0("Each methodological choice serves the research questions and hypothesis: reliable chemical identity (2.2), a valid gene-specific activity measure (2.3), a valid compatible-record "
       "outcome (2.4–2.5), and inference suited to the clustered, observational data (2.6–2.8).")
 h2("2.1 Design and data sources")
 body0("The study is a computational observational analysis of four public resources: three U.S. FDA inventories (Substances Added to Food, formerly EAFUS; SCOGS; Color Additives; "
@@ -387,6 +387,11 @@ body0("CTD-derived literature volume is partly circular (a chemical with no reco
 # 3 Results
 # ----------------------------------------------------------------------------------------
 h1("3. Results")
+body0("*Overview.* Three results organize this section. First, an evidence-coverage gap: most ToxCast-active pairs have no compatible CTD record, and most of those have no identifiable "
+      "literature to curate (3.2). Second, agreement between activity and curation is weak, and what exists is chemical-level rather than gene-specific (3.3–3.4). Third, independent "
+      "literature attention explains much of which pairs are curated but not all of the chemical-level association (3.5). Each analysis has the status fixed in advance (Section 2.7): the "
+      "strict-level comparison is the pre-specified primary analysis and is descriptive; the Primary + Related comparison is secondary; the models are exploratory; and the attention, "
+      "use-class and co-mention analyses are time-stamped post hoc. We state this once here and flag only departures from it below.")
 h2("3.1 Study population")
 body0("Of 3,885 CAS-bearing records across the three FDA inventories (3,495 unique CAS numbers), 2,720 chemicals formed Tier 1; 786 had at least one eligible Category A ToxCast "
       "result and 705 an accepted CTD link. The analysis population was 523 chemicals (13.5% of CAS-bearing records, deliberately limited to chemicals present in both datasets), "
@@ -406,17 +411,58 @@ table("TABLE 1.", "Chemical identity and data-representation funnel from FDA sou
        ["**Analysis population:** eligible ToxCast result, accepted CTD link, no identity exclusion", "**523**", "263"]],
       [2.2, 0.5, 0.67], align=["l", "r", "r"])
 
-h2("3.2 Agreement between screening activity and curated records")
+h2("3.2 The evidence-coverage gap and curation candidates")
+body0("The central descriptive finding concerns the 87% of active pairs with no compatible record. Of 236 ToxCast-active chemical–gene pairs (222 Primary + Related observations plus "
+      "14 additional strict-level pairs), 17 (7.2%) had a compatible CTD record, 14 (5.9%) a record of only another relationship type, and 205 (86.9%) no CTD record for the pair at all "
+      "(Fig. 2A). These counts are descriptive. For 154 of those 205 (75%) a direct PubMed title-and-abstract search (time-stamped post hoc analysis, Section 2.8) found no chemical–gene co-mention; 33 (16%) had 1–4 co-mentioning papers and 18 (9%) had "
+      "≥5 (Fig. 2B). The 75% is best read as an upper bound on the share with truly no literature, since name-and-symbol searches miss synonyms, alternative gene names and other "
+      "terminology. Conversely, about a quarter of uncurated active pairs were co-mentioned in the literature yet not curated as that relationship, which is directly actionable for "
+      "curators. We provide a ranked candidate list of 88 strict-level and 191 broader active pairs without any CTD record, led by curcumin (64 active genes without a CTD record), "
+      "octyl gallate (18) and sodium lauryl sulfate (11) (Tables 2 and 3). This is a list of where evidence is thinnest, not a ranking of hazard.")
+span(lambda: figure("Fig. 2.", "The evidence-coverage gap for ToxCast-active chemical–gene pairs. (A) Disposition of all 236 active pairs: compatible CTD record, record of another "
+                    "relationship type only, or no CTD record. (B) PubMed title-and-abstract co-mention status of the 205 pairs with no compatible CTD record.", "fig_gap.png", 4.2))
+table("TABLE 2.", "Highest-ranked strict-level evidence-gap pairs: ToxCast-active observations with no CTD record of any kind, ranked by activity, endpoint count and (for ties) little "
+      "CTD literature. All ten have A = 1.0. “PubMed” = papers whose title or abstract contains both the chemical name and the gene symbol (0 = none found).",
+      ["#", "Chemical", "Gene", "Relationship", "PubMed"],
+      [["1", "Curcumin", "CYP2C19", "activity", "8"],
+       ["2", "D&C Orange No. 4", "TTR", "binding", "0"],
+       ["3", "Nonanoyl 4-hydroxy-3-methoxybenzylamide", "CYP2C19", "activity", "0"],
+       ["4", "Nonanoyl 4-hydroxy-3-methoxybenzylamide", "CYP2C9", "activity", "0"],
+       ["5", "Nonanoyl 4-hydroxy-3-methoxybenzylamide", "CYP2D6", "activity", "0"],
+       ["6", "Isopropenyl acetate", "MMP9", "activity", "0"],
+       ["7", "3,7-Dimethyl-1-octanol", "MMP9", "activity", "0"],
+       ["8", "Benzenethiol", "SERPINA7", "binding", "0"],
+       ["9", "Furfural", "PTPN13", "activity", "0"],
+       ["10", "Octyl gallate", "CYP1A2", "activity", "0"]],
+      [0.2, 1.5, 0.58, 0.6, 0.47], align=["r", "l", "l", "l", "r"],
+      note="The full ranked list (all 88 strict-level pairs) is in the repository (release v1.0).")
+table("TABLE 3.", "Chemicals with the most ToxCast-active genes that have no CTD record (gene targets within the 198-gene panel). “No co-mention” uses the direct title-and-abstract search.",
+      ["Chemical", "Active genes, no CTD record", "Of these, no co-mention", "FDA use class"],
+      [["Curcumin", "64", "31", "unknown"],
+       ["Octyl gallate", "18", "18", "other known use"],
+       ["Sodium lauryl sulfate", "11", "11", "other known use"],
+       ["Nordihydroguaiaretic acid†", "7", "5", "other known use"],
+       ["Heptylparaben", "6", "6", "other known use"],
+       ["Ethoxyquin", "6", "6", "other known use"],
+       ["Farnesol", "6", "4", "flavoring"],
+       ["Butyl p-hydroxybenzoate", "5", "5", "flavoring"],
+       ["4-Methyl-7-diethylaminocoumarin", "5", "5", "unknown"],
+       ["Ext. D&C Blue No. 1", "4", "4", "unknown"]],
+      [1.3, 0.62, 0.62, 0.8], align=["l", "r", "r", "l"],
+      note="†FDA status flag: prohibited with exceptions; the other chemicals carry no flag. This lists where evidence is thinnest, not hazard: broadly active chemicals such as "
+           "curcumin may partly reflect assay interference, and activity is in vitro screening activity.")
+
+h2("3.3 Agreement between screening activity and curated records")
 body0("At the strict level only 3 chemicals and 3 genes showed both outcome values, so no model was estimated and the level is descriptive by design. A compatible CTD record existed "
       "for 6 of 104 active observations (5.8%; exact 95% CI 2.1–12.1%) and 0 of 350 not-active observations (exact 95% CI 0–1.0%); risk difference 0.058 (bootstrap 95% CI "
-      "0.000–0.127); κ = 0.086 (Table 2, Fig. 2). The within-chemical permutation test could not distinguish this from chance (p = 0.26, 3 informative chemicals), a "
+      "0.000–0.127); κ = 0.086 (Table 4, Fig. 3). The within-chemical permutation test could not distinguish this from chance (p = 0.26, 3 informative chemicals), a "
       "statement about sample size as much as biology. At the Primary + Related level (6,115 observations, 523 chemicals, 183 genes), a compatible record existed for 17 of 222 active "
       "observations (7.7%) versus 59 of 5,893 not-active (1.0%); risk difference 0.067 (0.033–0.115); κ = 0.097. The within-chemical permutation p was 0.14 (0.074 when also "
       "stratified by relationship type), indicating that much of the marginal difference reflects differences between chemicals rather than between genes within a chemical. The "
       "difference was present for activity-type relationships (0.085, 0.030–0.132) but absent for binding (−0.009, −0.057 to 0.084) and was robust to all sensitivity "
-      "analyses (Fig. 3). Among assay families, only the Attagene inducible-reporter family remained significant after Benjamini–Hochberg adjustment (17.4% vs 1.0%; adjusted "
+      "analyses (Fig. 4). Among assay families, only the Attagene inducible-reporter family remained significant after Benjamini–Hochberg adjustment (17.4% vs 1.0%; adjusted "
       "p = 0.0016), resting on small counts within one family.")
-table("TABLE 2.", "Agreement between ToxCast activity and a compatible CTD record. Cells are observations with a compatible record over all observations in the group. RD = risk "
+table("TABLE 4.", "Agreement between ToxCast activity and a compatible CTD record. Cells are observations with a compatible record over all observations in the group. RD = risk "
       "difference (active minus not active) with chemical-clustered bootstrap 95% CI; κ = Cohen’s kappa.",
       ["Level", "Activity def.", "Active", "Not active", "RD (95% CI)", "κ"],
       [["Strict", "strict", "6 / 104", "0 / 350", "0.058 (0.000–0.127)", "0.09"],
@@ -426,22 +472,22 @@ table("TABLE 2.", "Agreement between ToxCast activity and a compatible CTD recor
        ["Prim.+Rel.", "lenient", "33 / 1,001", "59 / 5,866", "0.023 (0.010–0.036)", "0.04"],
        ["Prim.+Rel.", "unfiltered", "50 / 1,360", "58 / 5,853", "0.027 (0.013–0.042)", "0.04"]],
       [0.5, 0.52, 0.52, 0.58, 0.93, 0.3], align=["l", "l", "r", "r", "l", "r"],
-      note="The first row (strict level, strict activity definition) is the primary pre-specified analysis and is descriptive under the feasibility rule; all other rows are secondary or exploratory.")
+      note="The first row is the primary pre-specified analysis (descriptive under the feasibility rule).")
 
-span(lambda: figure("Fig. 2.", "Most ToxCast-active chemical–gene observations have no compatible CTD record. Share of observations with a CTD record of the same relationship "
+span(lambda: figure("Fig. 3.", "Most ToxCast-active chemical–gene observations have no compatible CTD record. Share of observations with a CTD record of the same relationship "
                     "(blue), a record for the pair but a different relationship only (orange), or no record for the pair (grey), for active and not-active observations at the strict "
-                    "level (n = 104 and 350) and the Primary + Related level (n = 222 and 5,893).", "fig1_coverage.png", 4.2))
-span(lambda: figure("Fig. 3.", "Risk difference (active minus not active) in having a compatible CTD record, with sensitivity analyses. Points are risk differences with 95% "
+                    "level (n = 104 and 350) and the Primary + Related level (n = 222 and 5,893).", "fig1_coverage.png", 3.8))
+span(lambda: figure("Fig. 4.", "Risk difference (active minus not active) in having a compatible CTD record, with sensitivity analyses. Points are risk differences with 95% "
                     "chemical-clustered bootstrap CIs at the strict level (top, descriptive) and Primary + Related level (bottom, exploratory), under variations in relationship type, "
-                    "chemical subset, identity confirmation and cytotoxicity filtering.", "fig2_risk_difference.png", 4.0))
+                    "chemical subset, identity confirmation and cytotoxicity filtering.", "fig2_risk_difference.png", 3.6))
 
-h2("3.3 Where the association lives: chemical-level, not gene-specific")
-body0("Decomposition showed that the broader-level association is carried by between-chemical variation (Table 3, Fig. 4). Within a chemical, a gene with higher relative activity "
+h2("3.4 Where the association lives: chemical-level, not gene-specific")
+body0("Decomposition showed that the broader-level association is carried by between-chemical variation (Table 5, Fig. 5). Within a chemical, a gene with higher relative activity "
       "was not more likely to have a CTD record (OR 1.10 per 0.10 increase in *A*, 95% CI 0.97–1.23, mixed model; 1.04, 0.91–1.18, clustered logistic). Between chemicals, mean "
       "activity was positively associated (OR 1.87, 1.48–2.37 mixed; 1.32, 1.20–1.45 clustered). CTD-derived literature volume was strongly associated with curation (OR 3.52 per SD "
       "in the binary-active model) and partly absorbed the between-chemical activity association (OR 1.39 with volume vs 1.87 without), but that measure is circular by construction. "
-      "Estimates showed separation-like instability (very large gene random-effect variance; binary-active Model D: OR 3.64 mixed vs 1.08 clustered), so all model results are "
-      "exploratory and directions are more trustworthy than magnitudes.")
+      "Estimates showed separation-like instability (very large gene random-effect variance; binary-active Model D: OR 3.64 mixed vs 1.08 clustered), so directions are more "
+      "trustworthy than magnitudes.")
 
 MODEL_ROWS = [
     ["**Panel 1: CTD-derived literature volume**", "", "", ""],
@@ -463,72 +509,31 @@ MODEL_ROWS = [
     ["", "Pair attention (per SD)", "1.34 (1.11–1.61)", "1.25 (1.13–1.37)"],
 ]
 
-h2("3.4 Independent attention and predictive contribution")
+h2("3.5 Independent attention and predictive contribution")
 body0("Replacing the circular CTD-derived measure with independent PubMed attention (6,069 pairs with complete data) gave three results. First, attention predicted curation sharply: "
-      "record rates rose from 1.0% (no co-mention) to 7.2% (1–4 papers) to 14.3% (≥5 papers) (Fig. 5A). Second, the between-chemical activity association persisted "
+      "record rates rose from 1.0% (no co-mention) to 7.2% (1–4 papers) to 14.3% (≥5 papers) (Fig. 6A). Second, the between-chemical activity association persisted "
       "essentially unchanged with attention in the model (OR 1.84–1.90 vs 1.87 without), unlike with the circular measure, and the within-chemical OR stayed near 1 (1.08, "
-      "0.96–1.21; Table 3, Panel 2). Third, in chemical-held-out cross-validation, activity plus attention reached an area under the ROC curve (AUC) of 0.730 versus 0.687 for "
-      "attention alone (gain 0.043, 0.009–0.077; activity alone 0.710; Fig. 5B). After adjustment for use class the gain was similar (0.037) but its interval included zero "
+      "0.96–1.21; Table 5, Panel 2). Third, in chemical-held-out cross-validation, activity plus attention reached an area under the ROC curve (AUC) of 0.730 versus 0.687 for "
+      "attention alone (gain 0.043, 0.009–0.077; activity alone 0.710; Fig. 6B). After adjustment for use class the gain was similar (0.037) but its interval included zero "
       "(−0.003 to 0.078), so by the pre-stated robustness rule this chemical-level predictive contribution is suggestive and exploratory, not firm. Two post hoc checks of the unadjusted gain (Section 2.8) show how much weight its interval deserves. Across 100 random fold assignments "
       "the gain averaged 0.041 (range 0.024–0.061) and was always positive. A refitting-aware bootstrap, with cross-validation repeated inside each of 300 resamples, gave a wider interval "
       "(0.007–0.135) that still excluded zero. With a different single fold assignment and no refitting, however, the lower end of the ordinary interval was about 0.000, so whether it excludes "
       "zero depends on the split. The ordinary interval (0.009–0.077) is the main reported result; the refitting-aware interval is a post hoc check that better reflects uncertainty about the "
       "whole procedure, and neither replaces the other.")
 
-span(lambda: table("TABLE 3.", "Exploratory models of a compatible CTD record at the Primary + Related level (odds ratios, 95% CI). Models A–D use CTD-derived literature volume "
+span(lambda: table("TABLE 5.", "Models of a compatible CTD record at the Primary + Related level (odds ratios, 95% CI). Models A–D use CTD-derived literature volume "
                    "(circular by construction); M1 and M3 use independent PubMed attention (log(1 + count), standardized: chemical = papers naming the chemical; gene = papers linked "
                    "to the gene; pair = papers with both). M0 is identical to Model A. Mixed = chemical and gene random intercepts; clustered = logistic with chemical-clustered "
                    "standard errors. Estimates are unstable; see Section 4.3.",
                    ["Model", "Term", "Mixed model OR (95% CI)", "Clustered logistic OR (95% CI)"],
                    MODEL_ROWS, [1.55, 2.3, 1.55, 1.6], align=["l", "l", "l", "l"], size=7.4))
-span(lambda: figure("Fig. 4.", "Exploratory models of CTD representation. Odds ratios (95% CI, log scale) from mixed models (blue) and logistic models with chemical-clustered standard "
+span(lambda: figure("Fig. 5.", "Exploratory models of CTD representation. Odds ratios (95% CI, log scale) from mixed models (blue) and logistic models with chemical-clustered standard "
                     "errors (orange). Within-chemical activity shows no clear association; the between-chemical association weakens once circular literature volume is included; "
-                    "literature volume has the strongest association. Model D uses binary activity and is unstable.", "fig3_models.png", 4.8))
-span(lambda: figure("Fig. 5.", "Independent literature attention and CTD records. (A) Share of Primary + Related observations with a compatible CTD record by number of PubMed papers about "
+                    "literature volume has the strongest association. Model D uses binary activity and is unstable.", "fig3_models.png", 4.4))
+span(lambda: figure("Fig. 6.", "Independent literature attention and CTD records. (A) Share of Primary + Related observations with a compatible CTD record by number of PubMed papers about "
                     "the gene that mention the chemical (none, 1–4, ≥5). (B) Cross-validated AUC (folds assigned by chemical; 95% chemical-cluster bootstrap intervals) for "
                     "predicting a CTD record from activity alone, independent attention alone, and both; adding activity to attention raised AUC by 0.043 (0.009–0.077).",
-                    "fig4_attention.png", 5.6))
-
-h2("3.5 The evidence-coverage gap and curation candidates").paragraph_format.page_break_before = True
-body0("The central descriptive finding concerns the 87% of active pairs with no compatible record. Of 236 ToxCast-active chemical–gene pairs (222 Primary + Related observations plus "
-      "14 additional strict-level pairs), 17 (7.2%) had a compatible CTD record, 14 (5.9%) a record of only another relationship type, and 205 (86.9%) no CTD record for the pair at all "
-      "(Fig. 6A). For 154 of those 205 (75%) a direct PubMed title-and-abstract search found no chemical–gene co-mention; 33 (16%) had 1–4 co-mentioning papers and 18 (9%) had "
-      "≥5 (Fig. 6B). The 75% is best read as an upper bound on the share with truly no literature, since name-and-symbol searches miss synonyms, alternative gene names and other "
-      "terminology. Conversely, about a quarter of uncurated active pairs were co-mentioned in the literature yet not curated as that relationship, which is directly actionable for "
-      "curators. We provide a ranked candidate list of 88 strict-level and 191 broader active pairs without any CTD record, led by curcumin (64 active genes without a CTD record), "
-      "octyl gallate (18) and sodium lauryl sulfate (11) (Tables 4 and 5). This is a list of where evidence is thinnest, not a ranking of hazard.")
-span(lambda: figure("Fig. 6.", "The evidence-coverage gap for ToxCast-active chemical–gene pairs. (A) Disposition of all 236 active pairs: compatible CTD record, record of another "
-                    "relationship type only, or no CTD record. (B) PubMed title-and-abstract co-mention status of the 205 pairs with no compatible CTD record.", "fig_gap.png", 4.5))
-table("TABLE 4.", "Highest-ranked strict-level evidence-gap pairs: ToxCast-active observations with no CTD record of any kind, ranked by activity, endpoint count and (for ties) little "
-      "CTD literature. All ten have A = 1.0. “PubMed” = papers whose title or abstract contains both the chemical name and the gene symbol (0 = none found).",
-      ["#", "Chemical", "Gene", "Relationship", "PubMed"],
-      [["1", "Curcumin", "CYP2C19", "activity", "8"],
-       ["2", "D&C Orange No. 4", "TTR", "binding", "0"],
-       ["3", "Nonanoyl 4-hydroxy-3-methoxybenzylamide", "CYP2C19", "activity", "0"],
-       ["4", "Nonanoyl 4-hydroxy-3-methoxybenzylamide", "CYP2C9", "activity", "0"],
-       ["5", "Nonanoyl 4-hydroxy-3-methoxybenzylamide", "CYP2D6", "activity", "0"],
-       ["6", "Isopropenyl acetate", "MMP9", "activity", "0"],
-       ["7", "3,7-Dimethyl-1-octanol", "MMP9", "activity", "0"],
-       ["8", "Benzenethiol", "SERPINA7", "binding", "0"],
-       ["9", "Furfural", "PTPN13", "activity", "0"],
-       ["10", "Octyl gallate", "CYP1A2", "activity", "0"]],
-      [0.2, 1.5, 0.58, 0.6, 0.47], align=["r", "l", "l", "l", "r"],
-      note="The full ranked list (all 88 strict-level pairs) is in the repository (release v1.0).")
-table("TABLE 5.", "Chemicals with the most ToxCast-active genes that have no CTD record (gene targets within the 198-gene panel). “No co-mention” uses the direct title-and-abstract search.",
-      ["Chemical", "Active genes, no CTD record", "Of these, no co-mention", "FDA use class"],
-      [["Curcumin", "64", "31", "unknown"],
-       ["Octyl gallate", "18", "18", "other known use"],
-       ["Sodium lauryl sulfate", "11", "11", "other known use"],
-       ["Nordihydroguaiaretic acid†", "7", "5", "other known use"],
-       ["Heptylparaben", "6", "6", "other known use"],
-       ["Ethoxyquin", "6", "6", "other known use"],
-       ["Farnesol", "6", "4", "flavoring"],
-       ["Butyl p-hydroxybenzoate", "5", "5", "flavoring"],
-       ["4-Methyl-7-diethylaminocoumarin", "5", "5", "unknown"],
-       ["Ext. D&C Blue No. 1", "4", "4", "unknown"]],
-      [1.3, 0.62, 0.62, 0.8], align=["l", "r", "r", "l"],
-      note="†FDA status flag: prohibited with exceptions; the other chemicals carry no flag. This lists where evidence is thinnest, not hazard: broadly active chemicals such as "
-           "curcumin may partly reflect assay interference, and activity is in vitro screening activity.")
+                    "fig4_attention.png", 5.2))
 
 # ----------------------------------------------------------------------------------------
 # 4 Discussion
@@ -546,13 +551,14 @@ body("*Attention explains curation, but not all of the association.* Pair-level 
      "curated. Yet the between-chemical activity association persisted with independent attention measures, and activity added a small, suggestive cross-validated contribution "
      "beyond attention (exploratory, model-dependent, and not robust by the pre-stated use-class rule). Overall screening activity may flag chemicals worth a closer look, but it does "
      "not say which target to study.")
-h2("4.2 Answer to the research question and implications")
-body0("The data give a graded answer. At the gene level, within chemicals, there is no detectable association (within-chemical OR 1.10, 0.97–1.23; strict-level risk difference 0.058 "
-      "with an interval reaching zero and only three informative chemicals). At the chemical level the answer is yes, modestly and observationally (between-chemical OR 1.32–1.87; "
-      "OR 1.84–1.90 under independent attention adjustment; AUC gain 0.043, 0.009–0.077, which did not survive the pre-stated robustness rule after use-class adjustment). "
-      "The hypothesis as stated is therefore not confirmed at the gene level and is supported only exploratorily at the chemical level, which localizes where the two evidence types "
-      "do and do not inform each other. For the second part of the question, 75% of uncurated active pairs had no identifiable co-mention (an upper bound) and 25% were co-mentioned but "
-      "not curated as that relationship: the gap is primarily a literature-availability gap, with a substantial secondary curation gap.")
+h2("4.2 Answers to the research questions and implications")
+body0("*Question 1, the gap.* Of 236 screening-active pairs, 87% had no compatible curated record. For 75% of those (an upper bound, given search limits) no co-mention could be "
+      "identified, and 25% were co-mentioned but not curated as that relationship. The gap is therefore primarily a literature-availability gap, with a substantial secondary curation gap. "
+      "*Question 2, where agreement lives.* The answer is graded. At the gene level, within chemicals, there is no detectable association (within-chemical OR 1.10, 0.97–1.23; strict-level "
+      "risk difference 0.058 with an interval reaching zero and only three informative chemicals). At the chemical level it is yes, modestly and observationally (between-chemical OR "
+      "1.32–1.87; OR 1.84–1.90 under independent attention adjustment; AUC gain 0.043, 0.009–0.077, which did not meet the pre-stated robustness rule after use-class adjustment). The "
+      "pre-specified hypothesis is therefore not confirmed at the gene level and is supported only exploratorily at the chemical level, which localizes where the two evidence types do "
+      "and do not inform each other.")
 body("Practically, the absence of a curated record should not be read as evidence of no effect or of safety. Curators could treat “no identifiable co-mention” and "
      "“co-mention without a matching curated record” as separate triage categories: the first calls for primary research, the second for curation. The ranked list (88 strict, 191 "
      "broader pairs) is a concrete work queue, and the pipeline allows the comparison to be repeated as ToxCast and CTD evolve.")
@@ -561,7 +567,7 @@ bullets([
     "• *Assay coverage and classification:* endpoint-level reviewer agreement was moderate (κ = 0.49), and 115 of 198 genes are measured by a single endpoint, so gene-level activity cannot be separated from assay-specific artifact for most genes.",
     "• *Model stability:* exploratory mixed models showed separation-like behavior, some estimates diverged between model classes, and all inference beyond the strict-level description is exploratory or post hoc.",
     "• *Attention measurement:* PubMed name queries miss synonyms and match generic terms, so attention is measured with error, and residual confounding could make activity look more informative than it is. CTD curates from the same literature, so only the activity increment is informative.",
-    "• *AUC uncertainty:* the main intervals (1,000 chemical-cluster bootstrap resamples of pooled out-of-fold predictions from one fold assignment) omit refitting and fold-assignment variation and may be too narrow; an outside statistical reading judged them somewhat too narrow and noted that whether the gain excludes zero depends on the split. Post hoc checks (Section 3.4) gave a wider refitting-aware interval (0.007–0.135) and gains of 0.024–0.061 across fold assignments, but were not repeated for the use-class-adjusted comparison. The 0.043 gain is suggestive.",
+    "• *AUC uncertainty:* the main intervals (1,000 chemical-cluster bootstrap resamples of pooled out-of-fold predictions from one fold assignment) omit refitting and fold-assignment variation and may be too narrow; an outside statistical reading judged them somewhat too narrow and noted that whether the gain excludes zero depends on the split. Post hoc checks (Section 3.5) gave a wider refitting-aware interval (0.007–0.135) and gains of 0.024–0.061 across fold assignments, but were not repeated for the use-class-adjusted comparison. The 0.043 gain is suggestive.",
     "• *Population selection:* the 523 chemicals (13.5% of CAS-bearing FDA records) are the better-characterized subset present in both datasets.",
     "• *Confounding:* the chemical-level association may reflect unmeasured properties (promiscuity, chemical class, exposure, toxicity that attracts both screening and research); a crude use-class adjustment left it essentially unchanged but is not a strong test.",
     "• *Scope:* ToxCast measures in vitro bioactivity, not human toxicity or exposure, and the co-mention search covers titles, abstracts, chemical names and gene symbols only.",
@@ -573,10 +579,10 @@ body0("The comparison can be rerun as new ToxCast and CTD releases appear; more 
       "and to disease annotations.")
 
 h1("5. Conclusion")
-body0("For FDA-listed food-use chemicals, screening evidence and curated literature evidence barely overlap, and what overlap exists tracks chemical-level screening activity together "
-      "with literature availability, not gene-specific agreement. Because three-quarters of uncurated active pairs lack even an identifiable chemical–gene co-mention, a missing "
-      "curated record is best understood as missing evidence, not evidence of absence. The study provides a reproducible benchmark, an attention-adjusted analysis, and a ranked list of "
-      "screening-active pairs for curation and follow-up. These are suggestions for where to look next, not evidence of harm.")
+body0("For FDA-listed food-use chemicals, most screening-active chemical–gene pairs (87%) have no compatible curated record, and for three-quarters of those no identifiable "
+      "chemical–gene co-mention exists in PubMed titles and abstracts. A missing curated record is therefore best understood as missing evidence, not evidence of absence. The "
+      "limited agreement that does exist tracks chemical-level screening activity together with literature availability, not gene-specific agreement. The study provides a reproducible "
+      "benchmark, an attention-adjusted analysis, and a ranked list of screening-active pairs for curation and follow-up. These are suggestions for where to look next, not evidence of harm.")
 
 h1("6. Data and code availability")
 body0("Raw data are public (U.S. FDA; U.S. EPA ToxCast and DSSTox; CTD) and are not redistributed; every file’s version, download date and SHA-256 checksum are recorded "
