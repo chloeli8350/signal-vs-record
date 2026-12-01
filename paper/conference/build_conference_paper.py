@@ -263,7 +263,7 @@ ABSTRACT = (
     "not-active (risk difference 0.058, 95% CI 0.000–0.127); only three chemicals were informative, so this pre-specified level is descriptive. At the broader level the rates were "
     "17/222 versus 59/5,893 (0.067, 0.033–0.115). Within a chemical, activity was not associated with a record (OR 1.10 per 0.10 activity, 0.97–1.23); between chemicals it was "
     "(OR 1.30–1.90 in models without CTD-derived literature volume) and persisted with independent PubMed attention measures. Adding activity to attention raised chemical-held-out cross-validated AUC from 0.687 to "
-    "0.730 (gain 0.043, 0.009–0.077; suggestive). We provide a ranked list of 88 strict and 191 broader screening-active, uncurated pairs as curation candidates, "
+    "0.730 (gain 0.043, 0.009–0.077; suggestive). We provide a ranked list of the 191 screening-active observations with no CTD record of any kind (88 of them at the strict level) as curation candidates, "
     "and a fully scripted, decision-logged pipeline."
 )
 para("**Abstract—**" + ABSTRACT, size=8.7, indent=0.35, after=3)
@@ -416,7 +416,7 @@ body0("The central descriptive finding concerns active observations with no comp
       "title-and-abstract search (time-stamped post hoc analysis, Section 2.8) found no chemical–gene co-mention; 33 (16%) had 1–4 co-mentioning papers and 18 (9%) had "
       "≥5. The 75% is best read as an upper bound on the share with truly no literature, since name-and-symbol searches miss synonyms, alternative gene names and other "
       "terminology. Conversely, about a quarter of uncurated active pairs were co-mentioned in the literature yet not curated as that relationship, which is directly actionable for "
-      "curators. We provide a ranked candidate list of 88 strict-level and 191 broader active pairs without any CTD record, led by curcumin (64 active genes without a CTD record), "
+      "curators. We provide a ranked candidate list of the 191 active observations with no CTD record of any kind (189 distinct chemical–gene pairs); the 88 at the strict level are a subset of the 191, not additional. The list is led by curcumin (64 active genes without a compatible CTD record), "
       "octyl gallate (18) and sodium lauryl sulfate (11) (Tables 2 and 3). This is a list of where evidence is thinnest, not a ranking of hazard.")
 span(lambda: figure("Fig. 2.", "Evidence flow for the 222 ToxCast-active Primary + Related observations. Of 222, 17 had a compatible CTD record and 205 did not (14 of the 205 had a "
                     "record of only another relationship type; 191 had no CTD record for the pair). For 154 of the 205, a direct PubMed title-and-abstract search found no chemical–gene "
@@ -435,7 +435,7 @@ table("TABLE 2.", "Highest-ranked strict-level evidence-gap pairs: ToxCast-activ
        ["9", "Furfural", "PTPN13", "activity", "0"],
        ["10", "Octyl gallate", "CYP1A2", "activity", "0"]],
       [0.2, 1.5, 0.58, 0.6, 0.47], break_before=True, align=["r", "l", "l", "l", "r"],
-      note="The full ranked list (all 88 strict-level pairs) is in the repository (release v1.0).")
+      note="The full ranked list (all 88 strict-level observations, which are included in the 191-observation broader list) is in the repository (release v1.0).")
 table("TABLE 3.", "Chemicals with the most ToxCast-active genes that have no compatible CTD record (gene targets in the 183-gene Primary + Related panel). “No co-mention” uses the direct title-and-abstract search.",
       ["Chemical", "Active genes, no compatible record", "Of these, no co-mention", "FDA use class"],
       [["Curcumin", "64", "31", "unknown"],
@@ -555,8 +555,8 @@ body0("Pair-level attention raised the record rate about 15-fold (1.0% to 14.3%)
       "status). Screening activity may therefore flag chemicals worth a closer look, but it does not say which target to study.")
 h2("4.4 Implications and candidate list")
 body0("The absence of a curated record should not be read as evidence of no effect or of safety. Curators could treat “no identifiable co-mention” and "
-      "“co-mention without a matching curated record” as separate triage categories: the first calls for primary research, the second for curation. The ranked list of 88 strict and 191 "
-      "broader pairs is a concrete work queue, and the pipeline allows the comparison to be repeated as ToxCast and CTD evolve.")
+      "“co-mention without a matching curated record” as separate triage categories: the first calls for primary research, the second for curation. The ranked list of 191 "
+      "observations (88 at the strict level) is a concrete work queue, and the pipeline allows the comparison to be repeated as ToxCast and CTD evolve.")
 h2("4.5 Limitations")
 bullets([
     "• *Assay coverage and classification:* reviewer agreement on endpoint classification was moderate (multi-category κ = 0.49), and 115 of 198 genes are measured by a single endpoint, so gene-level activity cannot be separated from assay-specific artifact for most genes.",
