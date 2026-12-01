@@ -583,12 +583,13 @@ body0("Raw data are public (U.S. FDA; U.S. EPA ToxCast and DSSTox; CTD) and are 
       "(repository file docs/data_versions.csv). Analysis code (Python and R), derived tables, the dated decision log, pinned dependencies and rebuild instructions are public at "
       "https://github.com/chloeli8350/signal-vs-record; results correspond to release v1.0 (Zenodo DOI 10.5281/zenodo.24667058).")
 h1("7. Use of AI assistance and human verification")
-body0("The research question, hypothesis, expert reviews and adjudications, and all final decisions about content and claims were the authors’. The authors independently reviewed all "
-      "65 sampled endpoints and all 19 assay-class labels (one set labeled blind, with adjudication), audited 60 linked chemicals for identity, and verified every AI-flagged "
-      "identity row plus random samples of the unflagged rows. A graduate statistician independently re-ran the model and cross-validation code. An AI assistant was used to help write "
-      "and run analysis scripts, build figures and tables, screen candidate identity links, run automated lookups, and draft initial text, and to condense and reformat this version for "
-      "conference layout without changing any analysis value. Each AI-assisted step is logged with dates in the repository decision log, and docs/AI_USAGE.md gives the full account, "
-      "including the tool. The authors reviewed the text, checked the references against PubMed, and take full responsibility for the content.")
+body0("The research question, hypothesis and study design, the decisions about which analyses to run and keep, the expert reviews and adjudications, and all final decisions about "
+      "content and claims were made by the authors. The authors independently reviewed all 65 sampled endpoints and all 19 assay-class labels (one set labeled blind, with adjudication), "
+      "audited 60 linked chemicals for identity, and verified every AI-flagged identity row plus random samples of the unflagged rows. A graduate statistician independently re-ran the "
+      "model and cross-validation code. An AI assistant served as a supporting tool: it drafted and ran the analysis scripts, built figures and tables, ran an initial screen on candidate "
+      "identity links, ran automated lookups, drafted initial text, and helped condense and reformat the text for conference layout without altering any analytical value. Each AI-assisted "
+      "step is logged with dates in the repository decision log, and docs/AI_USAGE.md gives the full account, including the tool. The authors reviewed and verified the manuscript, "
+      "rewrote the Discussion in their own words, checked all references against PubMed, and take full responsibility for the content.")
 h1("8. Acknowledgments")
 body0("We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and "
       "cross-validation code. The study was designed and carried out by two high-school researchers using only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), "
