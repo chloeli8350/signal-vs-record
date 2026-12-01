@@ -355,7 +355,7 @@ body0("An observational computational study has no bench controls; their roles w
 bullets([
     "• *Comparison group:* all not-active observations are the concurrent control for active observations.",
     "• *Randomization control:* a restricted permutation null shuffled CTD labels across observations within each chemical (10,000 permutations; a companion test also stratified by relationship type), destroying gene-level agreement while preserving chemical-level structure.",
-    "• *Repeated trials:* a chemical-clustered bootstrap (2,000 resamples, fixed seed) gave all confidence intervals; grouped 10-fold cross-validation with folds assigned by chemical gave repeated out-of-sample trials, with key quantities also re-estimated with the cross-validation refitted inside each bootstrap resample.",
+    "• *Repeated trials:* a chemical-clustered bootstrap (2,000 resamples, fixed seed) gave the risk-difference and kappa intervals; the AUC intervals used 1,000 chemical-clustered resamples (Section 2.8). Grouped 10-fold cross-validation with folds assigned by chemical gave out-of-sample trials for the predictive analyses.",
     "• *Sensitivity analyses:* three activity definitions; chemicals with any curated record (S1); identifier-confirmed links only (S2); ≥2 evaluable endpoints; exclusion of compound CTD interactions; exclusion of FDA-regulatory-flagged chemicals; inclusion of Tier 2.",
     "• *Family-level replication:* agreement re-estimated within each assay family with Benjamini–Hochberg adjustment.",
     "• *Validation:* 11 internal computational checks, including a full rebuild of all endpoint states and observations from the raw files with zero mismatches (133,662 Tier 1 endpoint states; 12,151 observations), and an independent re-run of the mixed-model and cross-validation code by a graduate statistician on a different R installation, which reproduced the reported estimates including both AUC gains.",
@@ -371,12 +371,15 @@ body("Descriptive analysis reported 2×2 tables of activity (A > 0) against cura
      "logistic models with chemical and gene random intercepts (lme4; Bates et al., 2015), each also as logistic regression with chemical-clustered standard errors. Activity was "
      "decomposed into a within-chemical component (observation *A* minus chemical mean *A*) and a between-chemical component (chemical mean *A*), with log endpoint count and relationship "
      "type; extended models added CTD-derived literature volume and curated-gene counts. Odds ratios (OR) are per 0.10 increase in *A*.")
-h2("2.8 Independent attention and prediction (pre-registered post hoc)")
+h2("2.8 Independent attention and prediction (time-stamped post hoc analysis)")
 body0("CTD-derived literature volume is partly circular (a chemical with no record scores zero), so a further analysis, time-stamped in the decision log before any counts were retrieved, "
       "measured attention independently of CTD from PubMed: chemical-name counts (title/abstract), gene-linked counts (NCBI gene2pubmed; Maglott et al., 2011) and pair-level "
       "co-mention counts, retrieved through NCBI E-utilities (National Center for Biotechnology Information, 2010) on 27 November 2026. Discrimination was compared by grouped 10-fold "
-      "cross-validation with folds assigned by chemical (generalization to new chemicals within the 183-gene panel, not to unseen genes), with chemical-cluster bootstrap intervals; the "
-      "key quantity was the AUC gain from adding activity to attention. A further time-stamped post hoc analysis added a three-level use class from FDA technical-effect text, with a "
+      "cross-validation with folds assigned by chemical (one fold assignment, fixed seed; generalization to new chemicals within the 183-gene panel, not to unseen genes). The key quantity "
+      "was the AUC gain from adding activity to attention. *Main interval:* each AUC and the AUC gain carry a chemical-cluster bootstrap interval (1,000 resamples) of the pooled out-of-fold "
+      "predictions. It captures which chemicals were sampled, but not variation from refitting the models or from the fold assignment. *Post hoc checks:* because of that omission, an "
+      "independent Python re-implementation of the unadjusted comparison recomputed the gain over 100 random fold assignments and repeated the bootstrap with the model fitting and "
+      "cross-validation redone inside each of 300 resamples (the *refitting-aware interval*). Neither check was repeated for the use-class-adjusted comparison. A further time-stamped post hoc analysis added a three-level use class from FDA technical-effect text, with a "
       "rule written in advance that robustness required the mixed-model between-chemical OR to exclude 1 and the AUC-gain interval to exclude 0. Finally, we searched PubMed titles "
       "and abstracts directly for each active-but-uncurated pair, to split the gap into “no identifiable co-mention” and “co-mentioned but not curated as this relationship.”")
 
@@ -466,8 +469,11 @@ body0("Replacing the circular CTD-derived measure with independent PubMed attent
       "essentially unchanged with attention in the model (OR 1.84–1.90 vs 1.87 without), unlike with the circular measure, and the within-chemical OR stayed near 1 (1.08, "
       "0.96–1.21; Table 3, Panel 2). Third, in chemical-held-out cross-validation, activity plus attention reached an area under the ROC curve (AUC) of 0.730 versus 0.687 for "
       "attention alone (gain 0.043, 0.009–0.077; activity alone 0.710; Fig. 5B). After adjustment for use class the gain was similar (0.037) but its interval included zero "
-      "(−0.003 to 0.078), so by the pre-stated robustness rule this chemical-level predictive contribution is suggestive and exploratory, not firm. A refitting-aware bootstrap gave "
-      "a wider interval (0.007–0.135) that still excluded zero, while a replication across 100 fold assignments showed the point estimate, not the interval, is stable.")
+      "(−0.003 to 0.078), so by the pre-stated robustness rule this chemical-level predictive contribution is suggestive and exploratory, not firm. Two post hoc checks of the unadjusted gain (Section 2.8) show how much weight its interval deserves. Across 100 random fold assignments "
+      "the gain averaged 0.041 (range 0.024–0.061) and was always positive. A refitting-aware bootstrap, with cross-validation repeated inside each of 300 resamples, gave a wider interval "
+      "(0.007–0.135) that still excluded zero. With a different single fold assignment and no refitting, however, the lower end of the ordinary interval was about 0.000, so whether it excludes "
+      "zero depends on the split. The ordinary interval (0.009–0.077) is the main reported result; the refitting-aware interval is a post hoc check that better reflects uncertainty about the "
+      "whole procedure, and neither replaces the other.")
 
 span(lambda: table("TABLE 3.", "Exploratory models of a compatible CTD record at the Primary + Related level (odds ratios, 95% CI). Models A–D use CTD-derived literature volume "
                    "(circular by construction); M1 and M3 use independent PubMed attention (log(1 + count), standardized: chemical = papers naming the chemical; gene = papers linked "
@@ -555,7 +561,7 @@ bullets([
     "• *Assay coverage and classification:* endpoint-level reviewer agreement was moderate (κ = 0.49), and 115 of 198 genes are measured by a single endpoint, so gene-level activity cannot be separated from assay-specific artifact for most genes.",
     "• *Model stability:* exploratory mixed models showed separation-like behavior, some estimates diverged between model classes, and all inference beyond the strict-level description is exploratory or post hoc.",
     "• *Attention measurement:* PubMed name queries miss synonyms and match generic terms, so attention is measured with error, and residual confounding could make activity look more informative than it is. CTD curates from the same literature, so only the activity increment is informative.",
-    "• *AUC uncertainty:* intervals come from bootstrapping pooled out-of-fold predictions without refitting variation and were sensitive to fold assignment in one check; the 0.043 gain is suggestive.",
+    "• *AUC uncertainty:* the main intervals (1,000 chemical-cluster bootstrap resamples of pooled out-of-fold predictions from one fold assignment) omit refitting and fold-assignment variation and may be too narrow; an outside statistical reading judged them somewhat too narrow and noted that whether the gain excludes zero depends on the split. Post hoc checks (Section 3.4) gave a wider refitting-aware interval (0.007–0.135) and gains of 0.024–0.061 across fold assignments, but were not repeated for the use-class-adjusted comparison. The 0.043 gain is suggestive.",
     "• *Population selection:* the 523 chemicals (13.5% of CAS-bearing FDA records) are the better-characterized subset present in both datasets.",
     "• *Confounding:* the chemical-level association may reflect unmeasured properties (promiscuity, chemical class, exposure, toxicity that attracts both screening and research); a crude use-class adjustment left it essentially unchanged but is not a strong test.",
     "• *Scope:* ToxCast measures in vitro bioactivity, not human toxicity or exposure, and the co-mention search covers titles, abstracts, chemical names and gene symbols only.",
