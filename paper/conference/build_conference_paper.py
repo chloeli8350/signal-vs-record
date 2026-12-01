@@ -243,12 +243,11 @@ def span(fn):
 # ----------------------------------------------------------------------------------------
 # Title block (single column)
 # ----------------------------------------------------------------------------------------
-para("Most Screening Hits Lack a Curated Record", align="c", size=17, bold=True, after=1)
-para("An Attention-Adjusted Comparison of EPA ToxCast Bioactivity and the Comparative Toxicogenomics Database for FDA-Listed Food-Use Chemicals",
+para("A Missing Record Is Not Evidence of Absence", align="c", size=17, bold=True, after=1)
+para("An Attention-Adjusted Comparison of EPA ToxCast Screening Activity and Curated Records in the Comparative Toxicogenomics Database for FDA-Listed Food-Use Chemicals",
      align="c", size=11.5, italic=True, after=6)
 para("**Chloe Li**^1^ and **Vivek Mav**^1^", align="c", size=11, after=1)
 para("^1^Green Level High School, Cary, North Carolina, USA", align="c", size=9, after=0)
-para("Mentor: Dr. Jayasundara", align="c", size=9, after=1)
 para("Code and derived data: https://github.com/chloeli8350/signal-vs-record (release v1.0; Zenodo DOI 10.5281/zenodo.24667058)",
      align="c", size=8.5, after=6)
 
@@ -592,7 +591,7 @@ body0("An AI assistant helped draft and run analysis scripts, figures and tables
       "were verified by the authors against PubMed. The same assistant condensed and reformatted this text for conference layout "
       "(renumbered figures and tables, build script) and checked it against the repository’s saved results; no analysis value was changed.")
 h1("8. Acknowledgments")
-body0("We thank Dr. Jayasundara for mentorship and a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and "
+body0("We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and "
       "cross-validation code. The study was designed and carried out by two high-school researchers using only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), "
       "NCBI and the Comparative Toxicogenomics Database.")
 h1("9. Research interpretation statement")
@@ -646,7 +645,7 @@ r.font.size = Pt(8)
 r.font.name = FONT
 
 core = doc.core_properties
-core.title = "Most Screening Hits Lack a Curated Record"
+core.title = "A Missing Record Is Not Evidence of Absence"
 core.author = "Chloe Li; Vivek Mav"
 core.subject = "ToxCast vs CTD evidence coverage for FDA food-use chemicals"
 
