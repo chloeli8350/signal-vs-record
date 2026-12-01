@@ -1,0 +1,11 @@
+[
+  "Thousands of chemicals are added to our food! Our big question: when a lab test flags one as active, does the scientific literature back that up?",
+  "We compared two sources. ToxCast is the EPA's robotic lab, testing how chemicals affect human genes. CTD is a library of what published studies have found.",
+  "Each match pairs one chemical with one gene. We checked five hundred twenty-three food chemicals, across two hundred ninety-two gene tests.",
+  "To keep it honest, we locked in our rules before seeing any results.",
+  "The strictest match? Just six of a hundred and four active pairs had a record, versus none of the inactive ones.",
+  "Broaden the match, and agreement is still weak: about point one, on a scale to one.",
+  "Why? It wasn't which gene lit up. It was how much has been published. Eighty-five percent of active pairs have no record at all!",
+  "Twenty-nine extra checks changed nothing.",
+  "So a missing record isn't safety. It's a gap, and our list shows scientists where to look next!"
+]
