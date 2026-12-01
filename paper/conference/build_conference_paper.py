@@ -243,9 +243,9 @@ def span(fn):
 para("Do High-Throughput Screening Hits Agree With Curated Literature?", align="c", size=17, bold=True, after=1)
 para("A Coverage-Aware Comparison of EPA ToxCast Bioactivity and the Comparative Toxicogenomics Database for FDA-Listed Food-Use Chemicals",
      align="c", size=11.5, italic=True, after=6)
-para("**Chloe Li**^1,*^ and **Vivek Mav**^1^", align="c", size=11, after=1)
+para("**Chloe Li**^1^ and **Vivek Mav**^1^", align="c", size=11, after=1)
 para("^1^Green Level High School, Cary, North Carolina, USA", align="c", size=9, after=0)
-para("^*^Presenting author. Mentor: Dr. Jayasundara", align="c", size=9, after=1)
+para("Mentor: Dr. Jayasundara", align="c", size=9, after=1)
 para("Code and derived data: https://github.com/chloeli8350/signal-vs-record (release v1.0; Zenodo DOI 10.5281/zenodo.24667058)",
      align="c", size=8.5, after=6)
 
