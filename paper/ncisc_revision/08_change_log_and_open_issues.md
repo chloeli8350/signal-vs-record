@@ -3,6 +3,19 @@
 Deliverables: `NCISC_research_paper.docx` and `NCISC_research_paper.pdf` (built from `06_final_paper.md` by `build_docx_pdf.py`).
 Your original is untouched at `input/draft_original.docx`. No analysis, results file, frozen rule or tag was changed. The repo, not the draft, was treated as the source of truth.
 
+## Update 2026-12-02 (your decisions)
+
+- **Headline = no compatible record (92%, 205/222).** Abstract, 4.1 and Figure 1 now lead with it. Figure 1's result box was regenerated (`make_fig1.py`; the old box said 86%). The 86% (no record of any kind) stays in Section 3.5 only.
+- **Reviewer history:** kept as written (the paper says dual independent human review); this remains author-reported, not something the repo files can show.
+- **"Pre-specified":** restored in the abstract. I kept the two accurate qualifiers in 1.3 and 2.6 ("primary plan pre-specified, later additions post hoc"; hierarchy "follows the dated amendments"), because the decision log records the hierarchy being extended during revision.
+- **AI disclosure: not changed.** I did not use the shorter wording ("strictly … script refinement, formatting, and language editing", model "Claude 3.5 Sonnet") because it contradicts `docs/AI_USAGE.md`, and the model version is not recorded anywhere. The accurate disclosure and the bracketed "[model and version: authors to confirm]" stay. No other section was altered to match the shorter wording.
+- **References checked by web search (standard search; direct DOI resolvers are blocked here):**
+  - NCBI E-utilities: citation form confirmed ("Entrez Programming Utilities Help [Internet]. Bethesda (MD): National Center for Biotechnology Information (US); 2010-"); reference updated.
+  - FDA: the "Substances Added to Food (formerly EAFUS)" inventory and the hfpappexternal.fda.gov portal exist (launched 26 June 2018); the exact `?set=FoodSubstances` link was not opened. Added "Accessed November 2026".
+  - EPA invitroDB: the figshare record 6062623 exists and lists version 14 (3 September 2025), but its page title reads "invitrodb version 4.2". EPA states v4.3 was released in August 2025. I reworded the reference to the record's real title and version; that v14 contains v4.3 is **not confirmed**: please open https://doi.org/10.23645/epacomptox.6062623.v14 once.
+  - R Core Team: the citation format is confirmed, and R 4.4.0 was released 24 April 2024, so "2024" fits R 4.3.3/4.4.x. `renv.lock` still says R 4.6.1, which is unresolved.
+- Resolved from the list below: items 1, 7 (kept "November 2026"), 10 (partly). Items 2 and 3 are settled by your decisions. Item 9 (AI tool and model naming) remains open.
+
 Supporting reports in this folder: `01_methodology_summary.md`, `02_writing_changelog.md` (26 flags, full before/after wording), `03_consistency_report.md` (first check of your draft), `04_critic_review.md`, `05_citation_audit.md`, `07_consistency_recheck.md` (second check of the merged paper).
 
 ## Part 1. Change log
