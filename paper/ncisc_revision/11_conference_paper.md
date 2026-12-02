@@ -273,11 +273,11 @@ Raw data are public (U.S. FDA; U.S. EPA ToxCast/DSSTox; CTD) and are not redistr
 
 # 9 Author Contributions
 
-C.L. led the study's execution: she acquired the ToxCast and CTD data, directed and ran the analysis pipeline, performed assay and identity reviews, and contributed to the interpretation of results. V.M. contributed to study development, performed assay review and adjudicated reviewer disagreements, and contributed to interpretation and to drafting and revising the manuscript. Both authors designed the study, reviewed the findings, and approved the final manuscript. An AI assistant (Claude, Anthropic) drafted and ran the analysis scripts, screened candidate identity links, and drafted initial text under the authors' direction (Section 7). Dr. Jayasundara provided mentorship, and a graduate student in statistics independently re-ran the model code (Section 2.5).
+C.L. led the study's execution: she acquired the ToxCast and CTD data, directed and ran the analysis pipeline, performed assay and identity reviews, and contributed to the interpretation of results. V.M. contributed to study development, performed assay review and adjudicated reviewer disagreements, and contributed to interpretation and to drafting and revising the manuscript. Both authors designed the study, reviewed the findings, and approved the final manuscript. An AI assistant (Claude, Anthropic) drafted and ran the analysis scripts, screened candidate identity links, and drafted initial text under the authors' direction (Section 7). A graduate student in statistics independently re-ran the model code (Section 2.5).
 
 # 10 Acknowledgments
 
-We thank Dr. Jayasundara for mentorship and a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), NCBI, and the Comparative Toxicogenomics Database.
+We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), NCBI, and the Comparative Toxicogenomics Database.
 
 # 11 Research Interpretation Statement
 
