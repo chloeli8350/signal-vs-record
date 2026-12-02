@@ -7,8 +7,6 @@ Chloe Li (presenting author) and Vivek Mav
 
 Green Level High School, Cary, North Carolina, USA
 
-Mentor: Dr. Jayasundara
-
 Corresponding analysis repository: https://github.com/chloeli8350/signal-vs-record (release v1.0, archived at Zenodo, DOI 10.5281/zenodo.24667058)
 
 # Abstract
@@ -301,11 +299,11 @@ We used an AI assistant to help draft and run analysis scripts, figures, and tab
 
 # Author contributions
 
-The study was designed and executed by the two authors, with mentorship from Dr. Jayasundara and without laboratory or institutional data-science support beyond the independent statistical replication described in Section 2.8. [AUTHORS TO COMPLETE: individual contribution of each author, for example as CRediT roles.]
+The study was designed and executed by the two authors, without laboratory or institutional data-science support beyond the independent statistical replication described in Section 2.8. [AUTHORS TO COMPLETE: individual contribution of each author, for example as CRediT roles.]
 
 # Acknowledgments
 
-We thank Dr. Jayasundara for mentorship and a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), NCBI, and the Comparative Toxicogenomics Database.
+We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), NCBI, and the Comparative Toxicogenomics Database.
 
 # References
 

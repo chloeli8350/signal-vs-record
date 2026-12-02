@@ -414,7 +414,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 ## 2026-11-27 - Proofread pass, methods citations, acknowledgments, plan (no analysis changes)
 - Corrected `paper/manuscript.md`: (1) Methods section 2.3 conflated two AI-assisted identity reviews (128 CAS-matched, differing-name chemicals; 133 name-only rescue candidates); both are now described separately as in the decision log (Amendment E and the 2026-11-24 crosswalk entry). The count of student-verified rescue rows is not in the files; the paper states only the pre-set rule. Authors to confirm it was carried out. (2) The Methods AI paragraph still said an AI model was a first assay reviewer; corrected to "no AI model acted as a reviewer", matching the correction above. (3) Removed a stale paragraph saying Amendment L had not been run. (4) Past tense in 2.1; removed duplicated text in 2.2; "analysed" to "analyzed"; clarified identifier-only counts; fixed Table 2 kappa formatting.
 - Added methods citations (checked by web search at abstract level, not opened): Bates et al. 2015 (lme4), Grulke et al. 2019 (DSSTox), Richard et al. 2016 (ToxCast landscape; author list truncated to "others" in `references.bib`), R Core Team 2024. The clustered standard errors use the R packages sandwich and survival; they are not cited.
-- Added an Acknowledgments section naming the mentor, Dr. Jayasundara (first name and affiliation still needed). Added `docs/project_plan.md` (draft; bracketed items need the authors).
+- Added an Acknowledgments section naming the mentor (first name and affiliation still needed). Added `docs/project_plan.md` (draft; bracketed items need the authors).
 - A spell check found no misspellings beyond "analysed"; no full grammar edit was done.
 
 ## 2026-11-27 - Rubric fixes (no analysis changes)
@@ -751,7 +751,7 @@ step 13/14 results were known, with the amendment text and implementing code dra
 
 - With the reviewer's agreement (no name to be given), the paper now says in section 3.6 that an independent graduate student in statistics re-ran the mixed-model and cross-validation scripts on a different R installation and reproduced the reported estimates, and the Acknowledgments thank a graduate student in statistics at the University of North Carolina at Chapel Hill for re-running the code. Both sentences state that this confirms reproducibility, not the adequacy of the model choices. His name is deliberately not recorded in this repository.
 
-- Correction (same day): the commit that carried the entry above ("Independent reproduction acknowledged in the paper") did not yet contain the two sentences. An edit failed on a non-breaking space in "Dr. Jayasundara" and the files were rebuilt and logged without it. The sentences were added in the next commit and checked in the Word file, the markdown source and the PDF. Only the commit that follows this note has the text described above.
+- Correction (same day): the commit that carried the entry above ("Independent reproduction acknowledged in the paper") did not yet contain the two sentences. An edit failed on a non-breaking space in "the mentor" and the files were rebuilt and logged without it. The sentences were added in the next commit and checked in the Word file, the markdown source and the PDF. Only the commit that follows this note has the text described above.
 
 ## 2026-11-30 - Wording changes from the independent statistical comments (no analysis changes)
 
@@ -796,3 +796,10 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Author Contributions: not inserted verbatim. The repository (docs/AI_USAGE.md, decision log) says the AI drafted and ran the analysis scripts, so "coding" and "computational analysis" were reworded to "directed and ran the analysis pipeline"; the repository also shows both authors reviewed assay endpoints and classes and that V.M. adjudicated the disagreements, so that was added; "data collection" became data acquisition. Statements the repository cannot show (who wrote which script, each author's drafting role, approval of the final text) are the authors' own attestations.
 - Contributions and Introduction: the three contributions were added in Section 1.2 with the "exploratory/post hoc" labels kept; "framework" became "rerunnable gap list"; "benchmark" was removed from the Conclusion; pre-specification was dropped from the contributions list (it stays in Methods with the batched-tag disclosure). An innovation-and-independence paragraph was added to 1.2, where "independent" means independent of CTD.
 - AI involvement: the wording and checks above were done by an AI assistant; the authors have not yet reviewed them.
+
+## 2026-12-02 - Mentor's name removed from the paper and repository text files (no analysis changes)
+
+- At the authors' request the mentor's name was removed from the conference paper, the single-column paper, and the text files in the repository (paper drafts, review reports, project plan, this log). Where a record needed to say a mentor was involved, it now reads "the mentor". No numbers, results or rules changed.
+- Not done: git history (earlier commits still contain the name; history is not rewritten under the repository rules), and binary originals (older manuscript Word/PDF files, `paper/project_plan.pdf`, and the authors' original draft `paper/ncisc_revision/input/draft_original.docx`), which were left untouched as traceable originals.
+- Note for the authors: no published NCISC rules were found (`docs/competition_rules.md`), so no mentor-disclosure requirement is known; if the submission form asks about adult or mentor help, answer it accurately there.
+- AI involvement: this edit was made by an AI assistant at the authors' request.

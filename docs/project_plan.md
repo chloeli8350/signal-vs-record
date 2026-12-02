@@ -25,7 +25,7 @@ Question: to what extent is ToxCast bioactivity associated with the presence of 
 | Nov 25 | Identity audit, compatibility labels, observation table, steps 13 and 14 |
 | Nov 26-27 | Post hoc extensions (steps 17-26, including the independent PubMed attention analysis), validation, figures, manuscript, references |
 | Nov 28 | Rewrite Discussion; second PubMed query; Vivek checks prior-work abstracts; PDF review |
-| Nov 29 | Mentor review (Dr. Jayasundara) [confirm] |
+| Nov 29 | Mentor review [confirm] |
 | Nov 30 | Apply revisions; final read-through; format check; clean PDF |
 | Dec 1 | Submit paper and abstract (STEM Wizard) [confirm portal] |
 Future work after submission (not funded or scheduled): newer CTD release; more assays per gene; tiered Tier 2 sensitivity analysis; ER/AR reference-chemical case study.
@@ -45,4 +45,4 @@ Future work after submission (not funded or scheduled): newer CTD release; more 
 - **Pre-registration.** Rules were written and tagged before results were viewed; where that was not true, the decision log says so.
 - **Limitations** (small strict-level sample, CAS-only identity, exploratory models) are stated in the Discussion.
 - **Reproducibility.** Raw data are not committed (public sources, versions and hashes in `docs/data_versions.csv`); scripts, seeds and results are in the repository.
-- **Mentor:** Dr. Jayasundara [first name, affiliation and what guidance was given: authors to add].
+- **Mentor:** [first name, affiliation and what guidance was given: authors to add].

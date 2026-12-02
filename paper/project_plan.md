@@ -4,7 +4,7 @@ title: "Project Plan, Timeline and Budget"
 
 # Do High-Throughput Screening Hits Agree With Curated Literature?
 
-**Authors:** Chloe Li, Vivek Mav (Green Level High School) **Mentor:** Dr. Jayasundara
+**Authors:** Chloe Li, Vivek Mav (Green Level High School) **Mentor:** [name withheld]
 
 ## 1. Question and approach
 
@@ -58,4 +58,4 @@ We asked whether chemical-gene pairs for U.S. Food and Drug Administration (FDA)
 - **AI use:** An AI assistant assisted with code, analysis plans and drafting; both authors made the assay and compatibility reviews. The paper's section 5 states exactly what was AI-assisted.
 - **Reproducibility:** Data versions and file checksums were recorded, code uses fixed random seeds, and automated tests reproduce the frozen results.
 - **Main limitations:** Small strict-level sample (6 matching records), CAS-based identity checks only, noisy literature counts, and exploratory models. These are stated in the Discussion.
-- **Mentorship:** Dr. Jayasundara [AUTHORS: add first name, affiliation and the guidance provided].
+- **Mentorship:** the mentor [AUTHORS: add first name, affiliation and the guidance provided].

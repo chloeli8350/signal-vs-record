@@ -7,8 +7,6 @@ Chloe Li (presenting author) and Vivek Mav
 
 Green Level High School, Cary, North Carolina, USA
 
-Mentor: Dr. Jayasundara
-
 Corresponding analysis repository: https://github.com/chloeli8350/signal-vs-record (release v1.0, archived at Zenodo, DOI 10.5281/zenodo.24667058)
 
 # Abstract
@@ -309,11 +307,11 @@ Human verification comprised: dual independent reviews of all 65 sampled endpoin
 
 # Author contributions
 
-The two authors designed the study, set the research question and hypothesis, carried out the assay and compatibility reviews and adjudications, and decided which analyses to keep; an AI assistant drafted and ran analysis code and drafted text under their direction (see Use of AI assistance and human verification). The study had mentorship from Dr. Jayasundara and no laboratory or institutional data-science support beyond the independent statistical replication described in Section 2.8. [AUTHORS TO COMPLETE: individual contribution of each author, for example as CRediT roles.]
+The two authors designed the study, set the research question and hypothesis, carried out the assay and compatibility reviews and adjudications, and decided which analyses to keep; an AI assistant drafted and ran analysis code and drafted text under their direction (see Use of AI assistance and human verification). The study had no laboratory or institutional data-science support beyond the independent statistical replication described in Section 2.8. [AUTHORS TO COMPLETE: individual contribution of each author, for example as CRediT roles.]
 
 # Acknowledgments
 
-We thank Dr. Jayasundara for mentorship and a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), NCBI, and the Comparative Toxicogenomics Database.
+We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), NCBI, and the Comparative Toxicogenomics Database.
 
 # References
 
