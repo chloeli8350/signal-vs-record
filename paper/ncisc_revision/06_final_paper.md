@@ -303,7 +303,9 @@ Raw data are public (U.S. FDA; U.S. EPA ToxCast/DSSTox; CTD) and are not redistr
 
 # Use of AI assistance and human verification
 
-We used an AI assistant to help draft and run analysis scripts, figures, and tables; to screen identity-link candidates under human verification protocols; to run automated lookup scripts; and to draft initial text. The research question, hypothesis, reviews, adjudications, and final content decisions were ours. Every AI-assisted step is logged with dates in the repository decision log (docs/decision_log.md; summary in docs/AI_USAGE.md). An AI assistant was also used to restructure and copy-edit this version of the manuscript. [AUTHORS: confirm after your review.] Human verification comprised: dual independent reviews of all 65 sampled endpoints and all 19 assay-class labels (one blinded, with adjudication); an independent dual review of a 60-chemical identity audit; human verification of every AI-flagged identity row plus random samples of unflagged rows; and an independent re-run of model and cross-validation code by a graduate statistician.
+The authors designed the study, conducted all manual reviews and adjudications, and finalized the manuscript. An AI assistant (Claude, Anthropic) drafted and ran analysis scripts, screened candidate identity links, drafted initial text, and helped edit and format the manuscript. All AI-assisted steps are logged in the repository's decision log (summary in docs/AI_USAGE.md), and the authors take full responsibility for the final content.
+
+Human verification comprised: dual independent reviews of all 65 sampled endpoints and all 19 assay-class labels (one blinded, with adjudication); an independent dual review of a 60-chemical identity audit; human verification of every AI-flagged identity row plus random samples of unflagged rows; and an independent re-run of model and cross-validation code by a graduate statistician.
 
 # Author contributions
 
