@@ -15,7 +15,8 @@ from docx.oxml import OxmlElement
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else '11_conference_paper.md'
 OUT = (sys.argv[2] if len(sys.argv) > 2 else 'NCISC_conference_paper')
-WIDE_FIGS = {1, 3, 5, 6}          # figures that span both columns
+WIDE_FIGS = {1, 4, 5, 6}             # figures that span both columns
+WIDE_W = {1: 5.0, 4: 5.2, 5: 6.4, 6: 5.4}  # displayed width (in) of each wide figure
 WIDE_TABLES = {2, 5}              # tables that span both columns
 PAGE_W, MARGIN, GAP = 8.5, 0.75, 0.25
 FULL = PAGE_W - 2 * MARGIN                      # 7.0 in
@@ -140,12 +141,12 @@ while i < len(children):
         wide = n in WIDE_FIGS
         for ext in c.iter('{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}extent'):
             cx, cy = int(ext.get('cx')), int(ext.get('cy'))
-            target = int((FULL if wide else COL) * 914400)
+            target = int((WIDE_W.get(n, FULL) if wide else COL) * 914400)
             ext.set('cx', str(target)); ext.set('cy', str(int(cy * target / cx)))
         for ext in c.iter('{http://schemas.openxmlformats.org/drawingml/2006/main}ext'):
             if ext.get('cx'):
                 cx, cy = int(ext.get('cx')), int(ext.get('cy'))
-                target = int((FULL if wide else COL) * 914400)
+                target = int((WIDE_W.get(n, FULL) if wide else COL) * 914400)
                 ext.set('cx', str(target)); ext.set('cy', str(int(cy * target / cx)))
         if wide: blocks.append((c, cap))
         i += 2
@@ -156,6 +157,12 @@ while i < len(children):
         end = children[i + 1]
         if i + 2 < len(children) and children[i + 2].tag == qn('w:p') and not (children[i + 2].find(qn('w:pPr')) is not None and children[i + 2].find(qn('w:pPr')).find(qn('w:pStyle')) is not None and children[i + 2].find(qn('w:pPr')).find(qn('w:pStyle')).get(qn('w:val')).startswith('Heading')):
             end = children[i + 2]
+            for r in end.iter(qn('w:r')):
+                rp = r.find(qn('w:rPr'))
+                if rp is None:
+                    rp = OxmlElement('w:rPr'); r.insert(0, rp)
+                for t in ('w:sz','w:szCs'):
+                    e = OxmlElement(t); e.set(qn('w:val'), '16'); rp.append(e)
         if n in WIDE_TABLES: blocks.append((c, end))
         i += 1
         continue
