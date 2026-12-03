@@ -63,7 +63,7 @@ evidenced by the dated, "what had been viewed" language in
 `docs/decision_log.md`'s own amendment entries (F through K), which is
 actually the stronger record. **Decision (2026-11-26, Chloe):** leave these
 existing tags as they are; every freeze point from here forward is tagged
-individually, at the moment it's frozen. See `CLAUDE.md`.
+individually, at the moment it's frozen. 
 
 ## Superseded files, kept for provenance
 
@@ -79,9 +79,6 @@ individually, at the moment it's frozen. See `CLAUDE.md`.
 | `data/processed/dsstox_ctd_chem_crosswalk_draft.csv` | pre-review crosswalk | `dsstox_ctd_chem_crosswalk.csv` |
 | `data/processed/pair_table_v1.csv` (as an analytical unit, not as a file) | Amendment F's pooled chemical-gene-pair unit; Amendment H replaced it with the relationship-specific observation in `obs_table_v1.csv` | `data/processed/obs_table_v1.csv` |
 
-| `paper/superseded_manuscript_current_with_audit.md`, `paper/superseded_manuscript_current_editable.docx` | earlier copies of the paper (from branch `claude/wonderful-brown-alnhw6`) | `paper/manuscript.md`, `paper/manuscript_revised.docx`, and the final `paper/conference/signal_vs_record_conference.pdf` |
-| `paper/superseded_methods_results_draft.md` | early Methods/Results draft (2026-11-26) | `paper/manuscript.md` |
-| `docs/superseded_methodology_v2.md` | Word-export copy of the methodology (same design, unwrapped text) | `docs/methodology.md` |
 
 ## Assay review trail (Part 2.5)
 
@@ -128,7 +125,6 @@ step13/14 results, so a full merge would roll back newer committed work).
 
 ## Known open items
 
-- `docs/competition_rules.md` records that the competition publishes no rules
   beyond a research paper and an abstract.
 - `results/assay_review_agreement.csv` reports 45 endpoints moved out of
   Category A; `docs/decision_log.md` reports 44 of 65. One is wrong, not yet
@@ -182,13 +178,11 @@ step13/14 results, so a full merge would roll back newer committed work).
 - Steps 32-33: `scripts/32_audit_forms.py` -> `results/audit_forms/` (optional human review forms, unfilled); `scripts/33_audit_agreement.py` (needs the filled forms; not run).
 - Step 34: `scripts/34_pubchem_lookup_check.py` -> `results/step34_pubchem_lookup.csv` (automated PubChem identity lookup of 80 chemicals: 70 confirmed, all 15 analysed chemicals). `scripts/34_dashboard_lookup.py` needs a CTX API key and was never run. `results/dashboard_fields_from_local_dsstox.csv` is an export from the study's own DSSTox dump, not a Dashboard lookup.
 - Step 35 (post hoc): `scripts/35_auc_replication_check.py` independently re-implements the unadjusted cross-validated AUC comparison of step 26 and repeats it over 100 fold assignments and with a bootstrap that repeats the cross-validation (output printed; summarised in the decision log 2026-11-29 and manuscript section 4.3).
-- Manuscript: `paper/manuscript.md` and `paper/abstract.md` are the sources (built by `paper/build_pdf.py` into `paper/manuscript.pdf` and `paper/manuscript.docx`). `paper/manuscript_revised.docx` is the authors' editable Word version after the 2026-11-29 review revision; the markdown source was regenerated from it on 2026-11-29 so the two have the same text.
 
 - 2026-11-29: `results/tier1_dashboard_pull.csv` is the live Dashboard capture (name, CAS) for the 30 spot-check chemicals, made by `scripts/18_dashboard_pull.py`.
 
 - Merged 2026-11-29 from branch `claude/wonderful-brown-alnhw6`: `scripts/18_dashboard_pull.py` (shares the number 18 with `scripts/18_identity_sensitivity.py`; it is the live Dashboard pull), `results/tier1_dashboard_pull.csv` (30-chemical spot check, CAS matched 30 of 30), `results/tier1_audit_sample_50_dashboard_pull.csv` and `results/tier1_audit_50_final.csv` (50-chemical sample: live Dashboard pull with CAS matched 50 of 50, combined with reviewer 1's labels: 48 ok, 2 unsure), `results/tier1_audit_sample_50_reviewer1.xlsx` (the completed form). `paper/manuscript_current_with_audit.md` and `paper/manuscript_current_editable.docx` are earlier copies of the paper from that branch; `paper/manuscript.md` and `paper/manuscript_revised.docx` are current.
 
-- `docs/STATISTICAL_REVIEW_PACKET.md` (2026-11-30): one-page guide, questions and message for an independent statistical review. No review has been done.
 
 - Conference-format paper (2026-12-01): `paper/conference/build_conference_paper.py` builds `paper/conference/signal_vs_record_conference.docx` and `.pdf` (two-column, 9 pages) from the competition Word file's text, using figures in `paper/conference/figures/` (`fig0_workflow.png` is the workflow figure with 87% instead of 86%; the others are copies of `figures/fig1-fig4` and the evidence-gap figure from the Word file). It lays out existing results and changes no number. `paper/manuscript.*` remains the full-length source.
 - Conference paper additions (2026-12-01): `paper/conference/make_evidence_flow_figure.py` -> `paper/conference/figures/figure_evidence_flow.png` (Fig. 2 of the conference paper, built only from counts already in the manuscript: 236 / 17 / 14 / 205 and 154 / 33 / 18); `paper/conference/figures/fig_gap.png` is the earlier two-bar version and is no longer used in the paper (kept, not deleted). `CITATION.cff` at the repository root (authors, v1.0, Zenodo DOI; no license field).
@@ -217,3 +211,7 @@ step13/14 results, so a full merge would roll back newer committed work).
 **Other `results/` files, by producing script:** `assay_c6_malformed.csv`, `assay_category_rule_counts.csv`, `assay_excluded_nonhuman.csv`, `assay_family_counts.csv`, `assay_unmapped.csv` (`05_assay_eligibility.py`); `ctd_dropped.csv`, `ctd_unmatched_chemicals.csv` (`08_load_ctd.py`, `09_chemical_crosswalk.py`); `exclusion_log.csv`, `fda_dsstox_join.csv`, `toxcast_file_inventory.csv`, `toxcast_file_structure.csv`, `toxcast_version_check.csv` (`01_inspect_source_columns.R`, `03a_toxcast_inventory.R`); `pair_opportunity_distribution.csv` (`07a_assay_inventory.py`); `tier1_absent_from_toxcast.csv`, `tier1_material_flags_review.csv` (identity cleanup, `scripts/python/`); `compat_labels_reviewer1_filled.csv`, `compat_labels_reviewer2.csv` (the two compatibility reviewers' raw labels, merged into `compat_agreement.csv`). Producers were inferred from the code; check a script before relying on this.
 
 **Other `docs/` files:** `data_log_raw.txt` (hashes of the FDA and DSSTox files), `data_sources.csv`, `ctd_action_vocabulary.csv` (CTD action terms used for the compatibility review), `assay_families.md`, `portfolio_index.md`, `tasks.md`, `video_concept.md`, `discussion_model_example.md`, `literature_review.md`, `HANDOFF.md` (earlier session notes; partly out of date). `docs/methodology_v2.md` is now `superseded_methodology_v2.md`.
+
+## Cleanup 2026-12-03
+
+Removed from the working tree (all remain in git history): `CLAUDE.md` and `.claude/agents/`; the earlier manuscript versions and build files (`paper/manuscript*`, `paper/abstract.md`, `paper/build_pdf.py`, `paper/ncisc_revision/`, project plans, superseded drafts); the task lists and notes (`docs/tasks.md`, `HANDOFF.md`, `project_plan.md`, `portfolio_index.md`, `literature_review.md`, `discussion_model_example.md`, `competition_rules.md`, `STATISTICAL_REVIEW_PACKET.md`), the change log `docs/log.md` and the claims ledger `docs/agent_claims.md`; duplicate copies of figures, the final PDF, and one audit form. `docs/decision_log.md` is kept because the paper cites it. Entries above that name a removed file refer to it as it was at the time.

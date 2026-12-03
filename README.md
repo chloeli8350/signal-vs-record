@@ -74,9 +74,8 @@ data/processed/   derived tables built by the scripts
 docs/             rules, decision log, provenance, manifest, change log
 results/          funnels, counts, review sheets, audit samples, analysis tables
 figures/          paper figures (PDF and PNG)
-paper/            manuscript source, final conference PDF (conference_version.pdf), references
+paper/            final conference paper (paper/conference/) and references
 renv.lock         pinned R package versions
-.claude/agents/   agent definitions (tool configuration)
 ```
 
 ### Where to look first
@@ -92,7 +91,6 @@ renv.lock         pinned R package versions
 | how assay classes map to CTD interaction types | [docs/compatibility_rationale.md](docs/compatibility_rationale.md), `results/compat_agreement.csv` |
 | raw file versions and SHA-256 hashes | [docs/data_versions.csv](docs/data_versions.csv) |
 | ToxCast field definitions | [docs/toxcast_fields.md](docs/toxcast_fields.md) |
-| a plain-English log of every change | [docs/log.md](docs/log.md) |
 
 The rule files are authoritative. If a note or guide conflicts with them, the
 rule file wins and the conflict is reported, not silently resolved.
@@ -170,8 +168,7 @@ later scripts read, so re-running a script does not redo the review.
 
 Scripts with a `superseded_` prefix are kept for provenance and are not part of
 the pipeline. `11c_evidence_sheet_py311.py` is a Python 3.11-compatible copy of
-`11c_evidence_sheet.py` (not a separate step). `docs/methodology.md` is the
-current methodology; `docs/superseded_methodology_v2.md` is an older export.
+`11c_evidence_sheet.py` (not a separate step).
 
 ## Method notes
 
@@ -210,11 +207,10 @@ what the authors checked themselves.
 - The paper cites release `v1.0` (tag `v1.0`, archived on Zenodo, DOI
   10.5281/zenodo.24667058). The older tags `submission_v1` and `manuscript_v1`
   are not used by the paper.
-- The final paper is `paper/conference/signal_vs_record_conference.pdf`. `paper/manuscript.md` is
-  the longer working text and may differ in wording.
+- The final paper is `paper/conference/signal_vs_record_conference.pdf`.
 - The 30-chemical CompTox Dashboard spot check was a scripted CAS comparison
   (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; no human reviewer).
-  The final paper says this; check `paper/manuscript.md` for older wording.
+  The final paper says this.
 - The restricted-assay-universe sensitivity analysis was not performed.
 - The AUC intervals come from bootstrapping pooled out-of-fold predictions and
   do not include refitting variation (see the paper's limitations and
@@ -227,5 +223,4 @@ what the authors checked themselves.
 Work on a branch and commit with clear messages. Do not commit raw data. Do not
 run `git tag`, `git push`, or any force operation on behalf of someone else: the
 student tags and pushes. Install the shared pre-push hook from
-`scripts/git-hooks/` (instructions in its README). After any change, add three
-plain-English lines to `docs/log.md`: what changed, why, and what to check.
+`scripts/git-hooks/` (instructions in its README). After any analysis change, add a dated entry to `docs/decision_log.md`.

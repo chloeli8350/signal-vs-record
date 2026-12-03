@@ -2,7 +2,7 @@
 
 Usage (from the repository root):
     python3 paper/conference/build_conference_paper.py
-Needs python-docx and LibreOffice (soffice). Figures are read from paper/conference/figures/.
+Needs python-docx and LibreOffice (soffice). Figures are read from paper/conference/figures/ or, if absent there, figures/.
 Every number in the text comes from paper/manuscript.md / results/*.csv; this script only
 lays the text out. Output: paper/conference/signal_vs_record_conference.docx and .pdf
 """
@@ -217,7 +217,7 @@ def figure(label, cap, fname, width):
     p.paragraph_format.space_after = Pt(2)
     p.paragraph_format.space_before = Pt(4)
     p.paragraph_format.keep_with_next = True
-    p.add_run().add_picture(str(FIG / fname), width=Inches(width))
+    p.add_run().add_picture(str(FIG / fname if (FIG / fname).exists() else HERE.parent.parent / "figures" / fname), width=Inches(width))
     caption(label, cap)
 
 
