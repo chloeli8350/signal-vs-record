@@ -832,3 +832,9 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - Added the paper to `paper/`. Renamed with `superseded_` (nothing deleted): `paper/manuscript_current_with_audit.md`, `paper/manuscript_current_editable.docx`, `paper/methods_results_draft.md`, `docs/methodology_v2.md` (same design as `docs/methodology.md`). Updated README, CLAUDE.md (stale branch/open-item text), FILE_MANIFEST, portfolio index.
 - Left alone on purpose: `paper/manuscript.md` (longer working text, older title; not rewritten to match the PDF), stray remote branches (deleting needs everyone's agreement per CLAUDE.md), and the two `[CONFIRM]`/`[REASON]` log placeholders.
 - AI involvement: done by an AI assistant (cloud session).
+
+## 2026-12-03 - Paper branches merged into main; documentation gaps fixed (no analysis changes)
+
+- Merged into `main`: `claude/exciting-fermi-yy52gy`, `claude/happy-sagan-7dwalr`, `claude/kind-brahmagupta-a5k1cl`, `claude/brave-gates-sd15zz` and `claude/sharp-bardeen-8ti22r`. `claude/kind-brahmagupta-a5k1cl` holds the final conference paper (its PDF text is identical to the authors' final PDF), so its versions of `paper/conference/build_conference_paper.py`, `.docx` and `.pdf` replaced the two earlier ones that conflicted. The logs were merged by keeping both sides.
+- Documentation gaps found by an outside review (Cline) and confirmed here were fixed: duplicate script numbers (18, 22, 34), the unrun scripts, undocumented helpers, results and docs files, the `data_dictionary.csv` contradiction, and the README run-order table. One of its claims was wrong (the small `ctd_pubmed_counts_v1.parquet` is committed on purpose; only the large `ctd_human_ixns_v1.parquet` is ignored). Frozen files (`pair_table_v1.csv`, v1 crosswalk, `chemicals_tiered_all.csv`) were documented as superseded in place, not renamed, because tagged scripts read them.
+- AI involvement: done by an AI assistant (cloud session).

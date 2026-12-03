@@ -148,7 +148,20 @@ All scripts run from the project root and use relative paths.
 | 14 | `scripts/14_exploratory_model.R` | `results/step14_*.csv` |
 | 15 | `scripts/15_figures.py` | `figures/` |
 | 16 | `scripts/16_sensitivity_flagged.py` | `results/step16_flagged_sensitivity.csv` (post hoc) |
-| 17-35 | `scripts/17_*` .. `scripts/35_auc_replication_check.py` | post hoc and exploratory analyses; see the "Added" entries in `docs/FILE_MANIFEST.md` and the dated entries in `docs/decision_log.md` for each script's outputs |
+| 17 | `17_posthoc_extension.py`, `17_hurdle_models.R` | hurdle model, evidence-gap table (`results/step17_*`) |
+| 18 | `18_identity_sensitivity.py`, `18_dashboard_pull.py` | identity sensitivity; live Dashboard spot check |
+| 19-20 | `19_model_spec_sensitivity.R`, `20_validation.py` | model-specification sensitivity; computational checks |
+| 21 | `21a_*` .. `21d_*`, `21_agent_loop_check.py` | four exploratory checks and their checker |
+| 22 | `22_tier2_sensitivity.py`, `22_paper_tables.py` | Tier 2 sensitivity; manuscript tables |
+| 23-25 | `23_er_ar_reference_check.py`, `24_power_simulation.py`, `25_activity_variants.py` | ER/AR reference check, power, activity variants |
+| 26 | `26_pubmed_attention_fetch.py`, `26_attention_models.R`, `26_figure.py` | independent PubMed attention, models, figure 4 |
+| 27 | `27_use_class.py`, `27_class_adjusted.R` | use-class adjustment |
+| 28-30 | `28_text_comention_check.py`, `29_target_overlap.py`, `30_audit_sample_check.py` | text co-mention, target overlap, audit sample check |
+| 31-33 | `31_workflow_figure.py`, `32_audit_forms.py`, `33_audit_agreement.py` | workflow figure; audit forms; agreement (33 not run, needs filled forms) |
+| 34 | `34_pubchem_lookup_check.py` (`34_dashboard_lookup.py` was never run) | PubChem identity lookup |
+| 35 | `35_auc_replication_check.py` | AUC replication check |
+
+Script numbers 18, 22 and 34 are each used by two scripts; see `docs/FILE_MANIFEST.md` (housekeeping notes). Helper scripts: `scripts/log_ctd_data_versions.py`, and in `scripts/python/`: `clean.py`, `detect.py`, `find_flag_names.py`, `inspect_flags.py`, `merge_reviews.py`, `register_raw_files.py`.
 
 Some steps include human review. Their outputs are committed CSVs (for example
 `results/assay_review_final.csv`, `results/ctd_rescue_review.csv`,
@@ -157,7 +170,8 @@ later scripts read, so re-running a script does not redo the review.
 
 Scripts with a `superseded_` prefix are kept for provenance and are not part of
 the pipeline. `11c_evidence_sheet_py311.py` is a Python 3.11-compatible copy of
-`11c_evidence_sheet.py`.
+`11c_evidence_sheet.py` (not a separate step). `docs/methodology.md` is the
+current methodology; `docs/superseded_methodology_v2.md` is an older export.
 
 ## Method notes
 

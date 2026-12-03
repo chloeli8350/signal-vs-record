@@ -60,7 +60,7 @@ stop to wait for approval or sign-off.
   every number back through its history.
 - **Never run `git push --force` or rewrite published history.** Multiple
   people depend on this repo's commits staying put.
-- **Raw data is not committed** (`data/raw/`, the CTD interaction parquet
+- **Raw data is not committed** (`data/raw/`, the large CTD interaction parquet `ctd_human_ixns_v1.parquet`
   are gitignored). Every raw file's version and SHA-256 hash lives in
   `docs/data_versions.csv` — register any new raw file there before using
   it.
@@ -121,7 +121,7 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 - Python steps use a `.venv` with pandas; no `requirements.txt` is
   committed yet — check an active session's installed packages before
   assuming a clean environment has everything.
-- `scripts/11c_evidence_sheet_py311.py` alongside `11c_evidence_sheet.py`
+- `scripts/log_ctd_data_versions.py` registers the CTD files in `docs/data_versions.csv`. `scripts/11c_evidence_sheet_py311.py` alongside `11c_evidence_sheet.py`
   suggests a Python-version-specific variant exists; confirm which is
   current before running either.
 

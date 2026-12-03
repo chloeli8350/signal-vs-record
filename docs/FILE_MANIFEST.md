@@ -135,8 +135,8 @@ step13/14 results, so a full merge would roll back newer committed work).
   reconciled.
 - `docs/decision_log.md` has unfilled placeholders (`[REASON]`, `[DATE]`,
   `[HASH]`, `<hash>`, `[CONFIRM yes/no]`) and two corrupted sentences.
-- `docs/data_dictionary.csv`, written by `scripts/01_inspect_source_columns.R`,
-  has never been committed.
+- ~~`docs/data_dictionary.csv` has never been committed~~ - resolved 2026-11-27
+  (it is committed; it describes `obs_table_v1.csv`).
 - Two DRAFT amendments (Tier 2 definition, oil rule), dated 2026-11-23, are
   still awaiting the student's approval.
 - The `backup-untracked` branch disposition (see above).
@@ -197,3 +197,23 @@ step13/14 results, so a full merge would roll back newer committed work).
 
 - `paper/conference/signal_vs_record_conference.pdf`: the final conference version of the paper ("A Missing Record Is Not Evidence of Absence", Li and Mav), a condensed rewrite of `paper/manuscript.md`. It is the reference for what the paper says. Its headline numbers (6,115 observations; 17/222 and 205/222; 6/104 vs 0/350 strict; AUC 0.687 / 0.730, gain 0.043) were re-checked against `results/obs_table_counts.csv`, `step13_2x2.csv`, `step26_auc.csv` and all match. `paper/manuscript.md` is the longer working text with an older title; it was not rewritten.
 - Four older drafts were renamed with the `superseded_` prefix (see the superseded table above). Nothing was deleted.
+
+## Housekeeping notes added 2026-12-03
+
+**Script numbers used twice (both scripts are real; the number is just shared):**
+
+| No. | Scripts |
+|---|---|
+| 18 | `18_identity_sensitivity.py` (identity sensitivity, Amendment M); `18_dashboard_pull.py` (live CompTox Dashboard pull) |
+| 22 | `22_tier2_sensitivity.py` (Tier 2 sensitivity, step 22); `22_paper_tables.py` (builds manuscript tables, belongs with step 26) |
+| 34 | `34_pubchem_lookup_check.py` (the one used in the paper); `34_dashboard_lookup.py` (needs a CTX API key, never run, kept for provenance) |
+
+`33_audit_agreement.py` has not been run: it needs the filled audit forms (`results/audit_forms/`), which exist only for reviewer 1.
+
+**Superseded in place (not renamed, because frozen tags or scripts still read these names):** `data/processed/chemicals_tiered_all.csv` (use `chemicals_tiered_all_clean.csv`), `data/processed/dsstox_ctd_chem_crosswalk.csv` (use `..._v2.csv`), `data/processed/pair_table_v1.csv` (use `obs_table_v1.csv`).
+
+**Helper scripts not listed above:** `scripts/log_ctd_data_versions.py` (adds the three CTD files to `docs/data_versions.csv`); `scripts/python/find_flag_names.py` and `inspect_flags.py` (look up ToxCast QC flag meanings, used to write the endpoint-state rules); `scripts/python/merge_reviews.py` (merges two assay reviews into `results/assay_review_final.csv`); `scripts/python/register_raw_files.py` (adds raw files and SHA-256 hashes to `docs/data_versions.csv`).
+
+**Other `results/` files, by producing script:** `assay_c6_malformed.csv`, `assay_category_rule_counts.csv`, `assay_excluded_nonhuman.csv`, `assay_family_counts.csv`, `assay_unmapped.csv` (`05_assay_eligibility.py`); `ctd_dropped.csv`, `ctd_unmatched_chemicals.csv` (`08_load_ctd.py`, `09_chemical_crosswalk.py`); `exclusion_log.csv`, `fda_dsstox_join.csv`, `toxcast_file_inventory.csv`, `toxcast_file_structure.csv`, `toxcast_version_check.csv` (`01_inspect_source_columns.R`, `03a_toxcast_inventory.R`); `pair_opportunity_distribution.csv` (`07a_assay_inventory.py`); `tier1_absent_from_toxcast.csv`, `tier1_material_flags_review.csv` (identity cleanup, `scripts/python/`); `compat_labels_reviewer1_filled.csv`, `compat_labels_reviewer2.csv` (the two compatibility reviewers' raw labels, merged into `compat_agreement.csv`). Producers were inferred from the code; check a script before relying on this.
+
+**Other `docs/` files:** `data_log_raw.txt` (hashes of the FDA and DSSTox files), `data_sources.csv`, `ctd_action_vocabulary.csv` (CTD action terms used for the compatibility review), `assay_families.md`, `portfolio_index.md`, `tasks.md`, `video_concept.md`, `discussion_model_example.md`, `literature_review.md`, `HANDOFF.md` (earlier session notes; partly out of date). `docs/methodology_v2.md` is now `superseded_methodology_v2.md`.
