@@ -74,7 +74,7 @@ data/processed/   derived tables built by the scripts
 docs/             rules, decision log, provenance, manifest, change log
 results/          funnels, counts, review sheets, audit samples, analysis tables
 figures/          paper figures (PDF and PNG)
-paper/            manuscript draft and references
+paper/            manuscript source, final conference PDF (conference_version.pdf), references
 renv.lock         pinned R package versions
 .claude/agents/   agent definitions (tool configuration)
 ```
@@ -196,13 +196,14 @@ what the authors checked themselves.
 - The paper cites release `v1.0` (tag `v1.0`, archived on Zenodo, DOI
   10.5281/zenodo.24667058). The older tags `submission_v1` and `manuscript_v1`
   are not used by the paper.
-- The 30-chemical CompTox Dashboard spot check was run as a live page pull
-  (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; names not judged by a
-  human). The manuscript's limitations paragraph was reconciled with this on
-  2026-11-29 (see `docs/decision_log.md`).
+- The final paper is `paper/conference/signal_vs_record_conference.pdf`. `paper/manuscript.md` is
+  the longer working text and may differ in wording.
+- The 30-chemical CompTox Dashboard spot check was a scripted CAS comparison
+  (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; no human reviewer).
+  The final paper says this; check `paper/manuscript.md` for older wording.
 - The restricted-assay-universe sensitivity analysis was not performed.
 - The AUC intervals come from bootstrapping pooled out-of-fold predictions and
-  do not include refitting variation (see manuscript section 4.3 and
+  do not include refitting variation (see the paper's limitations and
   `scripts/35_auc_replication_check.py`).
 - Tags created after the work was committed are described in
   `docs/FILE_MANIFEST.md` and `docs/decision_log.md`.

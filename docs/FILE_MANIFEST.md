@@ -4,7 +4,7 @@ Which file is authoritative for each step, and which older files are kept only
 as a record. Nothing in this repository has been deleted: superseded files carry
 a `superseded_` prefix and stay in place so that earlier numbers can be traced.
 
-Last updated: 2026-11-24.
+Last updated: 2026-12-03.
 
 ## Live files, by analysis part
 
@@ -78,6 +78,10 @@ individually, at the moment it's frozen. See `CLAUDE.md`.
 | `data/processed/assay_eligibility_draft.csv` | rule-based draft; still read by `05b_finalize_eligibility.py` | `assay_eligibility_v1.csv` |
 | `data/processed/dsstox_ctd_chem_crosswalk_draft.csv` | pre-review crosswalk | `dsstox_ctd_chem_crosswalk.csv` |
 | `data/processed/pair_table_v1.csv` (as an analytical unit, not as a file) | Amendment F's pooled chemical-gene-pair unit; Amendment H replaced it with the relationship-specific observation in `obs_table_v1.csv` | `data/processed/obs_table_v1.csv` |
+
+| `paper/superseded_manuscript_current_with_audit.md`, `paper/superseded_manuscript_current_editable.docx` | earlier copies of the paper (from branch `claude/wonderful-brown-alnhw6`) | `paper/manuscript.md`, `paper/manuscript_revised.docx`, and the final `paper/conference/signal_vs_record_conference.pdf` |
+| `paper/superseded_methods_results_draft.md` | early Methods/Results draft (2026-11-26) | `paper/manuscript.md` |
+| `docs/superseded_methodology_v2.md` | Word-export copy of the methodology (same design, unwrapped text) | `docs/methodology.md` |
 
 ## Assay review trail (Part 2.5)
 
@@ -188,3 +192,8 @@ step13/14 results, so a full merge would roll back newer committed work).
 
 - Conference-format paper (2026-12-01): `paper/conference/build_conference_paper.py` builds `paper/conference/signal_vs_record_conference.docx` and `.pdf` (two-column, 9 pages) from the competition Word file's text, using figures in `paper/conference/figures/` (`fig0_workflow.png` is the workflow figure with 87% instead of 86%; the others are copies of `figures/fig1-fig4` and the evidence-gap figure from the Word file). It lays out existing results and changes no number. `paper/manuscript.*` remains the full-length source.
 - Conference paper additions (2026-12-01): `paper/conference/make_evidence_flow_figure.py` -> `paper/conference/figures/figure_evidence_flow.png` (Fig. 2 of the conference paper, built only from counts already in the manuscript: 236 / 17 / 14 / 205 and 154 / 33 / 18); `paper/conference/figures/fig_gap.png` is the earlier two-bar version and is no longer used in the paper (kept, not deleted). `CITATION.cff` at the repository root (authors, v1.0, Zenodo DOI; no license field).
+
+## Added 2026-12-03
+
+- `paper/conference/signal_vs_record_conference.pdf`: the final conference version of the paper ("A Missing Record Is Not Evidence of Absence", Li and Mav), a condensed rewrite of `paper/manuscript.md`. It is the reference for what the paper says. Its headline numbers (6,115 observations; 17/222 and 205/222; 6/104 vs 0/350 strict; AUC 0.687 / 0.730, gain 0.043) were re-checked against `results/obs_table_counts.csv`, `step13_2x2.csv`, `step26_auc.csv` and all match. `paper/manuscript.md` is the longer working text with an older title; it was not rewritten.
+- Four older drafts were renamed with the `superseded_` prefix (see the superseded table above). Nothing was deleted.
