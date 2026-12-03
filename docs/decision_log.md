@@ -765,3 +765,11 @@ step 13/14 results were known, with the amendment text and implementing code dra
 - All 13 pull requests were already merged; none was open. The only unmerged work was the NCISC demo-video branch `claude/relaxed-carson-m60zwb` (new `video/` folder, `docs/video_concept.md`, `docs/log.md` entry). It touches no analysis, results, paper or frozen rule, merged without conflicts, and is now on `main`.
 - `docs-refresh` (one commit from 2026-11-26) was deliberately not merged: its `CLAUDE.md` and `docs/FILE_MANIFEST.md` are older than the versions on `main` and would overwrite them. `backup-untracked` was not merged, as `CLAUDE.md` instructs. The other old branches contain no file that `main` lacks.
 - No tags were created: nothing was frozen. AI involvement: this consolidation was done by an AI assistant (cloud session).
+
+## 2026-12-03 - Repository cleanup against the final conference paper (no analysis changes)
+
+- **Viewed before this entry:** the final paper (`paper/conference_version.pdf`) and committed results. No number, tier, rule or result was changed; no tag created because nothing was frozen.
+- Headline numbers in the paper were compared with `results/obs_table_counts.csv`, `step13_2x2.csv`, `step26_auc.csv` and `step27_auc.csv`: all agree.
+- Added the paper to `paper/`. Renamed with `superseded_` (nothing deleted): `paper/manuscript_current_with_audit.md`, `paper/manuscript_current_editable.docx`, `paper/methods_results_draft.md`, `docs/methodology_v2.md` (same design as `docs/methodology.md`). Updated README, CLAUDE.md (stale branch/open-item text), FILE_MANIFEST, portfolio index.
+- Left alone on purpose: `paper/manuscript.md` (longer working text, older title; not rewritten to match the PDF), stray remote branches (deleting needs everyone's agreement per CLAUDE.md), and the two `[CONFIRM]`/`[REASON]` log placeholders.
+- AI involvement: done by an AI assistant (cloud session).

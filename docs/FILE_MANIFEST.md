@@ -4,7 +4,7 @@ Which file is authoritative for each step, and which older files are kept only
 as a record. Nothing in this repository has been deleted: superseded files carry
 a `superseded_` prefix and stay in place so that earlier numbers can be traced.
 
-Last updated: 2026-11-24.
+Last updated: 2026-12-03.
 
 ## Live files, by analysis part
 
@@ -78,6 +78,10 @@ individually, at the moment it's frozen. See `CLAUDE.md`.
 | `data/processed/assay_eligibility_draft.csv` | rule-based draft; still read by `05b_finalize_eligibility.py` | `assay_eligibility_v1.csv` |
 | `data/processed/dsstox_ctd_chem_crosswalk_draft.csv` | pre-review crosswalk | `dsstox_ctd_chem_crosswalk.csv` |
 | `data/processed/pair_table_v1.csv` (as an analytical unit, not as a file) | Amendment F's pooled chemical-gene-pair unit; Amendment H replaced it with the relationship-specific observation in `obs_table_v1.csv` | `data/processed/obs_table_v1.csv` |
+
+| `paper/superseded_manuscript_current_with_audit.md`, `paper/superseded_manuscript_current_editable.docx` | earlier copies of the paper (from branch `claude/wonderful-brown-alnhw6`) | `paper/manuscript.md`, `paper/manuscript_revised.docx`, and the final `paper/conference_version.pdf` |
+| `paper/superseded_methods_results_draft.md` | early Methods/Results draft (2026-11-26) | `paper/manuscript.md` |
+| `docs/superseded_methodology_v2.md` | Word-export copy of the methodology (same design, unwrapped text) | `docs/methodology.md` |
 
 ## Assay review trail (Part 2.5)
 
@@ -185,3 +189,8 @@ step13/14 results, so a full merge would roll back newer committed work).
 - Merged 2026-11-29 from branch `claude/wonderful-brown-alnhw6`: `scripts/18_dashboard_pull.py` (shares the number 18 with `scripts/18_identity_sensitivity.py`; it is the live Dashboard pull), `results/tier1_dashboard_pull.csv` (30-chemical spot check, CAS matched 30 of 30), `results/tier1_audit_sample_50_dashboard_pull.csv` and `results/tier1_audit_50_final.csv` (50-chemical sample: live Dashboard pull with CAS matched 50 of 50, combined with reviewer 1's labels: 48 ok, 2 unsure), `results/tier1_audit_sample_50_reviewer1.xlsx` (the completed form). `paper/manuscript_current_with_audit.md` and `paper/manuscript_current_editable.docx` are earlier copies of the paper from that branch; `paper/manuscript.md` and `paper/manuscript_revised.docx` are current.
 
 - `docs/STATISTICAL_REVIEW_PACKET.md` (2026-11-30): one-page guide, questions and message for an independent statistical review. No review has been done.
+
+## Added 2026-12-03
+
+- `paper/conference_version.pdf`: the final conference version of the paper ("A Missing Record Is Not Evidence of Absence", Li and Mav), a condensed rewrite of `paper/manuscript.md`. It is the reference for what the paper says. Its headline numbers (6,115 observations; 17/222 and 205/222; 6/104 vs 0/350 strict; AUC 0.687 / 0.730, gain 0.043) were re-checked against `results/obs_table_counts.csv`, `step13_2x2.csv`, `step26_auc.csv` and all match. `paper/manuscript.md` is the longer working text with an older title; it was not rewritten.
+- Four older drafts were renamed with the `superseded_` prefix (see the superseded table above). Nothing was deleted.

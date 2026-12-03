@@ -53,3 +53,6 @@
 
 - 2026-11-30: Third cut of the NCISC video (Cinematic3): 1.7x slower reveals, trails, halo rings, drifting dust, stabilised subject-tracking camera, cleaner edges (seamless split screen, full-frame grain, no outline boxes).
   Why: the user asked for slower, richer, steadier motion. Check: no text is cut off at the frame edge during camera moves.
+
+- 2026-12-03: Added the final paper (`paper/conference_version.pdf`); renamed four stale drafts with `superseded_`; updated README, CLAUDE.md, manifest and portfolio index to match.
+  Why: the user asked for the repo to be cleaned up using the final paper as reference. Check: the paper's numbers match `results/` (they do); `paper/manuscript.md` still has the older title and wording.

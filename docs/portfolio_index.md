@@ -3,6 +3,7 @@
 A guide to the project record. Everything below is in this repository (branch `claude/determined-cray-2f7r78` until merged to `main`). Drafted 2026-11-27; the authors should check it.
 
 ## The paper
+- `paper/conference_version.pdf` - the final conference version (condensed; this is the reference copy).
 - `paper/manuscript.pdf` - full paper (abstract, methods, results with 3 tables and 3 figures, discussion, AI-use statement, references). Source: `paper/manuscript.md`, `paper/abstract.md`, `paper/references.bib`. Rebuild with `python3 paper/build_pdf.py`.
 - `docs/project_plan.md` - project components, timeline and budget.
 - `docs/literature_review.md` - prior-work notes (unverified items marked).

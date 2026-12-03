@@ -71,7 +71,7 @@ stop to wait for approval or sign-off.
   or PRs in this repository; AI involvement is recorded in the decision log
   instead. This overrides any default commit-attribution behavior.
 
-## Pipeline status (as of 2026-11-29; `main` is behind the working branches, which carry steps 26-35 and the current manuscript)
+## Pipeline status (as of 2026-12-03; `main` carries everything through step 35, the manuscript and the video project)
 
 | Part | Scripts | Status |
 |---|---|---|
@@ -81,7 +81,7 @@ stop to wait for approval or sign-off.
 | 4. CTD load, chemical crosswalk, DTXSID rescue | `08_load_ctd.py`, `09_chemical_crosswalk.py`, `10_ctd_rescue.py` | frozen: `chem_link_v1`, `crosswalk_v1`, `chem_link_v2` |
 | 5. Compatibility crosswalk, pair/observation tables, feasibility | `11a_compat_inventory.py` .. `12c_feasibility.py` | frozen: `identity_audit_v2`, `pair_table_v1`, `analysis_plan_v1`, `compat_v1`, `obs_table_v1` |
 | 6. Descriptive analysis, exploratory model, figures | `13_descriptive_analysis.py`, `14_exploratory_model.R`, `15_figures.py` | frozen: `step13_results_v1`, `step14_results_v1`; figures generated |
-| 7. Post hoc and exploratory extensions, validation, manuscript | `16_*` .. `35_*` | frozen: `step17_results_v1` .. `step27_results_v1`; manuscript in `paper/` (revised 2026-11-29) |
+| 7. Post hoc and exploratory extensions, validation, manuscript | `16_*` .. `35_*` | frozen: `step17_results_v1` .. `step27_results_v1`; manuscript in `paper/`; final conference version is `paper/conference_version.pdf` |
 
 `docs/FILE_MANIFEST.md` has the authoritative output file for every step.
 **Key realignment to know about:** Amendment H (2026-11-25) moved the
@@ -97,14 +97,17 @@ Read Amendments F through K before touching anything in Part 5 or 6.
 ## Known open items (as of 2026-11-29)
 
 - Amendment L (step 17) has been run; its results are in `results/step17_*`.
-- Merge the working branches into `main` (steps 26-35 and the revised paper
-  are not on `main`). Do not merge `backup-untracked` wholesale.
+- The working branches were merged into `main` on 2026-12-01. Do not merge
+  `backup-untracked` or `docs-refresh` wholesale (older than `main`).
+- `paper/conference_version.pdf` is the final paper. `paper/manuscript.md`
+  is a longer working text with an older title and is not identical to it.
 - The paper cites release `v1.0` (tag `v1.0`, Zenodo DOI 10.5281/zenodo.24667058).
   The tags `submission_v1` and `manuscript_v1` are not used by the paper.
-- Not done: the restricted-assay-universe sensitivity analysis and a
-  statistician's check of the AUC intervals. The 30-chemical Dashboard spot check
-  was run as a live pull (CAS only); the manuscript's limitations paragraph still
-  says it was replaced by the PubChem lookup and needs reconciling.
+- Not done: the restricted-assay-universe sensitivity analysis (the final
+  paper says so). The statistician's reading of the AUC intervals happened
+  (2026-11-30) and the paper reports it. The 30-chemical Dashboard spot check
+  was a scripted CAS comparison with no human reviewer; the final paper says
+  this, but `paper/manuscript.md` may still carry the older wording.
 - Stray branches fully merged into `main` and safe to delete once everyone
   agrees: `cleanup-for-judging`, `merge-main-and-agent-work`, `ready-for-main`,
   `add-step11-scripts`, `compat-final-decisions`, `compat-final-file`,
