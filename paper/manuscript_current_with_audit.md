@@ -409,7 +409,7 @@ Raw data are from public sources (U.S. FDA, U.S. EPA ToxCast and DSSTox, and the
 
 # Acknowledgments
 
-We thank our mentor, Dr. Jayasundara, for guidance on this project. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox) and the Comparative Toxicogenomics Database.
+We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox) and the Comparative Toxicogenomics Database.
 
 ---
 

@@ -461,7 +461,7 @@ C.L. and V.M. set the research question and hypothesis. Both authors independent
 
 # Acknowledgments
 
-We thank our mentor, Dr. Jayasundara, for guidance on this project, and a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running our model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox) and the Comparative Toxicogenomics Database.
+We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running our model and cross-validation code. We used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox) and the Comparative Toxicogenomics Database.
 
 ---
 
