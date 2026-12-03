@@ -291,7 +291,7 @@ body("Earlier work has combined the two resources for other purposes. Hu et al. 
      "chemicals and 285 genes; Kosnik and Reif (2019) and Doktorova et al. (2020) built risk-ranking and pathway-hypothesis applications on such integrations; and Karmaus et al. "
      "(2016, 2017) identified and curated food-relevant chemicals in ToxCast. None of these asked, relationship by relationship, whether a ToxCast-active chemical–gene pair "
      "is more likely to carry a compatible curated CTD record (one describing the same kind of relationship, binding or activity), or how much of any agreement is explained by how "
-     "much has been published about each chemical. To our knowledge this is the first such comparison for FDA-listed food-use chemicals (PubMed and web searches, 27 November 2026).")
+     "much has been published about each chemical. We found no earlier comparison of this kind for FDA-listed food-use chemicals in a limited PubMed search (27 November 2026), but we cannot exclude that one exists.")
 h2("1.1 Concept, research questions and hypothesis")
 body0("The concept is concordance with attention adjustment. If a chemical genuinely acts on a gene, two independent processes should register it: an assay for that gene should "
       "detect activity, and researchers studying the chemical should report the interaction, which CTD curators then record. Curation cannot record what was never published, so "
@@ -300,7 +300,7 @@ body0("The concept is concordance with attention adjustment. If a chemical genui
 body("*Research questions.* (1) Among ToxCast-active chemical–gene pairs for FDA-listed food-use chemicals, what share lacks a compatible curated CTD record, and how much of that gap "
      "is attributable to identifiable missing literature? (2) Where screening and curation do agree, is the agreement gene-specific (within chemicals) or chemical-level (between "
      "chemicals), after accounting for research attention?")
-body("*Hypothesis.* The pre-specified hypothesis was that chemical–gene pairs with stronger ToxCast bioactivity have a higher probability of a compatible curated CTD record, after "
+body("*Hypothesis.* The hypothesis, set out before the analyses, was that chemical–gene pairs with stronger ToxCast bioactivity have a higher probability of a compatible curated CTD record, after "
      "accounting for chemical and gene coverage. It could be evaluated only descriptively at the strictest level (Section 3.3), so the descriptive gap analysis and the exploratory "
      "attention-adjusted models carry most of what the study can say. The study is hypothesis-generating: ToxCast activity is not proof of human toxicity, and the absence of a CTD "
      "record is never evidence of safety.")
@@ -318,7 +318,7 @@ bullets([
 h1("2. Methods")
 h2("2.1 Design and data sources")
 body0("The study is a computational observational analysis of four public resources: three U.S. FDA inventories (Substances Added to Food, formerly EAFUS; SCOGS; Color Additives; "
-      "downloaded 5 November 2026); EPA DSSTox identifiers via the FDAFOODSUBS list export (21 November 2026; Grulke et al., 2019); ToxCast invitroDB v4.3 multiple-concentration "
+      "U.S. FDA, 2026; downloaded November 2026); EPA DSSTox identifiers via the FDAFOODSUBS list export (21 November 2026; Grulke et al., 2019); ToxCast invitroDB v4.3 multiple-concentration "
       "activity calls (MC5–6; U.S. EPA, 2025); and curated human chemical–gene interactions from one dated CTD release (generated 29 October 2026; Davis et al., 2025, 2026). "
       "The name, date and SHA-256 checksum of each raw file were logged (docs/data_versions.csv for the ToxCast, CTD and PubMed files; docs/data_log_raw.txt for the FDA and DSSTox files), and the 1,583 assay identifiers were verified consistent across the "
       "activity file and the annotation and target-mapping workbooks. Figure 1 summarizes the workflow.")
@@ -333,7 +333,7 @@ body0("FDA records were linked to DSSTox by exact CAS Registry Number; only uniq
       "(MeSH) identifiers by exact CAS match; unmatched chemicals were rescued by exact, case-normalized name or synonym match under rules fixed in advance (97 accepted of 133 "
       "candidates, 95 by name only and 2 confirmed by identifier; no fuzzy matching). Identity was checked in three ways: a dual-reviewer audit of 60 linked chemicals (0 errors; exact 95% CI 0–6.0%); a single-reviewer check "
       "of 50 chemicals, drawn before an identity clean-up and so not an accuracy estimate, against the live EPA CompTox Chemicals Dashboard (CAS matched for 50 of 50); and automated PubChem and Dashboard lookups for 80 chemicals (70 confirmed in "
-      "PubChem; all unmatched cases were polymers, resins, oils or mixtures; all 15 in the analysis population confirmed; Dashboard CAS matched for 80 of 80). "
+      "PubChem; all unmatched cases were polymers, resins, oils or mixtures; all 15 in the analysis population confirmed; Dashboard CAS matched for 80 of 80 by scripted comparison; only the 50-chemical check was reviewed by a person). "
       "An AI assistant screened candidate name links, with human verification of all flagged rows and random samples of unflagged rows (Section 7). The analysis population, 523 chemicals "
       "with an accepted CTD link, at least one eligible ToxCast result and no identity exclusion, was fixed before any activity–CTD comparison.")
 h2("2.3 Measuring ToxCast activity")
@@ -356,7 +356,7 @@ bullets([
     "• *Comparison and permutation null:* not-active observations form the comparison group. A restricted permutation null shuffled CTD labels across observations within each chemical (10,000 permutations; a companion test also stratified by relationship type), removing gene-level agreement while preserving chemical-level structure.",
     "• *Resampling:* a chemical-clustered bootstrap (2,000 resamples, fixed seed) gave the risk-difference and kappa intervals; the AUC intervals used 1,000 chemical-clustered resamples (Section 2.8). Grouped 10-fold cross-validation with folds assigned by chemical gave out-of-sample estimates for the predictive analyses.",
     "• *Sensitivity and family-level analyses:* pre-specified: three activity definitions; chemicals with any curated record (S1); identifier-confirmed links only (S2); ≥2 evaluable endpoints; exclusion of compound CTD interactions. Added post hoc: exclusion of FDA-regulatory-flagged chemicals and inclusion of Tier 2. Agreement was also compared within each assay family (Fisher exact tests with Benjamini–Hochberg adjustment).",
-    "• *Validation:* 11 internal computational checks, plus a full rebuild of all endpoint states and observations from the raw files with zero mismatches (133,662 Tier 1 endpoint states; 12,151 observations), and an independent re-run of the mixed-model and cross-validation code by a graduate statistician on a different R installation, which reproduced the reported estimates including both AUC gains.",
+    "• *Validation:* 11 internal computational checks, plus a full rebuild of all endpoint states and observations from the raw files with zero mismatches (133,662 Tier 1 endpoint states; 12,151 observations), and a re-run of the mixed-model and cross-validation code by a graduate student in statistics outside the project, on a different R installation, which reproduced the reported estimates including both AUC gains.",
     "• *Blinding:* one reviewer’s assay-class labels were made blind to the other’s; endpoint reviews were independent; CTD data were not examined until endpoint classification and identity tiering were frozen.",
 ])
 h2("2.7 Planned analysis")
@@ -366,7 +366,7 @@ body0("The plan and every later change were recorded with dates in a public deci
       "CTD-positive observations; 3 chemicals with both outcomes at the strict level), so no strict-level mixed model was fitted.")
 body("Descriptive analysis reported 2×2 tables of activity (A > 0) against curation, risk differences with chemical-clustered bootstrap 95% confidence intervals (CI), Cohen’s "
      "κ, and restricted permutation tests (Fisher exact tests were not used for the main comparison because observations within a chemical are not independent; they appear only in the family-level tests). At the Primary + Related level we fitted "
-     "logistic models with chemical and gene random intercepts (lme4; Bates et al., 2015), each also as logistic regression with chemical-clustered standard errors. Activity was "
+     "logistic models with chemical and gene random intercepts (lme4; Bates et al., 2015; R Core Team, 2024), each also as logistic regression with chemical-clustered standard errors. Activity was "
      "decomposed into a within-chemical component (observation *A* minus chemical mean *A*) and a between-chemical component (chemical mean *A*), with log endpoint count and relationship "
      "type; extended models added CTD-derived literature volume and curated-gene counts. Odds ratios (OR) are per 0.10 increase in *A*. Further exploratory analyses (29 tests in four analyses, none significant; a hurdle model of whether a chemical has any CTD record; a power simulation) are in the repository and are not reported here.")
 h2("2.8 Independent attention and prediction (time-stamped post hoc analysis)")
@@ -376,7 +376,7 @@ body0("CTD-derived literature volume is partly circular (a chemical with no reco
       "cross-validation with folds assigned by chemical (one fold assignment, fixed seed; generalization to new chemicals within the 183-gene panel, not to unseen genes). The key quantity "
       "was the AUC gain from adding activity to attention. *Main interval:* each AUC and the AUC gain carry a chemical-cluster bootstrap interval (1,000 resamples) of the pooled out-of-fold "
       "predictions. It captures which chemicals were sampled, but not variation from refitting the models or from the fold assignment. *Post hoc checks:* because of that omission, an "
-      "independent Python re-implementation of the unadjusted comparison recomputed the gain over 100 random fold assignments and repeated the bootstrap with the model fitting and "
+      "Python re-implementation of the unadjusted comparison (written with the same AI assistant, so independent in code only) recomputed the gain over 100 random fold assignments and repeated the bootstrap with the model fitting and "
       "cross-validation redone inside each of 300 resamples (the *refitting-aware interval*). Neither check was repeated for the use-class-adjusted comparison. A further time-stamped post hoc analysis added a three-level use class from FDA technical-effect text, with a "
       "rule written in advance that robustness required the mixed-model between-chemical OR to exclude 1 and the AUC-gain interval to exclude 0. Finally, we searched PubMed titles "
       "and abstracts directly for each active-but-uncurated pair, to split the gap into “no identifiable co-mention” and “co-mentioned but not curated as this relationship.”")
@@ -387,8 +387,8 @@ body0("CTD-derived literature volume is partly circular (a chemical with no reco
 h1("3. Results")
 body0("*Overview.* Three results organize this section. First, an evidence-coverage gap: most ToxCast-active observations have no compatible CTD record, and for most of those no PubMed "
       "co-mention could be identified (3.2). Second, agreement between activity and curation is weak, and what exists is chemical-level rather than gene-specific (3.3–3.4). Third, independent "
-      "literature attention explains much of which pairs are curated but not all of the chemical-level association (3.5). Each analysis has the status fixed in advance (Section 2.7): the "
-      "strict-level comparison is the pre-specified primary analysis and is descriptive; the Primary + Related comparison is secondary; the models are exploratory; and the attention, "
+      "literature attention explains much of which pairs are curated but not all of the chemical-level association (3.5). Each analysis has the status set out in the dated amendments (Section 2.7): the "
+      "strict-level comparison is the primary analysis, descriptive under the feasibility rule; the Primary + Related comparison is secondary; the models are exploratory; and the attention, "
       "use-class and co-mention analyses are time-stamped post hoc. We state this once here and flag only departures from it below.")
 h2("3.1 Study population")
 body0("Of 3,885 CAS-bearing records across the three FDA inventories (3,495 unique CAS numbers), 2,720 chemicals formed Tier 1; 786 had at least one eligible Category A ToxCast "
@@ -564,9 +564,9 @@ bullets([
     "• *Attention measurement:* PubMed name queries miss synonyms and match generic terms, so attention is measured with error, and residual confounding could make activity look more informative than it is. CTD curates from the same literature, so only the activity increment is informative.",
     "• *AUC uncertainty:* the main intervals (1,000 chemical-cluster bootstrap resamples of pooled out-of-fold predictions from one fold assignment) omit refitting and fold-assignment variation and may be too narrow; an outside statistical reading judged them somewhat too narrow and noted that whether the gain excludes zero depends on the split. Post hoc checks (Section 3.5) gave a wider refitting-aware interval (0.007–0.135) and gains of 0.024–0.061 across fold assignments, but were not repeated for the use-class-adjusted comparison.",
     "• *Population selection:* the 523 chemicals (13.5% of CAS-bearing FDA records) are the better-characterized subset present in both datasets.",
-    "• *Confounding:* the chemical-level association may reflect unmeasured properties (promiscuity, chemical class, exposure, toxicity that attracts both screening and research); a crude use-class adjustment left it essentially unchanged but is not a strong test.",
+    "• *Confounding:* the chemical-level association may reflect unmeasured properties (promiscuity, chemical class, exposure, toxicity that attracts both screening and research); a crude use-class adjustment left the between-chemical odds ratio essentially unchanged (1.87 to 1.82) but reduced the AUC gain to 0.037, with an interval that includes zero, so it did not meet our robustness criterion.",
     "• *Scope:* ToxCast measures in vitro bioactivity, not human toxicity or exposure, and the co-mention search covers titles, abstracts, chemical names and gene symbols only.",
-    "• *Multiplicity and incomplete checks:* many analyses were run and no correction for multiple testing was applied. A restricted-assay-universe sensitivity analysis was not performed, and the 50-chemical Dashboard review had a single reviewer.",
+    "• *Multiplicity and incomplete checks:* many analyses were run and no correction for multiple testing was applied. A restricted-assay-universe sensitivity analysis was not performed, the 50-chemical Dashboard review had a single reviewer, and the 30-chemical Dashboard spot check was a scripted CAS comparison with no human reviewer.",
 ])
 h2("4.6 Future directions")
 body0("The comparison can be rerun as new ToxCast and CTD releases appear; more assays per gene would strengthen the gene-level test; and the co-mentioned-but-uncurated quarter of "
@@ -586,12 +586,11 @@ body0("Raw data are public (U.S. FDA; U.S. EPA ToxCast and DSSTox; CTD) and are 
       "are recorded in the decision log (renv.lock does not pin them). Every estimate traces to saved results in the repository, except the fold-assignment and refit-bootstrap AUC checks, which scripts/35_auc_replication_check.py prints and the decision log records.")
 h1("7. Use of AI assistance and human verification")
 body0("The research question, hypothesis and study design, the decisions about which analyses to run and keep, the expert reviews and adjudications, and all final decisions about "
-      "content and claims were made by the authors. The authors independently reviewed all 65 sampled endpoints and all 19 assay-class labels (one set labeled blind, with adjudication), "
-      "audited 60 linked chemicals for identity, and verified every AI-flagged identity row plus random samples of the unflagged rows. A graduate statistician independently re-ran the "
+      "content and claims were made by the authors. Two reviewers labeled the 65 sampled endpoints and the 19 assay-class labels, with adjudication; the authors state that the reviewers were the two authors, that one class-label set was made blind, and that no AI model acted as a reviewer. The repository's early review files, however, named an AI model as one endpoint reviewer, and the decision log records the reviewer order as unreconciled (docs/decision_log.md; docs/AI_USAGE.md). The authors "
+      "audited 60 linked chemicals for identity; one author reviewed the 50-chemical Dashboard sample, and the authors state they verified every AI-flagged identity row (109 of 128 CAS-differing rows were screened only by the AI beforehand). A graduate student in statistics outside the project re-ran the "
       "model and cross-validation code. An AI assistant served as a supporting tool: it drafted and ran the analysis scripts, built figures and tables, ran an initial screen on candidate "
-      "identity links, ran automated lookups, drafted initial text, and helped condense and reformat the text for conference layout without altering any analytical value. Each AI-assisted "
-      "step is logged with dates in the repository decision log, and docs/AI_USAGE.md gives the full account, including the tool. The authors reviewed and verified the manuscript, "
-      "rewrote the Discussion in their own words, checked all references against PubMed, and take full responsibility for the content.")
+      "identity links, ran the PubChem and Dashboard lookups, searched the web for references, drafted initial text and figure captions, and helped condense and reformat the text for conference layout without altering any analytical value. Each AI-assisted "
+      "step is logged with dates in the repository decision log, and docs/AI_USAGE.md gives the full account, including the tool. The authors reviewed the manuscript and state that they rewrote the Discussion in their own words and verified the references from PubMed; the AI drafted the first versions of the abstract and Discussion and checked references by web search. The authors take full responsibility for the content.")
 h1("8. Acknowledgments")
 body0("We thank a graduate student in statistics at the University of North Carolina at Chapel Hill for independently re-running the model and "
       "cross-validation code. The study used only publicly available data from the U.S. FDA, U.S. EPA (ToxCast and DSSTox), "
