@@ -198,8 +198,8 @@ what the authors checked themselves.
   are not used by the paper.
 - The 30-chemical CompTox Dashboard spot check was run as a live page pull
   (`scripts/18_dashboard_pull.py`, CAS matched 30 of 30; names not judged by a
-  human). The manuscript's limitations paragraph still says it was replaced by
-  the PubChem lookup; the authors should reconcile that wording.
+  human). The manuscript's limitations paragraph was reconciled with this on
+  2026-11-29 (see `docs/decision_log.md`).
 - The restricted-assay-universe sensitivity analysis was not performed.
 - The AUC intervals come from bootstrapping pooled out-of-fold predictions and
   do not include refitting variation (see manuscript section 4.3 and

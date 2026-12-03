@@ -103,8 +103,10 @@ Read Amendments F through K before touching anything in Part 5 or 6.
   The tags `submission_v1` and `manuscript_v1` are not used by the paper.
 - Not done: the restricted-assay-universe sensitivity analysis and a
   statistician's check of the AUC intervals. The 30-chemical Dashboard spot check
-  was run as a live pull (CAS only); the manuscript's limitations paragraph still
-  says it was replaced by the PubChem lookup and needs reconciling.
+  was run as a live pull (CAS only); the manuscript's limitations paragraph was
+  reconciled with this on 2026-11-29 (see `docs/decision_log.md`).
+- No `LICENSE` file at the top level yet: the authors have not chosen a license.
+  `CITATION.cff` was added 2026-12-01 (no license field, no release date).
 - Stray branches fully merged into `main` and safe to delete once everyone
   agrees: `cleanup-for-judging`, `merge-main-and-agent-work`, `ready-for-main`,
   `add-step11-scripts`, `compat-final-decisions`, `compat-final-file`,
