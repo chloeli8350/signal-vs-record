@@ -39,8 +39,7 @@ examined, so that the rules could not be tuned toward a result.
 | 7 | Post hoc and exploratory extensions: hurdle model, identity and model sensitivity, validation, Tier 2, power simulation, independent PubMed attention (Amendment P), use-class adjustment (Amendment Q), text co-mention check, audit checks, AUC replication check (steps 17-35) | complete; each is labelled post hoc or exploratory in the manuscript | `step17_results_v1` .. `step27_results_v1`, `amendmentP_prereg_v1`, `amendmentQ_prereg_v1` |
 
 The order of decisions and what had been seen when each was made is recorded
-in dated entries in [docs/decision_log.md](docs/decision_log.md) (Amendments
-A–Q). Some tags were created together on one commit rather than at the moment
+in a dated decision log (Amendments A–Q) that was removed from the working tree on 2026-12-03; it is still in git history (`git show 4a0acb8:docs/decision_log.md`). Some tags were created together on one commit rather than at the moment
 each stage was frozen; see the tagging integrity note in
 [docs/FILE_MANIFEST.md](docs/FILE_MANIFEST.md).
 
@@ -84,7 +83,6 @@ renv.lock         pinned R package versions
 |---|---|
 | which file is authoritative for each step | [docs/FILE_MANIFEST.md](docs/FILE_MANIFEST.md) |
 | the overall analysis plan | [docs/methodology.md](docs/methodology.md) |
-| every dated decision and amendment | [docs/decision_log.md](docs/decision_log.md) |
 | how chemicals are assigned Tier 1/2/3 | [docs/identity_rules.md](docs/identity_rules.md) |
 | how assays are assigned Category A/B/C | [docs/assay_rules.md](docs/assay_rules.md), [docs/assay_eligibility_rules.md](docs/assay_eligibility_rules.md) |
 | how endpoint states and cytotoxicity are handled | [docs/endpoint_state_rules.md](docs/endpoint_state_rules.md), [docs/cytotox_crosswalk.md](docs/cytotox_crosswalk.md) |
@@ -216,11 +214,13 @@ what the authors checked themselves.
   do not include refitting variation (see the paper's limitations and
   `scripts/35_auc_replication_check.py`).
 - Tags created after the work was committed are described in
-  `docs/FILE_MANIFEST.md` and `docs/decision_log.md`.
+  `docs/FILE_MANIFEST.md`.
 
 ## Contributing
 
 Work on a branch and commit with clear messages. Do not commit raw data. Do not
 run `git tag`, `git push`, or any force operation on behalf of someone else: the
 student tags and pushes. Install the shared pre-push hook from
-`scripts/git-hooks/` (instructions in its README). After any analysis change, add a dated entry to `docs/decision_log.md`.
+`scripts/git-hooks/` (instructions in its README).
+
+References in the rule documents, scripts and manifest to `docs/decision_log.md` point to the removed log, available at commit `4a0acb8`.
