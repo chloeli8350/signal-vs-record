@@ -1,0 +1,32 @@
+# AIMedHealth submission plan (AAAI 2027 Bridge)
+
+Hard deadline: 2026-12-09 08:00 UTC (OpenReview shows 9 Dec 03:00 EST; call page says 8 Dec AOE). Target: submit-ready by 2026-12-08 18:00 UTC.
+Format: full paper, 6-8 pages excluding references, AAAI style, double-blind (no names, no school, no repo URL that names the authors).
+
+## Problem
+Clinicians, poison-control staff, occupational-health teams and AI assistants that draw on curated toxicology databases read a missing record as "no known effect". For food chemicals the lab data (ToxCast) show activity for most pairs that the curated record (CTD) lacks (92% of active pairs have no compatible record; about 75% of those have no PubMed co-mention). Real exposure is to mixtures, so the question that matters is which biological pathways several chemicals hit together, and how far the evidence can be trusted.
+
+## Contribution (what the paper claims)
+1. Explainable model that predicts gene-level activity for chemicals it has not seen (step 36), beating a gene-prior baseline.
+2. Pathway roll-up (Reactome) and mixture convergence: which pathways are hit by two or more chemicals in a use-class mixture, observed vs predicted.
+3. Evidence-aware human-in-the-loop triage: each prediction carries literature-attention and CTD-record flags; the system abstains and hands uncertain or unsupported cases to a person. Report coverage vs accuracy.
+4. Clinician-facing explanation view (design + worked example), clearly marked as not clinically evaluated.
+Limits stated up front: in vitro activity is not harm; mixtures defined by FDA use class, not real products; no clinician evaluation; small positive counts.
+
+## Fit to the call
+Human-in-the-loop systems (abstention/triage), explainability (logistic, pathway provenance), user-friendly interface (explanation view), data quality and trust (evidence gap), aligning AI with clinical needs (exposure and mixtures).
+
+## Milestones and gates (do in order, commit and push after each)
+- M1 Ablations for step 36 (script 37): B-profile-only cold start; no-pathway-feature; strict-activity labels; per-gene-family results. GATE: if cold-start AUC is not above the gene-prior baseline with CI excluding it, reframe the claim honestly as "within-chemical completion" and say so.
+- M2 Pathway roll-up and mixtures (script 38): chem x pathway scores (observed and predicted), mixtures by FDA technical-effect use class, convergence counts vs random-mixture null. GATE: convergence must exceed the null; if not, report as a null result.
+- M3 Evidence-aware triage (script 39): attention + CTD flags, abstention curves, human-review load at fixed precision, link to the 191 gap candidates. GATE: report honestly whatever the curve shows.
+- M4 Figures and tables (script 40): workflow, performance, pathway convergence, coverage-vs-accuracy, explanation example.
+- M5 Paper draft in AAAI style (paper/aimedhealth/), anonymised, 6-8 pages + references, AI-use statement, limitations. Reuse verified numbers from results/*.csv only.
+- M6 Review pass: numbers match CSVs, no identifying text, no safety claims, references verified via PubMed/Europe PMC, page count checked.
+- M7 FALLBACK (decide by 2026-12-07 12:00 UTC): if M1-M3 are not solid, write the 4-page extended abstract instead.
+
+## Rules for automated runs
+- Never state a number that is not in a results CSV. Label every post hoc step. Report failed gates plainly.
+- Commit and push to `claude/eloquent-einstein-3kd12p` after each milestone. Do not open a PR. Do not submit to OpenReview: the user does that.
+- Do not change permission settings or network allowlists without asking the user. If blocked, stop and write the blocker to docs/AIMEDHEALTH_STATUS.md.
+- Keep docs/AIMEDHEALTH_STATUS.md updated each run: done, in progress, next, blockers.
