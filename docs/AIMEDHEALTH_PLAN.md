@@ -43,3 +43,5 @@ Primary metric: false-reassurance rate = share of ToxCast-active pairs declared 
 Paper structure: problem and false reassurance; data and evidence gap (existing numbers); model (step 36/37, within-gene check with relaxed cutoff 5/5 added as robustness); three-assistant comparison (central); mixtures and pathways as a short, honest null/mixed result (step 38); explanation view (one worked example); limitations; AI-use statement.
 Extra task: re-run within-gene AUC with a >=5 active and >=5 inactive cutoff and report how many genes qualify.
 Gate for fallback (2026-12-07 12:00 UTC): if the evidence-aware assistant does not clearly lower false reassurance at acceptable review load, write the 4-page extended abstract.
+
+Note after step 39: central claim is 'lookup falsely reassures 86-92%; a model with abstention cuts this to about 10% at about one third of pairs sent to a person'. The attention flag did not help beyond the record flag; report that honestly. Fallback gate reworded: if figures and draft cannot be made solid by 2026-12-07 12:00 UTC, write the 4-page abstract with this same central result.

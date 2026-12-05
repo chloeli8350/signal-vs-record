@@ -1,0 +1,4 @@
+assistant,target_frr,candidates,reassured,sent_to_person
+model_only,0.1,191,20.099999999999998,170.9
+model_record,0.1,191,22.799999999999997,168.2
+evidence_aware,0.1,191,22.799999999999997,168.2

@@ -10,5 +10,12 @@
   - Gene-label permutation null: observed 14.8 vs permuted 12.6, but only 6% of mixtures have p<0.05, about chance. Convergence beyond chance is not shown in general. The null is lenient (random genes spread over more pathways than the real active-gene universe).
   - Predicted vs observed convergence ranking: Spearman 0.68 (n=300); partly confounded by per-chemical hit count.
   - Reframe: mixtures become a framework plus worked example with the honest finding that convergence is not generally above chance; the central contribution is evidence-aware triage (M3) and held-out prediction.
-- Next: step 39 three-assistant false-reassurance comparison (central), relaxed within-gene check, then figures and draft. See REVISION in the plan.
+- Step 39 (false reassurance, 222 active observations, held-out chemicals): DONE, central result is positive for the model, negative for the attention flag.
+  - Database lookup falsely reassures 86% (any record; CI 81-92%) to 92% (compatible record) of lab-active pairs; it flags only 2.7% of pairs.
+  - Model with abstention, thresholds chosen on training chemicals: at 10% target, realised false-reassurance 10.7% (CI 5.0-19.9%) with 36.6% of pairs sent to a person (CI 34-40%); with the no-record rule added 10.3% at 33.3% (CI 31-36%). At 5% target: 5.3-5.4% at 50-54% load. At 20%: 20.8% at 17-18% load.
+  - Of the 191 actives with no record of any kind, the model reassures about 23 and sends about 168 to a person (10% target).
+  - Attention gate (PubMed co-mentions) adds NOTHING beyond model plus record flag (identical results); training always chose a=0. Report this as a negative finding.
+  - Model-free literature check (reassure only if no record and >=1 co-mention): false reassurance 7.7% but 97% of pairs go to a person, so it is unusable. Literature silence is almost universal, which is why a missing record carries so little information.
+  - Caveats to state: reference standard is lab activity, not harm; scenario assumes the model sees the chemical's other assay results; only 222 actives so CIs on false reassurance are wide; thresholds tuned on training chemicals only.
+- Next: relaxed within-gene check (>=5/5), figures (frontier plot, assistant comparison, workflow, explanation example), draft.
 - Blockers: none. Fallback decision point 2026-12-07 12:00 UTC.
