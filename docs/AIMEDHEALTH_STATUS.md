@@ -10,5 +10,5 @@
   - Gene-label permutation null: observed 14.8 vs permuted 12.6, but only 6% of mixtures have p<0.05, about chance. Convergence beyond chance is not shown in general. The null is lenient (random genes spread over more pathways than the real active-gene universe).
   - Predicted vs observed convergence ranking: Spearman 0.68 (n=300); partly confounded by per-chemical hit count.
   - Reframe: mixtures become a framework plus worked example with the honest finding that convergence is not generally above chance; the central contribution is evidence-aware triage (M3) and held-out prediction.
-- Next: M3 evidence-aware triage (now the central contribution), M4 figures, M5 draft.
+- Next: step 39 three-assistant false-reassurance comparison (central), relaxed within-gene check, then figures and draft. See REVISION in the plan.
 - Blockers: none. Fallback decision point 2026-12-07 12:00 UTC.

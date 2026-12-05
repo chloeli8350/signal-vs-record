@@ -30,3 +30,16 @@ Human-in-the-loop systems (abstention/triage), explainability (logistic, pathway
 - Commit and push to `claude/eloquent-einstein-3kd12p` after each milestone. Do not open a PR. Do not submit to OpenReview: the user does that.
 - Do not change permission settings or network allowlists without asking the user. If blocked, stop and write the blocker to docs/AIMEDHEALTH_STATUS.md.
 - Keep docs/AIMEDHEALTH_STATUS.md updated each run: done, in progress, next, blockers.
+
+
+## REVISION 2026-12-05 (after steps 37 and 38): reframe around false reassurance
+Reason: pathway features add little (+0.012 AUC); mixture convergence is largely null (step 38). Central claim becomes evidence-aware abstention.
+Working title: "When 'no record' is not 'no effect': evidence-aware abstention for AI use of curated toxicology databases".
+Core experiment (script 39, replaces old M3): compare three assistants on the same chemical-gene pairs:
+  (1) database lookup: no CTD record => "no known effect";
+  (2) model only: step 36/37 logistic prediction, no evidence awareness;
+  (3) evidence-aware: model + literature-attention and CTD-record flags, abstains and sends cases to a person.
+Primary metric: false-reassurance rate = share of ToxCast-active pairs declared "no known effect". Also: coverage vs accuracy (abstention curve), human-review load at fixed precision, and what happens on the 191 no-record-of-any-kind candidates. Use chemical-held-out predictions only. Report CIs (chemical-clustered bootstrap).
+Paper structure: problem and false reassurance; data and evidence gap (existing numbers); model (step 36/37, within-gene check with relaxed cutoff 5/5 added as robustness); three-assistant comparison (central); mixtures and pathways as a short, honest null/mixed result (step 38); explanation view (one worked example); limitations; AI-use statement.
+Extra task: re-run within-gene AUC with a >=5 active and >=5 inactive cutoff and report how many genes qualify.
+Gate for fallback (2026-12-07 12:00 UTC): if the evidence-aware assistant does not clearly lower false reassurance at acceptable review load, write the 4-page extended abstract.
